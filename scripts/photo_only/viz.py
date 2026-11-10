@@ -62,7 +62,12 @@ def views(work, sfm, out, idx, recons, lidar_mesh=None, scale=0.5):
         row = [label(photo, f"photo {k}")]
         for r in recons:
             name, path = r.split("=") if "=" in r else (r, r)
-            row.append(label(shade(os.path.join(work, "recon", path + ".ply"), pose[k], K, w, h), name))
+            w2, pz = work, pose
+            if "::" in path:  # <other_work_dir>::<recon> -> that work folder's own photo poses
+                w2, path = path.split("::")
+                P2 = np.load(os.path.join(w2, sfm, "poses.npz"))
+                pz = {os.path.basename(n)[:-4]: T for n, T in zip(P2["names"], P2["T_world_cam"]) if "L/" in n}
+            row.append(label(shade(os.path.join(w2, "recon", path + ".ply"), pz[k], K, w, h), name))
         if lidar_mesh:
             row.append(label(shade(lidar_mesh, gpose[k], K, w, h), "LiDAR mesh (reference)"))
         rows.append(np.hstack(row))
