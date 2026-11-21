@@ -42,7 +42,7 @@ def frame_motion(poses_path, R_cam_lidar):
     return out
 
 
-def main(seq, work, sfm, poses_path=None):
+def main(seq, work, sfm, poses_path=None, scale=1.0):
     rect = load_rect(work)
     cam2lidar = np.load(os.path.join(seq, "cam2lidar.npy")); cam2lidar[:3, 3] /= 1000.0
     Tr = np.eye(4); Tr[:3, :3] = rect["R1"]
@@ -64,6 +64,7 @@ def main(seq, work, sfm, poses_path=None):
         if len(X) < 30:
             continue
         Xc = X @ M[:, :3].T + M[:, 3]
+        Xc = Xc * scale   # optional global scale of the photo model (sequences whose baseline is unreliable)
         Xc = Xc[(Xc[:, 2] > 1.0) & (Xc[:, 2] < 15.0)]
         p = g[k]["lidar/points"][()].reshape(-1, 3)
         r = np.linalg.norm(p, axis=1)
@@ -115,4 +116,6 @@ def main(seq, work, sfm, poses_path=None):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    a = [x for x in sys.argv[1:] if not x.startswith("--scale=")]
+    sc = [float(x.split("=")[1]) for x in sys.argv[1:] if x.startswith("--scale=")]
+    main(a[0], a[1], a[2], a[3] if len(a) > 3 else None, sc[0] if sc else 1.0)

@@ -4,7 +4,7 @@ Modes:
     rig   left/right rectified images as a rigid stereo rig with the calibrated baseline -> metric scale
     free  every image has its own pose (rig not enforced); intrinsics still fixed to the rectified pinhole.
           Scale is then fixed afterwards from the median left-right camera distance (= calibrated baseline).
-Usage: python scripts/photo/colmap_sfm.py <work_dir> <rig|free> [mod=rgb] [name=sfm_<mode>_<mod>]
+Usage: python scripts/photo_only/colmap_sfm.py <work_dir> <rig|free|selfcal> [mod=rgb] [name|-] [exhaustive|sequential]
 Output: <work>/<name>/sparse/0 (COLMAP model) and <work>/<name>/poses.npz (T_world_cam per left/right image)
 """
 import json
@@ -42,7 +42,9 @@ def export_poses(model_dir, out_npz):
     return rec, dict(zip(names, T))
 
 
-def main(work, mode, mod="rgb", name=None):
+def main(work, mode, mod="rgb", name=None, matcher="exhaustive"):
+    seq = matcher == "sequential"
+    name = None if name in (None, "-") else name
     rect = load_rect(work)
     name = name or f"sfm_{mode}_{mod}"
     out = os.path.join(work, name)
@@ -63,7 +65,7 @@ def main(work, mode, mod="rgb", name=None):
     run("feature_extractor", "--database_path", db, "--image_path", img, "--image_list_path", lst,
         "--ImageReader.camera_model", model, "--ImageReader.camera_params", params,
         "--ImageReader.single_camera_per_folder", 1, "--SiftExtraction.max_num_features", 12000,
-        "--SiftExtraction.estimate_affine_shape", 1, "--SiftExtraction.domain_size_pooling", 1)
+        *([] if seq else ["--SiftExtraction.estimate_affine_shape", 1, "--SiftExtraction.domain_size_pooling", 1]))
     fixp = os.path.join(work, "stereo_fix.json")  # photo-only stereo correction (prep_fix.py), if any
     tz = json.load(open(fixp)).get("tz_m", 0.0) if os.path.exists(fixp) else 0.0
     if mode in ("rig", "selfcal"):
@@ -73,7 +75,11 @@ def main(work, mode, mod="rgb", name=None):
              "cam_from_rig_translation": [-rect["B"], 0, -tz]}]}]
         json.dump(cfg, open(os.path.join(out, "rig.json"), "w"), indent=1)
         run("rig_configurator", "--database_path", db, "--rig_config_path", os.path.join(out, "rig.json"))
-    run("exhaustive_matcher", "--database_path", db, "--FeatureMatching.guided_matching", 1)
+    if seq:   # dense video-like sequences: match each image with its neighbours in time only
+        run("sequential_matcher", "--database_path", db, "--SequentialMatching.overlap", 12,
+            "--SequentialMatching.quadratic_overlap", 1)
+    else:
+        run("exhaustive_matcher", "--database_path", db, "--FeatureMatching.guided_matching", 1)
     extra = ["--Mapper.ba_refine_sensor_from_rig", 0] if mode == "rig" else []
     ref = 1 if mode == "selfcal" else 0
     log = run("mapper", "--database_path", db, "--image_path", img, "--output_path", os.path.join(out, "sparse"),

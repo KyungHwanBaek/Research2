@@ -41,7 +41,9 @@ def main(work, sfm, new):
                 imwrite(dst, cv2.remap(imread(src, cv2.IMREAD_UNCHANGED), mx, my, cv2.INTER_CUBIC))
     shutil.copy(os.path.join(work, "rect.npz"), os.path.join(new, "rect.npz"))
     prev = os.path.join(work, "stereo_fix.json")
-    tz = -e["xz_term"] / 1000.0 + (json.load(open(prev))["tz_m"] if os.path.exists(prev) else 0.0)
+    # xz_term is in model units; a model without the rig (mode free) has an arbitrary scale s = f*B/slope
+    s_model = rect["f"] * rect["B"] / e["slope"] if e.get("slope") else 1.0
+    tz = -e["xz_term"] / 1000.0 * s_model + (json.load(open(prev))["tz_m"] if os.path.exists(prev) else 0.0)
     json.dump(dict(source=work, sfm=sfm, tz_m=tz, **fix), open(os.path.join(new, "stereo_fix.json"), "w"), indent=1)
     print(f"right images re-warped: d0={e['d0']:.3f} px, x-slope {e['dx_per_kpx']:.2f} px/kpx, y-slope "
           f"{e['dy_per_kpx']:.2f} px/kpx, dy model {np.round(c, 3)}; right camera forward offset tz={tz*1000:.1f} mm")

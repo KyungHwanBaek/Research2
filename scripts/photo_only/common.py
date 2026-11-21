@@ -9,7 +9,7 @@ import os
 import cv2
 import numpy as np
 
-TOOLS = r"C:\Users\chanwookim\tools"
+TOOLS = r"C:\Users\chanwookim\3d_recon_data"
 COLMAP = os.path.join(TOOLS, "colmap", "bin", "colmap.exe")
 OPENMVS = os.path.join(TOOLS, "openmvs", "vc17", "x64", "Release")
 
@@ -32,8 +32,26 @@ def imwrite(path, img, params=None):
 
 def rectification(seq):
     """Stereo rectification from the camera calibration only (calibration.npz, checkerboard based)."""
-    c = np.load(os.path.join(seq, "calibration.npz"))
-    size = tuple(int(x) for x in c["image_size"])  # (w, h)
+    c = dict(np.load(os.path.join(seq, "calibration.npz")))
+    first = os.path.join(seq, frames(seq)[0], "rgb")
+    if os.path.exists(os.path.join(first, "left.png")):
+        # sampled_540p: the delivered left.png / right.png are ALREADY rectified (raw row offset ~0.5 px).
+        # Convention of the authors' loader (dataloader/points.py): f = mtx_left fx, principal point of
+        # mtx_left, baseline |T|. Rectifying again with R, T breaks the pairs (5 px rows, ~26 px disparity).
+        im = imread(os.path.join(first, "left.png"))
+        size = (im.shape[1], im.shape[0])
+        K = c["mtx_left"]
+        f, cx, cy, B = float(K[0, 0]), float(K[0, 2]), float(K[1, 2]), float(np.linalg.norm(c["T"])) / 1000.0
+        x, y = np.meshgrid(np.arange(size[0], dtype=np.float32), np.arange(size[1], dtype=np.float32))
+        P1 = np.array([[f, 0, cx, 0], [0, f, cy, 0], [0, 0, 1, 0]])
+        P2 = P1.copy(); P2[0, 3] = -f * B * 1000.0
+        return dict(size=size, R1=np.eye(3), R2=np.eye(3), P1=P1, P2=P2, Q=np.eye(4), mapL=(x, y), mapR=(x, y),
+                    f=f, cx=cx, cy=cy, B=B, roi1=(0, 0, *size), roi2=(0, 0, *size))
+    if "image_size" in c:
+        size = tuple(int(x) for x in c["image_size"])  # (w, h)
+    else:
+        im = imread(os.path.join(first, "left.png" if os.path.exists(os.path.join(first, "left.png")) else "left_distorted.png"))
+        size = (im.shape[1], im.shape[0])
     R1, R2, P1, P2, Q, roi1, roi2 = cv2.stereoRectify(
         c["mtx_left"], c["dist_left"], c["mtx_right"], c["dist_right"], size, c["R"], c["T"],
         flags=cv2.CALIB_ZERO_DISPARITY, alpha=0)

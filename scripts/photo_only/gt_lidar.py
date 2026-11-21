@@ -49,7 +49,8 @@ def main(seq, poses_path, work):
     L = {l.split()[0]: np.array([float(x) for x in l.split()[1:]]).reshape(4, 4) for l in open(poses_path)}
     os.makedirs(os.path.join(work, "gt", "depth"), exist_ok=True)
     names, cams, cloud = [], [], []
-    for k in frames(seq):
+    sel = sorted(f[:-4] for f in os.listdir(os.path.join(work, "images", "rig1", "rgbL")))  # frames of this work folder
+    for k in sel:
         p = g[k]["lidar/points"][()].reshape(-1, 3)
         r = np.linalg.norm(p, axis=1)
         p = p[(r > 1.0) & (r < 40.0)]
