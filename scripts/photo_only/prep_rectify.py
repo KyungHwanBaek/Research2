@@ -3,7 +3,7 @@
 Output layout (COLMAP rig convention: same file name in every sensor folder):
     <work>/images/rig1/{rgbL,rgbR,nirL,nirR}/<frame>.png      rectified, pinhole, identical K
     <work>/rect.npz                                           f, cx, cy, B (m), R1 (left -> rect-left)
-Usage: python scripts/photo_only/prep_rectify.py <seq_dir> <work_dir> [start end step]   (frame subset)
+Usage: python scripts/photo_only/prep_rectify.py <seq_dir> <work_dir> [start end step | keyframes.txt]   (frame subset)
 Works for the original-resolution sequences (left_distorted.png) and sampled_540p (left.png, undistorted).
 """
 import os
@@ -25,7 +25,10 @@ def main(seq, work, start=0, end=None, step=1):
     r = rectification(seq)
     for s in ("rgbL", "rgbR", "nirL", "nirR"):
         os.makedirs(os.path.join(work, "images", "rig1", s), exist_ok=True)
-    sel = frames(seq)[int(start):(int(end) if end else None):int(step)]
+    if os.path.isfile(str(start)):   # a key-frame list written by select_keyframes.py
+        sel = [l.strip() for l in open(start) if l.strip()]
+    else:
+        sel = frames(seq)[int(start):(int(end) if end else None):int(step)]
     for f in sel:
         for mod in ("rgb", "nir"):
             for side, m in (("left", r["mapL"]), ("right", r["mapR"])):

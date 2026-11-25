@@ -20,13 +20,15 @@ import numpy as np
 BINS = [(1, 5), (5, 10), (10, 20), (20, 40), (1, 40)]
 
 
-def evaluate(work, method, fix_scale=False):
-    gdir = os.path.join(work, "gt", "depth")
+def evaluate(work, method, fix_scale=False, *, gt_depth_dir=None, frame_names=None, scale=None):
+    gdir = gt_depth_dir or os.path.join(work, "gt", "depth")
     ddir = os.path.join(work, "depth", method)
     Z, D = [], []
-    for fn in sorted(os.listdir(gdir)):
+    for fn in sorted(os.listdir(gdir) if frame_names is None else frame_names):
         p = os.path.join(ddir, fn)
         if not os.path.exists(p):
+            if frame_names is not None:
+                raise FileNotFoundError(p)
             continue
         g = np.load(os.path.join(gdir, fn))
         d = np.load(p)
@@ -40,7 +42,10 @@ def evaluate(work, method, fix_scale=False):
         Z.append(X[ok, 2]); D.append(z[vi[ok], ui[ok]])
     Z, D = np.concatenate(Z), np.concatenate(D)
     rows = {}
-    if fix_scale:  # one global factor per method (what a single tape-measured distance would give)
+    if scale is not None:
+        D = D * scale
+        rows["scale"] = scale
+    elif fix_scale:  # one global factor per method (what a single tape-measured distance would give)
         m = (D > 0) & (Z < 10)
         s = float(np.median(Z[m] / D[m]))
         D = D * s
