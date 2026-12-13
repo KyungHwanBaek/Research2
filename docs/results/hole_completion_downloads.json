@@ -1,0 +1,54 @@
+{
+  "release_url": "https://github.com/KyungHwanBaek/Research2/releases/tag/rgb-handoff-20261213",
+  "experiment_dates_KST": "2026-11-24 to 2026-11-25 early morning",
+  "published_date_KST": "2026-12-14",
+  "geometry_modified_during_sharing": false,
+  "assets": [
+    {
+      "name": "04_large_void_completion_2026-11-24.glb",
+      "bytes": 24270544,
+      "sha256": "d68815d35ca35ef99714f0430d96ca326a0aef1378e03b4e2f00857e5f103111",
+      "server_digest": "sha256:d68815d35ca35ef99714f0430d96ca326a0aef1378e03b4e2f00857e5f103111",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/04_large_void_completion_2026-11-24.glb"
+    },
+    {
+      "name": "05_local_gap_completion_2026-11-24.glb",
+      "bytes": 25226424,
+      "sha256": "07569e69f4f3e902d2cbd6fe583679ea6ad7e7ce3354f563f56561243f038db5",
+      "server_digest": "sha256:07569e69f4f3e902d2cbd6fe583679ea6ad7e7ce3354f563f56561243f038db5",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/05_local_gap_completion_2026-11-24.glb"
+    },
+    {
+      "name": "student_hall_hole_completion_comparison.zip",
+      "bytes": 101174712,
+      "sha256": "d570644c79f4051d502a84baf7b986fe0d81cc67d6c25c876c25a4caea88c915",
+      "server_digest": "sha256:d570644c79f4051d502a84baf7b986fe0d81cc67d6c25c876c25a4caea88c915",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/student_hall_hole_completion_comparison.zip"
+    },
+    {
+      "name": "hole_completion_SHA256SUMS.txt",
+      "bytes": 321,
+      "sha256": "36b68a10ab7cfaa34462ca0198dae6c27504f9cdd6cb114081d6e718c4f50c52",
+      "server_digest": "sha256:36b68a10ab7cfaa34462ca0198dae6c27504f9cdd6cb114081d6e718c4f50c52",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/hole_completion_SHA256SUMS.txt"
+    }
+  ],
+  "models": [
+    {
+      "download_name": "04_large_void_completion_2026-11-24.glb",
+      "original_name": "dp2_l_960_w8_anchor_strict_graphcut.glb",
+      "triangles": 933107,
+      "RGB_only_reconstruction": true,
+      "NIR_used": false,
+      "LiDAR_role": "development evaluation only"
+    },
+    {
+      "download_name": "05_local_gap_completion_2026-11-24.glb",
+      "original_name": "dp2_l_960_w8_anchor_strict_jointgraph.glb",
+      "triangles": 969856,
+      "RGB_only_reconstruction": true,
+      "NIR_used": false,
+      "LiDAR_role": "development evaluation only"
+    }
+  ]
+}

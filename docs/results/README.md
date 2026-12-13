@@ -9,10 +9,19 @@
 | 모델을 이어서 수정할 자료 | [mesh·camera·RGB scaffold ZIP](https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/student_hall_rgb_artifacts_20261213.zip) | 원본 PLY, 같은 geometry의 GLB, 이전 RGB mesh, dense RGB points, 동일 좌표의 camera/COLMAP. 약 495MB |
 | 각 시도의 결과 사진 | [RGB_reconstruction_result_images.zip](https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/RGB_reconstruction_result_images.zip) | 실제 3D render·확대 비교·거리 오차 그림 62개와 설명. 약 36MB |
 | 실험 과정과 결과 설명 | [RGB_reconstruction_report_20261213.docx](https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/RGB_reconstruction_report_20261213.docx) | 실험 흐름·결과 그림·방법·한계를 정리한 9페이지 Word. 약 20MB |
+| 11월 24~25일 빈 영역 보완 모델 | [보완 모델·회전 비교 ZIP](https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/student_hall_hole_completion_comparison.zip) | 당시 보완 후보 2개와 기준 RGB 모델, 브라우저 비교 뷰어. 약 101MB · [파일명·사용 안내](HOLE_COMPLETION_20261124.md) |
 
 GLB는 Blender 등에서 열어 회전·확대해 확인할 수 있음. 이 GLB는 학습된 Gaussian 파일이 아니라 triangle mesh임.
-원본 PLY와 GLB는 같은 geometry이며 13,252,670 triangles를 포함함.
-작업용 ZIP은 저장소 root에서 상대 경로를 유지해 추출함. 기존 파일이 있으면 먼저 hash를 비교할 것.
+현재 최종 모델의 원본 PLY와 GLB는 같은 geometry이며 13,252,670 triangles를 포함함.
+mesh·camera·RGB scaffold ZIP은 저장소 root에서 상대 경로를 유지해 추출함. 기존 파일이 있으면 먼저 hash를 비교할 것.
+
+## 11월 24~25일 빈 영역 보완 후보
+
+당시 RGB graph-cut의 빈 영역을 줄이려 만든 두 후보도 별도로 공유함.
+위 ZIP을 풀고 `compare_holes.html` 또는 `compare_large_holes.html`을 브라우저에서 열면
+기준 모델과 보완 후보의 전체 geometry를 나란히 회전해 볼 수 있음.
+일부 구멍이 줄었지만 다른 곳의 오차가 커져 최종 모델로 유지하지 않은 비교 후보임.
+실험 날짜, 원래 파일명과 개별 GLB 다운로드는 [빈 영역 보완 모델 안내](HOLE_COMPLETION_20261124.md)에 정리했음.
 
 ## 현재 유지한 최종 모델
 
