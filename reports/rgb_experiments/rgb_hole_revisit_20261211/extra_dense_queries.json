@@ -1,0 +1,154 @@
+[
+  {
+    "sequence": "09-08-17-27-33",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_30_26_605.jpg",
+    "RGB_member": "09-08-17-27-33/17_30_26_605/rgb/left.png",
+    "pairs": [
+      {
+        "reference": "left/000013.png",
+        "ratio_matches": 22,
+        "fundamental_inliers": 13,
+        "query_hull_fraction": 0.4478324869605932
+      },
+      {
+        "reference": "left/000015.png",
+        "ratio_matches": 24,
+        "fundamental_inliers": 9,
+        "query_hull_fraction": 0.21421955261400605
+      },
+      {
+        "reference": "left/000016.png",
+        "ratio_matches": 19,
+        "fundamental_inliers": 9,
+        "query_hull_fraction": 0.2621171978566894
+      },
+      {
+        "reference": "left/000014.png",
+        "ratio_matches": 64,
+        "fundamental_inliers": 51,
+        "query_hull_fraction": 0.6323550124877241
+      },
+      {
+        "reference": "left/000006.png",
+        "ratio_matches": 19,
+        "fundamental_inliers": 11,
+        "query_hull_fraction": 0.13457275402694976
+      }
+    ],
+    "geometric_candidate": true
+  },
+  {
+    "sequence": "09-08-17-27-33",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_23_037.jpg",
+    "RGB_member": "09-08-17-27-33/17_36_23_037/rgb/left.png",
+    "pairs": [
+      {
+        "reference": "left/000009.png",
+        "ratio_matches": 40,
+        "fundamental_inliers": 13,
+        "query_hull_fraction": 0.498740694096858
+      },
+      {
+        "reference": "left/000016.png",
+        "ratio_matches": 82,
+        "fundamental_inliers": 40,
+        "query_hull_fraction": 0.3827414746750473
+      },
+      {
+        "reference": "left/000023.png",
+        "ratio_matches": 36,
+        "fundamental_inliers": 20,
+        "query_hull_fraction": 0.30233426909782024
+      },
+      {
+        "reference": "left/000024.png",
+        "ratio_matches": 52,
+        "fundamental_inliers": 19,
+        "query_hull_fraction": 0.5213373886633264
+      },
+      {
+        "reference": "left/000005.png",
+        "ratio_matches": 31,
+        "fundamental_inliers": 13,
+        "query_hull_fraction": 0.523336287266423
+      }
+    ],
+    "geometric_candidate": true
+  },
+  {
+    "sequence": "10-01-16-20-28",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_10_357.jpg",
+    "RGB_member": "10-01-16-20-28/16_24_10_357/rgb/left.png",
+    "pairs": [
+      {
+        "reference": "left/000013.png",
+        "ratio_matches": 28,
+        "fundamental_inliers": 12,
+        "query_hull_fraction": 0.20922271394983602
+      },
+      {
+        "reference": "left/000016.png",
+        "ratio_matches": 40,
+        "fundamental_inliers": 17,
+        "query_hull_fraction": 0.4567777787030448
+      },
+      {
+        "reference": "left/000031.png",
+        "ratio_matches": 39,
+        "fundamental_inliers": 12,
+        "query_hull_fraction": 0.405278208185471
+      },
+      {
+        "reference": "left/000012.png",
+        "ratio_matches": 30,
+        "fundamental_inliers": 12,
+        "query_hull_fraction": 0.18617873980640579
+      },
+      {
+        "reference": "left/000017.png",
+        "ratio_matches": 66,
+        "fundamental_inliers": 42,
+        "query_hull_fraction": 0.3918913058210936
+      }
+    ],
+    "geometric_candidate": true
+  },
+  {
+    "sequence": "10-01-16-20-28",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_30_557.jpg",
+    "RGB_member": "10-01-16-20-28/16_24_30_557/rgb/left.png",
+    "pairs": [
+      {
+        "reference": "left/000009.png",
+        "ratio_matches": 39,
+        "fundamental_inliers": 13,
+        "query_hull_fraction": 0.42233540276957
+      },
+      {
+        "reference": "left/000016.png",
+        "ratio_matches": 53,
+        "fundamental_inliers": 18,
+        "query_hull_fraction": 0.4714662082615146
+      },
+      {
+        "reference": "left/000012.png",
+        "ratio_matches": 40,
+        "fundamental_inliers": 17,
+        "query_hull_fraction": 0.37015871266328026
+      },
+      {
+        "reference": "left/000014.png",
+        "ratio_matches": 37,
+        "fundamental_inliers": 12,
+        "query_hull_fraction": 0.2953000206451195
+      },
+      {
+        "reference": "left/000017.png",
+        "ratio_matches": 73,
+        "fundamental_inliers": 44,
+        "query_hull_fraction": 0.5459294163089868
+      }
+    ],
+    "geometric_candidate": true
+  }
+]

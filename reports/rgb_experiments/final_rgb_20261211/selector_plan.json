@@ -1,0 +1,11 @@
+{
+  "reason": "After first final-batch development evaluation:new88t120 score38.32 vs previous36.59; some tails improve while median worsens.",
+  "selection": "Use ONLY RGB held-out pointID20% anchors to choose regions:>=6 within45pixels, median new advantage>10cm and old error>20cm; limit depth change1m. No LiDAR fitting.",
+  "controls": [
+    "rendered88",
+    "selector88",
+    "selector_hybrid"
+  ],
+  "fusion": "Same88-view range/RGB weighted TSDF, truncation0.8m. Hybrid replaces only regionally RGB-supported faces with3 distinct timestamp support.",
+  "testing": "Additional development batch; freeze before its sensor evaluation. No independent or statistically conclusive generalization claim."
+}

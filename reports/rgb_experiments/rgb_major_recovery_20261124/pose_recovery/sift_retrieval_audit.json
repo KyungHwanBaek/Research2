@@ -1,0 +1,58 @@
+[
+  {
+    "query": "left/000018.png",
+    "top_verified_pairs": [
+      [
+        "right/000018.png",
+        8283
+      ],
+      [
+        "right/000019.png",
+        621
+      ],
+      [
+        "left/000019.png",
+        547
+      ]
+    ]
+  },
+  {
+    "query": "left/000019.png",
+    "top_verified_pairs": [
+      [
+        "right/000019.png",
+        6858
+      ],
+      [
+        "left/000018.png",
+        547
+      ],
+      [
+        "right/000018.png",
+        501
+      ]
+    ]
+  },
+  {
+    "query": "left/000046.png",
+    "top_verified_pairs": [
+      [
+        "right/000046.png",
+        1661
+      ]
+    ]
+  },
+  {
+    "query": "left/000047.png",
+    "top_verified_pairs": [
+      [
+        "right/000047.png",
+        782
+      ],
+      [
+        "left/000045.png",
+        39
+      ]
+    ]
+  }
+]

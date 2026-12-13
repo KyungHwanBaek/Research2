@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-24T06:49:57Z",
+  "recovered90": "DenseBA88 + accepted stereo46 L/R; CLAHE960,12views,5iters,2geometric. Compare exploratory; appearance and view count change jointly.",
+  "track_fixed_and_shared": "Replace34886 independent2view added points with9886 tracks of4+observations. Fixed vs refined shared sensor extrinsics/focal; same originalRGB960 MVS as dense960.",
+  "evaluation": "No new candidate sensor metrics opened at design time. Models frozen before evaluation. Same development scene; not blind test."
+}

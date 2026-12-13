@@ -1,0 +1,131 @@
+{
+  "method": "dense960_graft",
+  "projection": [
+    {
+      "height": 6,
+      "baseline_regions": [
+        {
+          "region": 1,
+          "baseline_void_area_m2": 25.22,
+          "newly_represented_area_m2": 1.26,
+          "still_empty_area_m2": 23.96
+        },
+        {
+          "region": 2,
+          "baseline_void_area_m2": 50.65,
+          "newly_represented_area_m2": 0.03,
+          "still_empty_area_m2": 50.620000000000005
+        }
+      ],
+      "new_large_void_count": 2,
+      "new_large_void_area_m2": 74.57000000000001
+    },
+    {
+      "height": 20,
+      "baseline_regions": [
+        {
+          "region": 1,
+          "baseline_void_area_m2": 168.21,
+          "newly_represented_area_m2": 8.28,
+          "still_empty_area_m2": 159.93
+        },
+        {
+          "region": 2,
+          "baseline_void_area_m2": 25.22,
+          "newly_represented_area_m2": 1.96,
+          "still_empty_area_m2": 23.26
+        },
+        {
+          "region": 3,
+          "baseline_void_area_m2": 44.79,
+          "newly_represented_area_m2": 0.11,
+          "still_empty_area_m2": 44.68
+        },
+        {
+          "region": 4,
+          "baseline_void_area_m2": 29.52,
+          "newly_represented_area_m2": 0.16,
+          "still_empty_area_m2": 29.36
+        },
+        {
+          "region": 5,
+          "baseline_void_area_m2": 0.99,
+          "newly_represented_area_m2": 0.04,
+          "still_empty_area_m2": 0.9500000000000001
+        }
+      ],
+      "new_large_void_count": 6,
+      "new_large_void_area_m2": 342.26
+    }
+  ],
+  "sensor_regions": [
+    {
+      "region": 1,
+      "returns": 23643,
+      "clipped_MAE_m": 0.8848150861908979,
+      "hit_coverage_percent": 23.41073467834031,
+      "within_10cm_percent": 3.984265956096942,
+      "within_20cm_percent": 7.042253521126761,
+      "hit_only_median_error_m": 0.452589753633287
+    },
+    {
+      "region": 2,
+      "returns": 24036,
+      "clipped_MAE_m": 0.9699976742749391,
+      "hit_coverage_percent": 51.510234648027954,
+      "within_10cm_percent": 0.6240639041437843,
+      "within_20cm_percent": 1.3521384589781993,
+      "hit_only_median_error_m": 1.913437877430399
+    },
+    {
+      "region": 3,
+      "returns": 7042,
+      "clipped_MAE_m": 0.9626773960479349,
+      "hit_coverage_percent": 18.50326611758023,
+      "within_10cm_percent": 0.6532235160465777,
+      "within_20cm_percent": 1.43425163305879,
+      "hit_only_median_error_m": 1.134642280372141
+    },
+    {
+      "region": 4,
+      "returns": 6964,
+      "clipped_MAE_m": 0.568879238831796,
+      "hit_coverage_percent": 59.76450315910397,
+      "within_10cm_percent": 9.778862722573233,
+      "within_20cm_percent": 26.780585870189544,
+      "hit_only_median_error_m": 0.21745443677811593
+    },
+    {
+      "region": 5,
+      "returns": 0
+    }
+  ],
+  "RGB_camera26_rigid_alignment": [
+    [
+      1.0,
+      0.0,
+      -8.673617379884035e-19,
+      4.440892098500626e-16
+    ],
+    [
+      0.0,
+      0.9999999999999999,
+      0.0,
+      0.0
+    ],
+    [
+      -4.336808689942018e-19,
+      0.0,
+      0.9999999999999999,
+      1.7763568394002505e-15
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "mesh_sha256": "e3aa442c83fed843bdcfee18e53d3fc92634408febfc94b6b49cd3c8a055bd10",
+  "warning": "Projected filling does not establish accuracy. Sensor support can be absent or partial; same raw returns,each models own RGB poses."
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:43:31Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/track_shared/surface.ply",
+  "sha256": "287bf28a25ddcad6b2d4b62907be4a186b26fbb16c12bcb2fcabab3d2a18f277",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/shared/cameras.npz",
+  "camera_sha256": "957a379aa6d4f1d565ae71b828b6fe98a0447c8d0c25e137fccd9c1561f867ff",
+  "method": "track_shared"
+}

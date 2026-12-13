@@ -1,0 +1,1 @@
+{"method": "mvs_baseline", "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz", "source": "project:/experiments/student_hall_rgb_20261124/models/mvs_baseline", "LiDAR_used": false}

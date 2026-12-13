@@ -1,0 +1,15 @@
+{
+  "method": "response_gp_masked_large",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "DensifyPointCloud_used": false,
+  "explicit_hole_completion": false,
+  "left_depth_views": 44,
+  "voxel_m": 0.06,
+  "TSDF_truncation_m": 0.24,
+  "face_support_distance_max_m": 0.12,
+  "triangles_before_observation_pruning": 5155489,
+  "triangles": 3328237,
+  "pipeline_note": "Accuracy-first partial surface, gaps retained. New candidates use same fusion/support settings; previous best uses its own completed pipeline and is a separate reference."
+}

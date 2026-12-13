@@ -1,0 +1,361 @@
+{
+  "method": "vggt_high_scaled",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "triangles": 4735421,
+  "LiDAR_used": false,
+  "per_view": [
+    {
+      "view": 0,
+      "kept_pixels": 167962
+    },
+    {
+      "view": 1,
+      "kept_pixels": 159108
+    },
+    {
+      "view": 2,
+      "kept_pixels": 131836
+    },
+    {
+      "view": 3,
+      "kept_pixels": 166334
+    },
+    {
+      "view": 4,
+      "kept_pixels": 127673
+    },
+    {
+      "view": 5,
+      "kept_pixels": 122691
+    },
+    {
+      "view": 6,
+      "kept_pixels": 126539
+    },
+    {
+      "view": 7,
+      "kept_pixels": 123721
+    },
+    {
+      "view": 8,
+      "kept_pixels": 121713
+    },
+    {
+      "view": 9,
+      "kept_pixels": 121462
+    },
+    {
+      "view": 10,
+      "kept_pixels": 128539
+    },
+    {
+      "view": 11,
+      "kept_pixels": 125763
+    },
+    {
+      "view": 12,
+      "kept_pixels": 126948
+    },
+    {
+      "view": 13,
+      "kept_pixels": 124211
+    },
+    {
+      "view": 14,
+      "kept_pixels": 127144
+    },
+    {
+      "view": 15,
+      "kept_pixels": 128749
+    },
+    {
+      "view": 16,
+      "kept_pixels": 123677
+    },
+    {
+      "view": 17,
+      "kept_pixels": 121884
+    },
+    {
+      "view": 18,
+      "kept_pixels": 126095
+    },
+    {
+      "view": 19,
+      "kept_pixels": 123429
+    },
+    {
+      "view": 20,
+      "kept_pixels": 123085
+    },
+    {
+      "view": 21,
+      "kept_pixels": 123159
+    },
+    {
+      "view": 22,
+      "kept_pixels": 130295
+    },
+    {
+      "view": 23,
+      "kept_pixels": 129850
+    },
+    {
+      "view": 24,
+      "kept_pixels": 122779
+    },
+    {
+      "view": 25,
+      "kept_pixels": 123412
+    },
+    {
+      "view": 26,
+      "kept_pixels": 130670
+    },
+    {
+      "view": 27,
+      "kept_pixels": 129536
+    },
+    {
+      "view": 28,
+      "kept_pixels": 129638
+    },
+    {
+      "view": 29,
+      "kept_pixels": 124704
+    },
+    {
+      "view": 30,
+      "kept_pixels": 131186
+    },
+    {
+      "view": 31,
+      "kept_pixels": 130538
+    },
+    {
+      "view": 32,
+      "kept_pixels": 121928
+    },
+    {
+      "view": 33,
+      "kept_pixels": 122462
+    },
+    {
+      "view": 34,
+      "kept_pixels": 122770
+    },
+    {
+      "view": 35,
+      "kept_pixels": 121916
+    },
+    {
+      "view": 36,
+      "kept_pixels": 121359
+    },
+    {
+      "view": 37,
+      "kept_pixels": 123806
+    },
+    {
+      "view": 38,
+      "kept_pixels": 130645
+    },
+    {
+      "view": 39,
+      "kept_pixels": 130060
+    },
+    {
+      "view": 40,
+      "kept_pixels": 131168
+    },
+    {
+      "view": 41,
+      "kept_pixels": 127780
+    },
+    {
+      "view": 42,
+      "kept_pixels": 130179
+    },
+    {
+      "view": 43,
+      "kept_pixels": 127859
+    },
+    {
+      "view": 44,
+      "kept_pixels": 124033
+    },
+    {
+      "view": 45,
+      "kept_pixels": 127413
+    },
+    {
+      "view": 46,
+      "kept_pixels": 131577
+    },
+    {
+      "view": 47,
+      "kept_pixels": 129469
+    },
+    {
+      "view": 48,
+      "kept_pixels": 121763
+    },
+    {
+      "view": 49,
+      "kept_pixels": 125151
+    },
+    {
+      "view": 50,
+      "kept_pixels": 130303
+    },
+    {
+      "view": 51,
+      "kept_pixels": 126750
+    },
+    {
+      "view": 52,
+      "kept_pixels": 116971
+    },
+    {
+      "view": 53,
+      "kept_pixels": 117895
+    },
+    {
+      "view": 54,
+      "kept_pixels": 123592
+    },
+    {
+      "view": 55,
+      "kept_pixels": 120956
+    },
+    {
+      "view": 56,
+      "kept_pixels": 125094
+    },
+    {
+      "view": 57,
+      "kept_pixels": 122999
+    },
+    {
+      "view": 58,
+      "kept_pixels": 124480
+    },
+    {
+      "view": 59,
+      "kept_pixels": 123022
+    },
+    {
+      "view": 60,
+      "kept_pixels": 120750
+    },
+    {
+      "view": 61,
+      "kept_pixels": 122189
+    },
+    {
+      "view": 62,
+      "kept_pixels": 124132
+    },
+    {
+      "view": 63,
+      "kept_pixels": 127061
+    },
+    {
+      "view": 64,
+      "kept_pixels": 126569
+    },
+    {
+      "view": 65,
+      "kept_pixels": 127692
+    },
+    {
+      "view": 66,
+      "kept_pixels": 130343
+    },
+    {
+      "view": 67,
+      "kept_pixels": 128775
+    },
+    {
+      "view": 68,
+      "kept_pixels": 112883
+    },
+    {
+      "view": 69,
+      "kept_pixels": 113995
+    },
+    {
+      "view": 70,
+      "kept_pixels": 118758
+    },
+    {
+      "view": 71,
+      "kept_pixels": 119745
+    },
+    {
+      "view": 72,
+      "kept_pixels": 121653
+    },
+    {
+      "view": 73,
+      "kept_pixels": 122137
+    },
+    {
+      "view": 74,
+      "kept_pixels": 128922
+    },
+    {
+      "view": 75,
+      "kept_pixels": 128751
+    },
+    {
+      "view": 76,
+      "kept_pixels": 129265
+    },
+    {
+      "view": 77,
+      "kept_pixels": 127552
+    },
+    {
+      "view": 78,
+      "kept_pixels": 126380
+    },
+    {
+      "view": 79,
+      "kept_pixels": 125754
+    },
+    {
+      "view": 80,
+      "kept_pixels": 116155
+    },
+    {
+      "view": 81,
+      "kept_pixels": 116390
+    },
+    {
+      "view": 82,
+      "kept_pixels": 126600
+    },
+    {
+      "view": 83,
+      "kept_pixels": 128167
+    },
+    {
+      "view": 84,
+      "kept_pixels": 130285
+    },
+    {
+      "view": 85,
+      "kept_pixels": 130990
+    },
+    {
+      "view": 86,
+      "kept_pixels": 127800
+    },
+    {
+      "view": 87,
+      "kept_pixels": 131566
+    }
+  ],
+  "source": "Official VGGT-1B at(518, 392) and8-view windows for all88RGB photos;RGB camera scale only or additional RGB sparse anchors."
+}

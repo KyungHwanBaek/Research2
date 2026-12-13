@@ -1,0 +1,24 @@
+{
+  "frozen_output_files_verified": 741,
+  "models": 17,
+  "baseline_unchanged": true,
+  "camera_unchanged": true,
+  "primary_protocol_unchanged": true,
+  "supplementary_plans": {
+    "project:/experiments/final_rgb_20261211/selector_plan.json": "f0f2221a98f407e2ef7db429a2cc95aabae976854785dba1e83a1ab617ab615c",
+    "project:/experiments/final_rgb_20261211/highres_plan.json": "b2f7bde5905453793de57484d973a0e501da421b212f215ef8bb1f305b2744b0"
+  },
+  "source_sha256": {
+    "project:/scripts/final_rgb_additional_eval.py": "595a9f1621b35695833048578315b8788cf3d467755eabd7890d04ed3e86b512",
+    "project:/scripts/final_rgb_common.py": "b409934aaf3f8e8548a08a72fab6cb7ce04157044b4bb32e8ddcd2dc5b8d3e47",
+    "project:/scripts/final_rgb_evaluate.py": "62be9c08205c5f68df40f60969111b29eb9f68a95cdf0182f739eccced87efac",
+    "project:/scripts/final_rgb_figures.py": "31da5168d73a994523a4a7a3e38d6818465a3afe21defcb86c7e5aae4acb4479",
+    "project:/scripts/final_rgb_fusion.py": "da4050a37d12fd721b586a7ca75b41a091a5c8cd2a3d4ef186218fc90ec6b392",
+    "project:/scripts/final_rgb_graph.py": "3549dddbc98beac7c8fd9da89ad89e6a211d1827b4c544837e9195eb4da70f19",
+    "project:/scripts/final_rgb_highres.py": "8d7a4c1342d8b3a8884b9eabc8b923212882fb2750abd681eac913a71c52e8bd",
+    "project:/scripts/final_rgb_local.py": "2c197f6e79ac3490aae96dbd47f751217de31350cdea44bde62886c24d4fab18",
+    "project:/scripts/final_rgb_poisson.py": "cf42bb4da57fc409fed5da411fc2f1e0731a616145f600e00e0cdc1297d48a05",
+    "project:/scripts/final_rgb_record.py": "f7c23b1b7917f8948cf83028ff0e226d6ce0acf2cab2ae531f2df3b9f6322f3f",
+    "project:/scripts/final_rgb_select.py": "926d7ec8c1dad9f6553e5808c379e7032c8b50b2c50d12db9f2e3bc3bd19c93c"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "definition": "RGB mesh-derived bounded top-down gaps. A raw return belongs to a void group if its world XYZ projects into the predeclared gap mask and its height lies in the original RGB chart range. No ROI picked using sensor errors.",
+  "sizes": {
+    "all": 155754,
+    "original_void_projection": 1467,
+    "region_609": 15,
+    "region_1081": 390,
+    "region_860": 133,
+    "region_323": 51,
+    "region_442": 245,
+    "region_166": 38
+  }
+}

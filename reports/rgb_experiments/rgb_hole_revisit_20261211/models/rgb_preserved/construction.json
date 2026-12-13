@@ -1,0 +1,14 @@
+{
+  "method": "rgb_preserved",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "patch_triangles": 60,
+  "patch_vertices": 130,
+  "source": "screened",
+  "plan_sha256": "b7f1dc0b239cddf8ef40e03c9399c1d027eeffc8086999204552a0592e704ac8",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "blocked_triangles": 9155,
+  "centers_missing_in_2_views": 505
+}

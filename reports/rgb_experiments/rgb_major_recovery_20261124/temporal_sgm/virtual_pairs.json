@@ -1,0 +1,1665 @@
+[
+  {
+    "a": 0,
+    "b": 2,
+    "hemisphere": 0,
+    "baseline_m": 1.3600916027887762,
+    "status": "processed",
+    "points": 19578,
+    "virtual_focal": 178.66565570845486,
+    "image_valid_fraction": 0.6821672453703703
+  },
+  {
+    "a": 0,
+    "b": 2,
+    "hemisphere": 1,
+    "baseline_m": 1.3600916027887762,
+    "status": "processed",
+    "points": 18990,
+    "virtual_focal": 172.59873550352563,
+    "image_valid_fraction": 0.6649348958333333
+  },
+  {
+    "a": 2,
+    "b": 4,
+    "hemisphere": 0,
+    "baseline_m": 0.7694318011095757,
+    "status": "processed",
+    "points": 24724,
+    "virtual_focal": 165.46272311710712,
+    "image_valid_fraction": 0.6455208333333333
+  },
+  {
+    "a": 2,
+    "b": 4,
+    "hemisphere": 1,
+    "baseline_m": 0.7694318011095757,
+    "status": "processed",
+    "points": 25167,
+    "virtual_focal": 169.0511355670845,
+    "image_valid_fraction": 0.6666825810185185
+  },
+  {
+    "a": 4,
+    "b": 6,
+    "hemisphere": 0,
+    "baseline_m": 7.0079625875641804,
+    "status": "processed",
+    "points": 4734,
+    "virtual_focal": 270.2483174375954,
+    "image_valid_fraction": 0.9911270254629629
+  },
+  {
+    "a": 4,
+    "b": 6,
+    "hemisphere": 1,
+    "baseline_m": 7.0079625875641804,
+    "status": "processed",
+    "points": 5475,
+    "virtual_focal": 265.90773416341773,
+    "image_valid_fraction": 0.7637297453703704
+  },
+  {
+    "a": 6,
+    "b": 8,
+    "hemisphere": 0,
+    "baseline_m": 2.858395301472523,
+    "status": "processed",
+    "points": 12294,
+    "virtual_focal": 178.93860820548133,
+    "image_valid_fraction": 0.6742983217592593
+  },
+  {
+    "a": 6,
+    "b": 8,
+    "hemisphere": 1,
+    "baseline_m": 2.858395301472523,
+    "status": "processed",
+    "points": 21203,
+    "virtual_focal": 175.5340239972324,
+    "image_valid_fraction": 0.6731481481481482
+  },
+  {
+    "a": 8,
+    "b": 10,
+    "hemisphere": 0,
+    "baseline_m": 4.2740499722109835,
+    "status": "processed",
+    "points": 24442,
+    "virtual_focal": 240.0510527043958,
+    "image_valid_fraction": 0.8326721643518519
+  },
+  {
+    "a": 8,
+    "b": 10,
+    "hemisphere": 1,
+    "baseline_m": 4.2740499722109835,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 10,
+    "b": 12,
+    "hemisphere": 0,
+    "baseline_m": 4.715063963996014,
+    "status": "processed",
+    "points": 3543,
+    "virtual_focal": 265.3136620521869,
+    "image_valid_fraction": 0.987037037037037
+  },
+  {
+    "a": 10,
+    "b": 12,
+    "hemisphere": 1,
+    "baseline_m": 4.715063963996014,
+    "status": "processed",
+    "points": 8059,
+    "virtual_focal": 264.43054842404734,
+    "image_valid_fraction": 0.7745225694444444
+  },
+  {
+    "a": 12,
+    "b": 14,
+    "hemisphere": 0,
+    "baseline_m": 6.153203343726207,
+    "status": "processed",
+    "points": 6209,
+    "virtual_focal": 277.57636746193776,
+    "image_valid_fraction": 0.8670283564814815
+  },
+  {
+    "a": 12,
+    "b": 14,
+    "hemisphere": 1,
+    "baseline_m": 6.153203343726207,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 14,
+    "b": 16,
+    "hemisphere": 0,
+    "baseline_m": 3.1320303953635777,
+    "status": "processed",
+    "points": 364,
+    "virtual_focal": 291.8431120067317,
+    "image_valid_fraction": 1.0
+  },
+  {
+    "a": 14,
+    "b": 16,
+    "hemisphere": 1,
+    "baseline_m": 3.1320303953635777,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 16,
+    "b": 18,
+    "hemisphere": 0,
+    "baseline_m": 3.795454247354004,
+    "status": "processed",
+    "points": 9680,
+    "virtual_focal": 232.29565338146148,
+    "image_valid_fraction": 0.8776461226851852
+  },
+  {
+    "a": 16,
+    "b": 18,
+    "hemisphere": 1,
+    "baseline_m": 3.795454247354004,
+    "status": "processed",
+    "points": 3056,
+    "virtual_focal": 244.62615055512825,
+    "image_valid_fraction": 0.5321802662037037
+  },
+  {
+    "a": 18,
+    "b": 20,
+    "hemisphere": 0,
+    "baseline_m": 4.168802154145013,
+    "status": "processed",
+    "points": 15887,
+    "virtual_focal": 169.7405051399218,
+    "image_valid_fraction": 0.6623654513888889
+  },
+  {
+    "a": 18,
+    "b": 20,
+    "hemisphere": 1,
+    "baseline_m": 4.168802154145013,
+    "status": "processed",
+    "points": 29831,
+    "virtual_focal": 163.47221991938548,
+    "image_valid_fraction": 0.6469835069444444
+  },
+  {
+    "a": 20,
+    "b": 22,
+    "hemisphere": 0,
+    "baseline_m": 2.0423369251748764,
+    "status": "processed",
+    "points": 11484,
+    "virtual_focal": 166.96129105365677,
+    "image_valid_fraction": 0.8027864583333333
+  },
+  {
+    "a": 20,
+    "b": 22,
+    "hemisphere": 1,
+    "baseline_m": 2.0423369251748764,
+    "status": "processed",
+    "points": 3014,
+    "virtual_focal": 162.53841531799372,
+    "image_valid_fraction": 0.794140625
+  },
+  {
+    "a": 22,
+    "b": 24,
+    "hemisphere": 0,
+    "baseline_m": 1.9951746492683915,
+    "status": "processed",
+    "points": 13639,
+    "virtual_focal": 195.82080723784716,
+    "image_valid_fraction": 0.7997251157407408
+  },
+  {
+    "a": 22,
+    "b": 24,
+    "hemisphere": 1,
+    "baseline_m": 1.9951746492683915,
+    "status": "processed",
+    "points": 8273,
+    "virtual_focal": 220.78885225848717,
+    "image_valid_fraction": 0.8327459490740741
+  },
+  {
+    "a": 24,
+    "b": 26,
+    "hemisphere": 0,
+    "baseline_m": 3.5766064245571045,
+    "status": "processed",
+    "points": 12805,
+    "virtual_focal": 184.98207545961247,
+    "image_valid_fraction": 0.7652459490740741
+  },
+  {
+    "a": 24,
+    "b": 26,
+    "hemisphere": 1,
+    "baseline_m": 3.5766064245571045,
+    "status": "processed",
+    "points": 46135,
+    "virtual_focal": 198.00630820125437,
+    "image_valid_fraction": 0.7322410300925926
+  },
+  {
+    "a": 26,
+    "b": 28,
+    "hemisphere": 0,
+    "baseline_m": 3.497260873560742,
+    "status": "processed",
+    "points": 21912,
+    "virtual_focal": 192.46190860400202,
+    "image_valid_fraction": 0.7900535300925926
+  },
+  {
+    "a": 26,
+    "b": 28,
+    "hemisphere": 1,
+    "baseline_m": 3.497260873560742,
+    "status": "processed",
+    "points": 40733,
+    "virtual_focal": 188.24407294186187,
+    "image_valid_fraction": 0.7170572916666667
+  },
+  {
+    "a": 28,
+    "b": 30,
+    "hemisphere": 0,
+    "baseline_m": 3.840974998001949,
+    "status": "processed",
+    "points": 26116,
+    "virtual_focal": 168.45192935428517,
+    "image_valid_fraction": 0.6547844328703704
+  },
+  {
+    "a": 28,
+    "b": 30,
+    "hemisphere": 1,
+    "baseline_m": 3.840974998001949,
+    "status": "processed",
+    "points": 28857,
+    "virtual_focal": 184.66471433563473,
+    "image_valid_fraction": 0.6942867476851852
+  },
+  {
+    "a": 30,
+    "b": 32,
+    "hemisphere": 0,
+    "baseline_m": 5.349108049068498,
+    "status": "processed",
+    "points": 5710,
+    "virtual_focal": 291.82675295107964,
+    "image_valid_fraction": 0.7310662615740741
+  },
+  {
+    "a": 30,
+    "b": 32,
+    "hemisphere": 1,
+    "baseline_m": 5.349108049068498,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 32,
+    "b": 34,
+    "hemisphere": 0,
+    "baseline_m": 2.3115094513204486,
+    "status": "processed",
+    "points": 6506,
+    "virtual_focal": 287.0273913033487,
+    "image_valid_fraction": 1.0
+  },
+  {
+    "a": 32,
+    "b": 34,
+    "hemisphere": 1,
+    "baseline_m": 2.3115094513204486,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 34,
+    "b": 36,
+    "status": "pose_gate"
+  },
+  {
+    "a": 36,
+    "b": 38,
+    "hemisphere": 0,
+    "baseline_m": 2.478865730653924,
+    "status": "processed",
+    "points": 13724,
+    "virtual_focal": 185.54390265259488,
+    "image_valid_fraction": 0.6986226851851852
+  },
+  {
+    "a": 36,
+    "b": 38,
+    "hemisphere": 1,
+    "baseline_m": 2.478865730653924,
+    "status": "processed",
+    "points": 19344,
+    "virtual_focal": 167.90563089945607,
+    "image_valid_fraction": 0.6501663773148149
+  },
+  {
+    "a": 38,
+    "b": 40,
+    "hemisphere": 0,
+    "baseline_m": 6.370757994732308,
+    "status": "processed",
+    "points": 1662,
+    "virtual_focal": 165.2101597337967,
+    "image_valid_fraction": 0.8066116898148148
+  },
+  {
+    "a": 38,
+    "b": 40,
+    "hemisphere": 1,
+    "baseline_m": 6.370757994732308,
+    "status": "processed",
+    "points": 19194,
+    "virtual_focal": 163.07599454363213,
+    "image_valid_fraction": 0.7723972800925926
+  },
+  {
+    "a": 40,
+    "b": 42,
+    "hemisphere": 0,
+    "baseline_m": 4.084841367200488,
+    "status": "processed",
+    "points": 11709,
+    "virtual_focal": 191.89982590537002,
+    "image_valid_fraction": 0.7708680555555556
+  },
+  {
+    "a": 40,
+    "b": 42,
+    "hemisphere": 1,
+    "baseline_m": 4.084841367200488,
+    "status": "processed",
+    "points": 16751,
+    "virtual_focal": 196.5783065499213,
+    "image_valid_fraction": 0.7726374421296296
+  },
+  {
+    "a": 42,
+    "b": 44,
+    "hemisphere": 0,
+    "baseline_m": 3.5194492737456176,
+    "status": "processed",
+    "points": 16110,
+    "virtual_focal": 194.39912038133943,
+    "image_valid_fraction": 0.735970775462963
+  },
+  {
+    "a": 42,
+    "b": 44,
+    "hemisphere": 1,
+    "baseline_m": 3.5194492737456176,
+    "status": "processed",
+    "points": 22479,
+    "virtual_focal": 181.75098022971773,
+    "image_valid_fraction": 0.7592361111111111
+  },
+  {
+    "a": 44,
+    "b": 46,
+    "hemisphere": 0,
+    "baseline_m": 4.5199910892625255,
+    "status": "processed",
+    "points": 3069,
+    "virtual_focal": 154.35654439945222,
+    "image_valid_fraction": 0.7739916087962962
+  },
+  {
+    "a": 44,
+    "b": 46,
+    "hemisphere": 1,
+    "baseline_m": 4.5199910892625255,
+    "status": "processed",
+    "points": 19528,
+    "virtual_focal": 152.64744042302024,
+    "image_valid_fraction": 0.7614105902777778
+  },
+  {
+    "a": 46,
+    "b": 48,
+    "hemisphere": 0,
+    "baseline_m": 3.8329280327935087,
+    "status": "processed",
+    "points": 20628,
+    "virtual_focal": 182.2744564724731,
+    "image_valid_fraction": 0.6969097222222222
+  },
+  {
+    "a": 46,
+    "b": 48,
+    "hemisphere": 1,
+    "baseline_m": 3.8329280327935087,
+    "status": "processed",
+    "points": 10608,
+    "virtual_focal": 175.80080953079045,
+    "image_valid_fraction": 0.7027473958333333
+  },
+  {
+    "a": 48,
+    "b": 50,
+    "hemisphere": 0,
+    "baseline_m": 4.130323560694662,
+    "status": "processed",
+    "points": 13418,
+    "virtual_focal": 175.8901705541768,
+    "image_valid_fraction": 0.6706380208333333
+  },
+  {
+    "a": 48,
+    "b": 50,
+    "hemisphere": 1,
+    "baseline_m": 4.130323560694662,
+    "status": "processed",
+    "points": 9271,
+    "virtual_focal": 176.8474037729813,
+    "image_valid_fraction": 0.6707349537037037
+  },
+  {
+    "a": 50,
+    "b": 52,
+    "hemisphere": 0,
+    "baseline_m": 3.681622053761476,
+    "status": "processed",
+    "points": 21220,
+    "virtual_focal": 176.3951635940493,
+    "image_valid_fraction": 0.799408275462963
+  },
+  {
+    "a": 50,
+    "b": 52,
+    "hemisphere": 1,
+    "baseline_m": 3.681622053761476,
+    "status": "processed",
+    "points": 2518,
+    "virtual_focal": 156.2805201239116,
+    "image_valid_fraction": 0.9325303819444445
+  },
+  {
+    "a": 52,
+    "b": 54,
+    "hemisphere": 0,
+    "baseline_m": 1.3780104918962055,
+    "status": "processed",
+    "points": 51040,
+    "virtual_focal": 159.2071432345046,
+    "image_valid_fraction": 0.7958695023148148
+  },
+  {
+    "a": 52,
+    "b": 54,
+    "hemisphere": 1,
+    "baseline_m": 1.3780104918962055,
+    "status": "processed",
+    "points": 9727,
+    "virtual_focal": 152.55033128994575,
+    "image_valid_fraction": 0.7420240162037037
+  },
+  {
+    "a": 54,
+    "b": 56,
+    "hemisphere": 0,
+    "baseline_m": 3.661755523513501,
+    "status": "processed",
+    "points": 13135,
+    "virtual_focal": 164.83575032920285,
+    "image_valid_fraction": 0.6552936921296296
+  },
+  {
+    "a": 54,
+    "b": 56,
+    "hemisphere": 1,
+    "baseline_m": 3.661755523513501,
+    "status": "processed",
+    "points": 27715,
+    "virtual_focal": 169.093053715748,
+    "image_valid_fraction": 0.6708695023148148
+  },
+  {
+    "a": 56,
+    "b": 58,
+    "hemisphere": 0,
+    "baseline_m": 3.0586455894148084,
+    "status": "processed",
+    "points": 12939,
+    "virtual_focal": 180.4652198765292,
+    "image_valid_fraction": 0.9291594328703704
+  },
+  {
+    "a": 56,
+    "b": 58,
+    "hemisphere": 1,
+    "baseline_m": 3.0586455894148084,
+    "status": "processed",
+    "points": 4775,
+    "virtual_focal": 166.40348640134866,
+    "image_valid_fraction": 0.6530960648148149
+  },
+  {
+    "a": 58,
+    "b": 60,
+    "hemisphere": 0,
+    "baseline_m": 2.8852251453809186,
+    "status": "processed",
+    "points": 3017,
+    "virtual_focal": 176.10538018250674,
+    "image_valid_fraction": 0.9204817708333334
+  },
+  {
+    "a": 58,
+    "b": 60,
+    "hemisphere": 1,
+    "baseline_m": 2.8852251453809186,
+    "status": "processed",
+    "points": 17090,
+    "virtual_focal": 165.87315958540356,
+    "image_valid_fraction": 0.6716796875
+  },
+  {
+    "a": 60,
+    "b": 62,
+    "hemisphere": 0,
+    "baseline_m": 1.6334929509675802,
+    "status": "processed",
+    "points": 9543,
+    "virtual_focal": 170.57232637770656,
+    "image_valid_fraction": 0.6727358217592593
+  },
+  {
+    "a": 60,
+    "b": 62,
+    "hemisphere": 1,
+    "baseline_m": 1.6334929509675802,
+    "status": "processed",
+    "points": 28974,
+    "virtual_focal": 168.78278992530292,
+    "image_valid_fraction": 0.6703226273148148
+  },
+  {
+    "a": 62,
+    "b": 64,
+    "hemisphere": 0,
+    "baseline_m": 4.478333129964658,
+    "status": "processed",
+    "points": 5118,
+    "virtual_focal": 174.9337293960058,
+    "image_valid_fraction": 0.7773263888888889
+  },
+  {
+    "a": 62,
+    "b": 64,
+    "hemisphere": 1,
+    "baseline_m": 4.478333129964658,
+    "status": "processed",
+    "points": 15713,
+    "virtual_focal": 165.12551583317722,
+    "image_valid_fraction": 0.9389279513888888
+  },
+  {
+    "a": 64,
+    "b": 66,
+    "hemisphere": 0,
+    "baseline_m": 2.940548000502091,
+    "status": "processed",
+    "points": 19781,
+    "virtual_focal": 174.85362023255126,
+    "image_valid_fraction": 0.6694458912037037
+  },
+  {
+    "a": 64,
+    "b": 66,
+    "hemisphere": 1,
+    "baseline_m": 2.940548000502091,
+    "status": "processed",
+    "points": 23244,
+    "virtual_focal": 180.00954759051055,
+    "image_valid_fraction": 0.6784722222222223
+  },
+  {
+    "a": 66,
+    "b": 68,
+    "hemisphere": 0,
+    "baseline_m": 4.892460822802606,
+    "status": "processed",
+    "points": 17637,
+    "virtual_focal": 175.86087687240848,
+    "image_valid_fraction": 0.7814973958333333
+  },
+  {
+    "a": 66,
+    "b": 68,
+    "hemisphere": 1,
+    "baseline_m": 4.892460822802606,
+    "status": "processed",
+    "points": 3839,
+    "virtual_focal": 163.14582189686197,
+    "image_valid_fraction": 0.9379354745370371
+  },
+  {
+    "a": 68,
+    "b": 70,
+    "hemisphere": 0,
+    "baseline_m": 3.297325398993968,
+    "status": "processed",
+    "points": 7888,
+    "virtual_focal": 172.3096399528973,
+    "image_valid_fraction": 0.6681741898148148
+  },
+  {
+    "a": 68,
+    "b": 70,
+    "hemisphere": 1,
+    "baseline_m": 3.297325398993968,
+    "status": "processed",
+    "points": 21022,
+    "virtual_focal": 180.59693357132662,
+    "image_valid_fraction": 0.6763874421296296
+  },
+  {
+    "a": 70,
+    "b": 72,
+    "hemisphere": 0,
+    "baseline_m": 8.16778935331747,
+    "status": "processed",
+    "points": 15407,
+    "virtual_focal": 165.93596937420347,
+    "image_valid_fraction": 0.8061863425925926
+  },
+  {
+    "a": 70,
+    "b": 72,
+    "hemisphere": 1,
+    "baseline_m": 8.16778935331747,
+    "status": "processed",
+    "points": 2088,
+    "virtual_focal": 143.23202090238632,
+    "image_valid_fraction": 0.7132624421296296
+  },
+  {
+    "a": 72,
+    "b": 74,
+    "hemisphere": 0,
+    "baseline_m": 1.8887782030108113,
+    "status": "processed",
+    "points": 12676,
+    "virtual_focal": 173.29072933836167,
+    "image_valid_fraction": 0.6689178240740741
+  },
+  {
+    "a": 72,
+    "b": 74,
+    "hemisphere": 1,
+    "baseline_m": 1.8887782030108113,
+    "status": "processed",
+    "points": 35374,
+    "virtual_focal": 180.261827563123,
+    "image_valid_fraction": 0.6980396412037037
+  },
+  {
+    "a": 74,
+    "b": 76,
+    "hemisphere": 0,
+    "baseline_m": 3.2958093710479934,
+    "status": "processed",
+    "points": 7136,
+    "virtual_focal": 170.82156510579037,
+    "image_valid_fraction": 0.7598379629629629
+  },
+  {
+    "a": 74,
+    "b": 76,
+    "hemisphere": 1,
+    "baseline_m": 3.2958093710479934,
+    "status": "processed",
+    "points": 17539,
+    "virtual_focal": 165.9424700085427,
+    "image_valid_fraction": 0.920853587962963
+  },
+  {
+    "a": 76,
+    "b": 78,
+    "hemisphere": 0,
+    "baseline_m": 3.951768392947022,
+    "status": "processed",
+    "points": 24052,
+    "virtual_focal": 183.00188004239473,
+    "image_valid_fraction": 0.6966160300925925
+  },
+  {
+    "a": 76,
+    "b": 78,
+    "hemisphere": 1,
+    "baseline_m": 3.951768392947022,
+    "status": "processed",
+    "points": 14267,
+    "virtual_focal": 168.49263705079667,
+    "image_valid_fraction": 0.6517259837962963
+  },
+  {
+    "a": 78,
+    "b": 80,
+    "hemisphere": 0,
+    "baseline_m": 8.97372481814849,
+    "status": "processed",
+    "points": 1037,
+    "virtual_focal": 176.65049159762225,
+    "image_valid_fraction": 0.9037094907407407
+  },
+  {
+    "a": 78,
+    "b": 80,
+    "hemisphere": 1,
+    "baseline_m": 8.97372481814849,
+    "status": "processed",
+    "points": 4688,
+    "virtual_focal": 161.69564067219926,
+    "image_valid_fraction": 0.6202314814814814
+  },
+  {
+    "a": 80,
+    "b": 82,
+    "hemisphere": 0,
+    "baseline_m": 3.590549874096684,
+    "status": "processed",
+    "points": 40785,
+    "virtual_focal": 172.13472707156853,
+    "image_valid_fraction": 0.6674479166666667
+  },
+  {
+    "a": 80,
+    "b": 82,
+    "hemisphere": 1,
+    "baseline_m": 3.590549874096684,
+    "status": "processed",
+    "points": 41382,
+    "virtual_focal": 179.52246192493303,
+    "image_valid_fraction": 0.6749479166666666
+  },
+  {
+    "a": 82,
+    "b": 84,
+    "hemisphere": 0,
+    "baseline_m": 3.3937792631068233,
+    "status": "processed",
+    "points": 39323,
+    "virtual_focal": 170.53440129458053,
+    "image_valid_fraction": 0.6620674189814815
+  },
+  {
+    "a": 82,
+    "b": 84,
+    "hemisphere": 1,
+    "baseline_m": 3.3937792631068233,
+    "status": "processed",
+    "points": 47523,
+    "virtual_focal": 179.80839185076914,
+    "image_valid_fraction": 0.6755656828703703
+  },
+  {
+    "a": 84,
+    "b": 86,
+    "hemisphere": 0,
+    "baseline_m": 2.6693402523778604,
+    "status": "processed",
+    "points": 46222,
+    "virtual_focal": 176.74490076340572,
+    "image_valid_fraction": 0.6291145833333334
+  },
+  {
+    "a": 84,
+    "b": 86,
+    "hemisphere": 1,
+    "baseline_m": 2.6693402523778604,
+    "status": "processed",
+    "points": 23874,
+    "virtual_focal": 262.4513922687249,
+    "image_valid_fraction": 0.9804123263888889
+  },
+  {
+    "a": 1,
+    "b": 3,
+    "hemisphere": 0,
+    "baseline_m": 1.359374147645757,
+    "status": "processed",
+    "points": 18357,
+    "virtual_focal": 169.13287630070158,
+    "image_valid_fraction": 0.6571759259259259
+  },
+  {
+    "a": 1,
+    "b": 3,
+    "hemisphere": 1,
+    "baseline_m": 1.359374147645757,
+    "status": "processed",
+    "points": 19198,
+    "virtual_focal": 173.31914516052134,
+    "image_valid_fraction": 0.669877025462963
+  },
+  {
+    "a": 3,
+    "b": 5,
+    "hemisphere": 0,
+    "baseline_m": 0.7699732153651925,
+    "status": "processed",
+    "points": 22716,
+    "virtual_focal": 167.675781954981,
+    "image_valid_fraction": 0.6410344328703703
+  },
+  {
+    "a": 3,
+    "b": 5,
+    "hemisphere": 1,
+    "baseline_m": 0.7699732153651925,
+    "status": "processed",
+    "points": 22764,
+    "virtual_focal": 173.80996719883981,
+    "image_valid_fraction": 0.6754065393518518
+  },
+  {
+    "a": 5,
+    "b": 7,
+    "hemisphere": 0,
+    "baseline_m": 6.965832862650656,
+    "status": "processed",
+    "points": 4003,
+    "virtual_focal": 252.35401786352298,
+    "image_valid_fraction": 0.9834172453703703
+  },
+  {
+    "a": 5,
+    "b": 7,
+    "hemisphere": 1,
+    "baseline_m": 6.965832862650656,
+    "status": "processed",
+    "points": 4892,
+    "virtual_focal": 261.88548310498703,
+    "image_valid_fraction": 0.7715017361111111
+  },
+  {
+    "a": 7,
+    "b": 9,
+    "hemisphere": 0,
+    "baseline_m": 2.858690173117994,
+    "status": "processed",
+    "points": 12064,
+    "virtual_focal": 160.3961500200104,
+    "image_valid_fraction": 0.6360344328703704
+  },
+  {
+    "a": 7,
+    "b": 9,
+    "hemisphere": 1,
+    "baseline_m": 2.858690173117994,
+    "status": "processed",
+    "points": 20421,
+    "virtual_focal": 166.95065921828837,
+    "image_valid_fraction": 0.6591710069444444
+  },
+  {
+    "a": 9,
+    "b": 11,
+    "hemisphere": 0,
+    "baseline_m": 4.228421166776517,
+    "status": "processed",
+    "points": 20317,
+    "virtual_focal": 237.96386165946845,
+    "image_valid_fraction": 0.8423336226851852
+  },
+  {
+    "a": 9,
+    "b": 11,
+    "hemisphere": 1,
+    "baseline_m": 4.228421166776517,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 11,
+    "b": 13,
+    "hemisphere": 0,
+    "baseline_m": 4.675025063414823,
+    "status": "processed",
+    "points": 4956,
+    "virtual_focal": 263.1548290646417,
+    "image_valid_fraction": 0.9810894097222222
+  },
+  {
+    "a": 11,
+    "b": 13,
+    "hemisphere": 1,
+    "baseline_m": 4.675025063414823,
+    "status": "processed",
+    "points": 7451,
+    "virtual_focal": 261.7510246731747,
+    "image_valid_fraction": 0.7728877314814815
+  },
+  {
+    "a": 13,
+    "b": 15,
+    "hemisphere": 0,
+    "baseline_m": 6.202790451280323,
+    "status": "processed",
+    "points": 6009,
+    "virtual_focal": 281.8535753648554,
+    "image_valid_fraction": 0.8804311342592592
+  },
+  {
+    "a": 13,
+    "b": 15,
+    "hemisphere": 1,
+    "baseline_m": 6.202790451280323,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 15,
+    "b": 17,
+    "hemisphere": 0,
+    "baseline_m": 3.198236871708957,
+    "status": "processed",
+    "points": 3697,
+    "virtual_focal": 177.60867860995901,
+    "image_valid_fraction": 0.6007537615740741
+  },
+  {
+    "a": 15,
+    "b": 17,
+    "hemisphere": 1,
+    "baseline_m": 3.198236871708957,
+    "status": "processed",
+    "points": 1155,
+    "virtual_focal": 197.5677594544764,
+    "image_valid_fraction": 0.6057942708333334
+  },
+  {
+    "a": 17,
+    "b": 19,
+    "hemisphere": 0,
+    "baseline_m": 3.83424645267655,
+    "status": "processed",
+    "points": 9869,
+    "virtual_focal": 223.14281071946706,
+    "image_valid_fraction": 0.8750245949074074
+  },
+  {
+    "a": 17,
+    "b": 19,
+    "hemisphere": 1,
+    "baseline_m": 3.83424645267655,
+    "status": "processed",
+    "points": 2605,
+    "virtual_focal": 245.95261308036285,
+    "image_valid_fraction": 0.5453125
+  },
+  {
+    "a": 19,
+    "b": 21,
+    "hemisphere": 0,
+    "baseline_m": 4.169292120908563,
+    "status": "processed",
+    "points": 15857,
+    "virtual_focal": 172.6342856791002,
+    "image_valid_fraction": 0.6655381944444444
+  },
+  {
+    "a": 19,
+    "b": 21,
+    "hemisphere": 1,
+    "baseline_m": 4.169292120908563,
+    "status": "processed",
+    "points": 32509,
+    "virtual_focal": 171.05731013064238,
+    "image_valid_fraction": 0.6629311342592593
+  },
+  {
+    "a": 21,
+    "b": 23,
+    "hemisphere": 0,
+    "baseline_m": 2.0377440656233508,
+    "status": "processed",
+    "points": 15057,
+    "virtual_focal": 184.66190253162168,
+    "image_valid_fraction": 0.7279730902777778
+  },
+  {
+    "a": 21,
+    "b": 23,
+    "hemisphere": 1,
+    "baseline_m": 2.0377440656233508,
+    "status": "processed",
+    "points": 11968,
+    "virtual_focal": 175.75495586812085,
+    "image_valid_fraction": 0.6788368055555556
+  },
+  {
+    "a": 23,
+    "b": 25,
+    "hemisphere": 0,
+    "baseline_m": 1.9733911487828386,
+    "status": "processed",
+    "points": 13204,
+    "virtual_focal": 198.14726566684604,
+    "image_valid_fraction": 0.7945211226851852
+  },
+  {
+    "a": 23,
+    "b": 25,
+    "hemisphere": 1,
+    "baseline_m": 1.9733911487828386,
+    "status": "processed",
+    "points": 7278,
+    "virtual_focal": 246.7898948826042,
+    "image_valid_fraction": 0.8524305555555556
+  },
+  {
+    "a": 25,
+    "b": 27,
+    "hemisphere": 0,
+    "baseline_m": 3.5637919202793222,
+    "status": "processed",
+    "points": 14350,
+    "virtual_focal": 192.90729244945393,
+    "image_valid_fraction": 0.7803240740740741
+  },
+  {
+    "a": 25,
+    "b": 27,
+    "hemisphere": 1,
+    "baseline_m": 3.5637919202793222,
+    "status": "processed",
+    "points": 39349,
+    "virtual_focal": 187.38468765038186,
+    "image_valid_fraction": 0.7199450231481481
+  },
+  {
+    "a": 27,
+    "b": 29,
+    "hemisphere": 0,
+    "baseline_m": 3.483284627612117,
+    "status": "processed",
+    "points": 25347,
+    "virtual_focal": 195.43562153176705,
+    "image_valid_fraction": 0.7921629050925926
+  },
+  {
+    "a": 27,
+    "b": 29,
+    "hemisphere": 1,
+    "baseline_m": 3.483284627612117,
+    "status": "processed",
+    "points": 39167,
+    "virtual_focal": 181.14522750975812,
+    "image_valid_fraction": 0.7114467592592593
+  },
+  {
+    "a": 29,
+    "b": 31,
+    "hemisphere": 0,
+    "baseline_m": 3.8402373765804843,
+    "status": "processed",
+    "points": 31522,
+    "virtual_focal": 170.41214456307605,
+    "image_valid_fraction": 0.655261863425926
+  },
+  {
+    "a": 29,
+    "b": 31,
+    "hemisphere": 1,
+    "baseline_m": 3.8402373765804843,
+    "status": "processed",
+    "points": 27256,
+    "virtual_focal": 172.56499747963892,
+    "image_valid_fraction": 0.6741131365740741
+  },
+  {
+    "a": 31,
+    "b": 33,
+    "hemisphere": 0,
+    "baseline_m": 5.4069023224332575,
+    "status": "processed",
+    "points": 4966,
+    "virtual_focal": 290.6134430123287,
+    "image_valid_fraction": 0.7935460069444444
+  },
+  {
+    "a": 31,
+    "b": 33,
+    "hemisphere": 1,
+    "baseline_m": 5.4069023224332575,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 33,
+    "b": 35,
+    "hemisphere": 0,
+    "baseline_m": 2.3698456459398427,
+    "status": "processed",
+    "points": 4330,
+    "virtual_focal": 293.73054042227557,
+    "image_valid_fraction": 1.0
+  },
+  {
+    "a": 33,
+    "b": 35,
+    "hemisphere": 1,
+    "baseline_m": 2.3698456459398427,
+    "status": "no_finite_common_virtual_view"
+  },
+  {
+    "a": 35,
+    "b": 37,
+    "status": "pose_gate"
+  },
+  {
+    "a": 37,
+    "b": 39,
+    "hemisphere": 0,
+    "baseline_m": 2.4780883986986844,
+    "status": "processed",
+    "points": 13080,
+    "virtual_focal": 177.90670513467919,
+    "image_valid_fraction": 0.6774913194444444
+  },
+  {
+    "a": 37,
+    "b": 39,
+    "hemisphere": 1,
+    "baseline_m": 2.4780883986986844,
+    "status": "processed",
+    "points": 19967,
+    "virtual_focal": 174.03435316522004,
+    "image_valid_fraction": 0.6658608217592593
+  },
+  {
+    "a": 39,
+    "b": 41,
+    "hemisphere": 0,
+    "baseline_m": 6.374292384648733,
+    "status": "processed",
+    "points": 11636,
+    "virtual_focal": 166.9705902549933,
+    "image_valid_fraction": 0.6692144097222222
+  },
+  {
+    "a": 39,
+    "b": 41,
+    "hemisphere": 1,
+    "baseline_m": 6.374292384648733,
+    "status": "processed",
+    "points": 15272,
+    "virtual_focal": 169.83633490809208,
+    "image_valid_fraction": 0.6809736689814815
+  },
+  {
+    "a": 41,
+    "b": 43,
+    "hemisphere": 0,
+    "baseline_m": 4.067983915376039,
+    "status": "processed",
+    "points": 9932,
+    "virtual_focal": 182.00287294909094,
+    "image_valid_fraction": 0.7482855902777777
+  },
+  {
+    "a": 41,
+    "b": 43,
+    "hemisphere": 1,
+    "baseline_m": 4.067983915376039,
+    "status": "processed",
+    "points": 17350,
+    "virtual_focal": 222.33526657602408,
+    "image_valid_fraction": 0.8209389467592593
+  },
+  {
+    "a": 43,
+    "b": 45,
+    "hemisphere": 0,
+    "baseline_m": 3.533323390884446,
+    "status": "processed",
+    "points": 11091,
+    "virtual_focal": 178.53396655753966,
+    "image_valid_fraction": 0.7130353009259259
+  },
+  {
+    "a": 43,
+    "b": 45,
+    "hemisphere": 1,
+    "baseline_m": 3.533323390884446,
+    "status": "processed",
+    "points": 15574,
+    "virtual_focal": 183.37781721263087,
+    "image_valid_fraction": 0.7670978009259259
+  },
+  {
+    "a": 45,
+    "b": 47,
+    "hemisphere": 0,
+    "baseline_m": 4.520350416737539,
+    "status": "processed",
+    "points": 17436,
+    "virtual_focal": 169.21671608632838,
+    "image_valid_fraction": 0.661015625
+  },
+  {
+    "a": 45,
+    "b": 47,
+    "hemisphere": 1,
+    "baseline_m": 4.520350416737539,
+    "status": "processed",
+    "points": 14698,
+    "virtual_focal": 160.65150895141034,
+    "image_valid_fraction": 0.6415118634259259
+  },
+  {
+    "a": 47,
+    "b": 49,
+    "hemisphere": 0,
+    "baseline_m": 3.837407520001838,
+    "status": "processed",
+    "points": 19637,
+    "virtual_focal": 168.12066471758283,
+    "image_valid_fraction": 0.6674725115740741
+  },
+  {
+    "a": 47,
+    "b": 49,
+    "hemisphere": 1,
+    "baseline_m": 3.837407520001838,
+    "status": "processed",
+    "points": 12189,
+    "virtual_focal": 167.89468802749036,
+    "image_valid_fraction": 0.6900564236111111
+  },
+  {
+    "a": 49,
+    "b": 51,
+    "hemisphere": 0,
+    "baseline_m": 4.130157109504868,
+    "status": "processed",
+    "points": 13088,
+    "virtual_focal": 161.11979153763795,
+    "image_valid_fraction": 0.6366550925925926
+  },
+  {
+    "a": 49,
+    "b": 51,
+    "hemisphere": 1,
+    "baseline_m": 4.130157109504868,
+    "status": "processed",
+    "points": 10006,
+    "virtual_focal": 167.17589346962274,
+    "image_valid_fraction": 0.6560054976851852
+  },
+  {
+    "a": 51,
+    "b": 53,
+    "hemisphere": 0,
+    "baseline_m": 3.6849210852162977,
+    "status": "processed",
+    "points": 19329,
+    "virtual_focal": 178.13787662609445,
+    "image_valid_fraction": 0.809230324074074
+  },
+  {
+    "a": 51,
+    "b": 53,
+    "hemisphere": 1,
+    "baseline_m": 3.6849210852162977,
+    "status": "processed",
+    "points": 2852,
+    "virtual_focal": 153.62135157217872,
+    "image_valid_fraction": 0.9401171875
+  },
+  {
+    "a": 53,
+    "b": 55,
+    "hemisphere": 0,
+    "baseline_m": 1.376931148915516,
+    "status": "processed",
+    "points": 7406,
+    "virtual_focal": 172.53912810343334,
+    "image_valid_fraction": 0.6671310763888889
+  },
+  {
+    "a": 53,
+    "b": 55,
+    "hemisphere": 1,
+    "baseline_m": 1.376931148915516,
+    "status": "processed",
+    "points": 31494,
+    "virtual_focal": 180.32794433265548,
+    "image_valid_fraction": 0.6823726851851852
+  },
+  {
+    "a": 55,
+    "b": 57,
+    "hemisphere": 0,
+    "baseline_m": 3.6635372468782403,
+    "status": "processed",
+    "points": 13997,
+    "virtual_focal": 167.96412066722831,
+    "image_valid_fraction": 0.6560387731481482
+  },
+  {
+    "a": 55,
+    "b": 57,
+    "hemisphere": 1,
+    "baseline_m": 3.6635372468782403,
+    "status": "processed",
+    "points": 28251,
+    "virtual_focal": 164.46890216142336,
+    "image_valid_fraction": 0.6649392361111112
+  },
+  {
+    "a": 57,
+    "b": 59,
+    "hemisphere": 0,
+    "baseline_m": 3.0585963717642857,
+    "status": "processed",
+    "points": 13307,
+    "virtual_focal": 181.78663221985286,
+    "image_valid_fraction": 0.9214091435185185
+  },
+  {
+    "a": 57,
+    "b": 59,
+    "hemisphere": 1,
+    "baseline_m": 3.0585963717642857,
+    "status": "processed",
+    "points": 4368,
+    "virtual_focal": 160.12599974202368,
+    "image_valid_fraction": 0.5857450810185185
+  },
+  {
+    "a": 59,
+    "b": 61,
+    "hemisphere": 0,
+    "baseline_m": 2.8838365466337845,
+    "status": "processed",
+    "points": 5625,
+    "virtual_focal": 167.20342344078108,
+    "image_valid_fraction": 0.6261747685185185
+  },
+  {
+    "a": 59,
+    "b": 61,
+    "hemisphere": 1,
+    "baseline_m": 2.8838365466337845,
+    "status": "processed",
+    "points": 29703,
+    "virtual_focal": 177.33153592876033,
+    "image_valid_fraction": 0.6412254050925926
+  },
+  {
+    "a": 61,
+    "b": 63,
+    "hemisphere": 0,
+    "baseline_m": 1.6360363302252072,
+    "status": "processed",
+    "points": 11306,
+    "virtual_focal": 174.104422659872,
+    "image_valid_fraction": 0.6738628472222222
+  },
+  {
+    "a": 61,
+    "b": 63,
+    "hemisphere": 1,
+    "baseline_m": 1.6360363302252072,
+    "status": "processed",
+    "points": 33286,
+    "virtual_focal": 175.64547941353834,
+    "image_valid_fraction": 0.6885257523148148
+  },
+  {
+    "a": 63,
+    "b": 65,
+    "hemisphere": 0,
+    "baseline_m": 4.479728442473314,
+    "status": "processed",
+    "points": 14335,
+    "virtual_focal": 166.35798467363705,
+    "image_valid_fraction": 0.6268938078703704
+  },
+  {
+    "a": 63,
+    "b": 65,
+    "hemisphere": 1,
+    "baseline_m": 4.479728442473314,
+    "status": "processed",
+    "points": 11367,
+    "virtual_focal": 167.5583124243322,
+    "image_valid_fraction": 0.632193287037037
+  },
+  {
+    "a": 65,
+    "b": 67,
+    "hemisphere": 0,
+    "baseline_m": 2.9407752733802655,
+    "status": "processed",
+    "points": 16332,
+    "virtual_focal": 161.4197768398324,
+    "image_valid_fraction": 0.6372583912037038
+  },
+  {
+    "a": 65,
+    "b": 67,
+    "hemisphere": 1,
+    "baseline_m": 2.9407752733802655,
+    "status": "processed",
+    "points": 22802,
+    "virtual_focal": 166.9753342572745,
+    "image_valid_fraction": 0.6571889467592592
+  },
+  {
+    "a": 67,
+    "b": 69,
+    "hemisphere": 0,
+    "baseline_m": 4.891489347291448,
+    "status": "processed",
+    "points": 18179,
+    "virtual_focal": 181.80987429015266,
+    "image_valid_fraction": 0.8000868055555556
+  },
+  {
+    "a": 67,
+    "b": 69,
+    "hemisphere": 1,
+    "baseline_m": 4.891489347291448,
+    "status": "processed",
+    "points": 3732,
+    "virtual_focal": 162.29100787800792,
+    "image_valid_fraction": 0.9436516203703704
+  },
+  {
+    "a": 69,
+    "b": 71,
+    "hemisphere": 0,
+    "baseline_m": 3.2970508944345864,
+    "status": "processed",
+    "points": 7703,
+    "virtual_focal": 166.64937979044078,
+    "image_valid_fraction": 0.6493373842592592
+  },
+  {
+    "a": 69,
+    "b": 71,
+    "hemisphere": 1,
+    "baseline_m": 3.2970508944345864,
+    "status": "processed",
+    "points": 17721,
+    "virtual_focal": 170.15360293735344,
+    "image_valid_fraction": 0.6592737268518518
+  },
+  {
+    "a": 71,
+    "b": 73,
+    "hemisphere": 0,
+    "baseline_m": 8.167268243618862,
+    "status": "processed",
+    "points": 15081,
+    "virtual_focal": 167.5126802682668,
+    "image_valid_fraction": 0.8048133680555556
+  },
+  {
+    "a": 71,
+    "b": 73,
+    "hemisphere": 1,
+    "baseline_m": 8.167268243618862,
+    "status": "processed",
+    "points": 2113,
+    "virtual_focal": 139.70417342657106,
+    "image_valid_fraction": 0.6947945601851852
+  },
+  {
+    "a": 73,
+    "b": 75,
+    "hemisphere": 0,
+    "baseline_m": 1.8909849790774071,
+    "status": "processed",
+    "points": 13226,
+    "virtual_focal": 167.2841164002733,
+    "image_valid_fraction": 0.6533883101851852
+  },
+  {
+    "a": 73,
+    "b": 75,
+    "hemisphere": 1,
+    "baseline_m": 1.8909849790774071,
+    "status": "processed",
+    "points": 34181,
+    "virtual_focal": 172.15150490620618,
+    "image_valid_fraction": 0.6872106481481481
+  },
+  {
+    "a": 75,
+    "b": 77,
+    "hemisphere": 0,
+    "baseline_m": 3.2959984498712016,
+    "status": "processed",
+    "points": 18818,
+    "virtual_focal": 160.48541946111845,
+    "image_valid_fraction": 0.6125853587962963
+  },
+  {
+    "a": 75,
+    "b": 77,
+    "hemisphere": 1,
+    "baseline_m": 3.2959984498712016,
+    "status": "processed",
+    "points": 17704,
+    "virtual_focal": 163.65630744380417,
+    "image_valid_fraction": 0.6231770833333333
+  },
+  {
+    "a": 77,
+    "b": 79,
+    "hemisphere": 0,
+    "baseline_m": 3.9508086220902667,
+    "status": "processed",
+    "points": 32561,
+    "virtual_focal": 179.23750948957814,
+    "image_valid_fraction": 0.6802416087962962
+  },
+  {
+    "a": 77,
+    "b": 79,
+    "hemisphere": 1,
+    "baseline_m": 3.9508086220902667,
+    "status": "processed",
+    "points": 11126,
+    "virtual_focal": 172.80558481207166,
+    "image_valid_fraction": 0.6642983217592593
+  },
+  {
+    "a": 79,
+    "b": 81,
+    "hemisphere": 0,
+    "baseline_m": 8.973234366828878,
+    "status": "processed",
+    "points": 1858,
+    "virtual_focal": 175.70153318224214,
+    "image_valid_fraction": 0.9115234375
+  },
+  {
+    "a": 79,
+    "b": 81,
+    "hemisphere": 1,
+    "baseline_m": 8.973234366828878,
+    "status": "processed",
+    "points": 9783,
+    "virtual_focal": 163.3348572356034,
+    "image_valid_fraction": 0.6608289930555555
+  },
+  {
+    "a": 81,
+    "b": 83,
+    "hemisphere": 0,
+    "baseline_m": 3.590310549843725,
+    "status": "processed",
+    "points": 41341,
+    "virtual_focal": 170.0710368739736,
+    "image_valid_fraction": 0.6566710069444445
+  },
+  {
+    "a": 81,
+    "b": 83,
+    "hemisphere": 1,
+    "baseline_m": 3.590310549843725,
+    "status": "processed",
+    "points": 44169,
+    "virtual_focal": 172.18894693626436,
+    "image_valid_fraction": 0.6642201967592593
+  },
+  {
+    "a": 83,
+    "b": 85,
+    "hemisphere": 0,
+    "baseline_m": 3.3938596239125065,
+    "status": "processed",
+    "points": 42367,
+    "virtual_focal": 172.38398940161548,
+    "image_valid_fraction": 0.6595298032407407
+  },
+  {
+    "a": 83,
+    "b": 85,
+    "hemisphere": 1,
+    "baseline_m": 3.3938596239125065,
+    "status": "processed",
+    "points": 37773,
+    "virtual_focal": 171.02312994475778,
+    "image_valid_fraction": 0.6621469907407408
+  },
+  {
+    "a": 85,
+    "b": 87,
+    "hemisphere": 0,
+    "baseline_m": 2.649866089770163,
+    "status": "processed",
+    "points": 50473,
+    "virtual_focal": 195.1246496555891,
+    "image_valid_fraction": 0.9181495949074074
+  },
+  {
+    "a": 85,
+    "b": 87,
+    "hemisphere": 1,
+    "baseline_m": 2.649866089770163,
+    "status": "processed",
+    "points": 9658,
+    "virtual_focal": 176.95405839198162,
+    "image_valid_fraction": 0.6066594328703704
+  }
+]

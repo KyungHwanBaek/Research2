@@ -1,0 +1,336 @@
+[
+  {
+    "sequence": "09-08-17-27-33",
+    "images": [
+      {
+        "member": "09-08-17-27-33/17_39_56_127/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_56_127.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_33_31_521/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_33_31_521.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_33_01_938/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_33_01_938.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_35_42_954/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_42_954.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_47_037/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_47_037.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_40_09_044/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_40_09_044.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_38_38_124/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_38_124.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_07_037/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_07_037.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_27_47_939/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_47_939.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_27_38_106/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_38_106.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_32_08_021/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_32_08_021.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_39_02_707/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_02_707.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_38_56_790/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_56_790.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_27_58_106/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_58_106.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_06_370/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_06_370.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_28_44_022/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_44_022.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_30_26_605/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_30_26_605.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_53_124/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_53_124.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_35_24_038/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_24_038.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_32_34_355/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_32_34_355.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_40_624/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_40_624.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_16_870/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_16_870.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_00_120/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_00_120.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_39_48_044/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_48_044.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_29_20_189/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_29_20_189.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_34_704/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_34_704.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_26_704/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_26_704.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_37_53_541/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_53_541.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_09_121/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_09_121.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_23_037/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_23_037.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_29_08_355/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_29_08_355.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_38_41_374/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_41_374.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_36_55_621/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_55_621.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_28_38_522/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_38_522.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_31_22_438/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_31_22_438.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_35_27_538/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_27_538.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_39_02_040/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_02_040.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_40_14_044/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_40_14_044.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_28_09_439/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_09_439.jpg"
+      },
+      {
+        "member": "09-08-17-27-33/17_38_52_040/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_52_040.jpg"
+      }
+    ],
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-08-17-27-33.tar.gz",
+    "transport_bytes": 67788800
+  },
+  {
+    "sequence": "10-01-16-20-28",
+    "images": [
+      {
+        "member": "10-01-16-20-28/16_24_46_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_46_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_24_10_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_10_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_27_57_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_27_57_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_24_30_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_30_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_28_33_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_33_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_21_24_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_24_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_21_33_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_33_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_36_56_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_56_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_34_31_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_34_31_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_22_16_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_16_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_25_02_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_25_02_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_35_12_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_12_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_26_05_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_26_05_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_30_08_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_30_08_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_35_36_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_36_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_29_45_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_45_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_22_14_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_14_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_20_30_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_30_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_35_28_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_28_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_22_50_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_50_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_21_54_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_54_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_28_06_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_06_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_22_49_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_49_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_36_27_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_27_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_36_56_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_56_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_34_00_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_34_00_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_26_40_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_26_40_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_27_04_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_27_04_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_30_17_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_30_17_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_29_10_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_10_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_20_46_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_46_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_28_40_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_40_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_22_12_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_12_957.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_25_13_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_25_13_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_29_07_557/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_07_557.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_32_23_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_32_23_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_20_56_157/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_56_157.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_29_27_757/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_27_757.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_24_37_357/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_37_357.jpg"
+      },
+      {
+        "member": "10-01-16-20-28/16_33_04_957/rgb/left.png",
+        "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_33_04_957.jpg"
+      }
+    ],
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/10-01-16-20-28.tar.gz",
+    "transport_bytes": 69898240
+  }
+]

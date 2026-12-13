@@ -1,0 +1,11 @@
+{
+  "method": "photo_consensus1_weighted_t80",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "depth_source": "photo_consensus1",
+  "voxel_m": 0.06,
+  "truncation_m": 0.8,
+  "triangles": 12499168,
+  "weighting": "all1,near12 extra1,near6 extra2,measured extra1,measured-near12 extra1,measured-near6 extra1; no LiDAR",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

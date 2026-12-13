@@ -1,0 +1,31 @@
+{
+  "evaluation_common_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "scene": "01-26-15-36-18",
+  "distance": "first intersection on raw emitted LiDAR ray",
+  "range_m": [
+    3,
+    35
+  ],
+  "missing_penalty_m": 1,
+  "clip_m": 1,
+  "FOV_and_RGB_ROI_intrinsics": "Fixed factory RGB K for all candidates, including focal-refined pose models. Identical reference returns across methods.",
+  "alignment": "factory camera-to-LiDAR extrinsic; RGB estimated poses; no LiDAR pose, ICP or scale fitting",
+  "interpretation": "Separate scene, no sensor feedback to method/parameter selection in this round",
+  "design_sha256": "734a420ddec4bd9b37a09b01ab090cc8ba5881b325b51af56267798a44332631"
+}

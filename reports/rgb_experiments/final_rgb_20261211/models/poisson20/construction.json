@@ -1,0 +1,15 @@
+{
+  "method": "poisson20",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source": "RGB points with >=2 other temporal depth supports",
+  "RGB_views": 88,
+  "points": 360375,
+  "triangles": 48640,
+  "Poisson_depth": 9,
+  "numerical_coordinate_jitter_std_m": 0.0001,
+  "jitter_seed": 20261211,
+  "max_distance_from_RGB_evidence_m": 0.2,
+  "max_edge_m": 0.8,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

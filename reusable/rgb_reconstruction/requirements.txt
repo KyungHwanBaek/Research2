@@ -1,0 +1,10 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10
+opencv-python-headless>=4.10,<5
+open3d==0.19.0
+pycolmap==4.2.1
+
+# Install torch/torchvision for the target computer separately.
+# Install MapAnything from the upstream repository as explained in README_KO.md.
+# External model code and weights are intentionally not bundled here.

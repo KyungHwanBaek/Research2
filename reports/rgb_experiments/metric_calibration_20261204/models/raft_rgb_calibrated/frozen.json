@@ -1,0 +1,6 @@
+{
+  "method": "raft_rgb_calibrated",
+  "sha256": "329388be3968eab1c240d6249df585709b7f37a7b2611b450009957a5ab1e17b",
+  "triangles": 4540311,
+  "LiDAR_used": false
+}

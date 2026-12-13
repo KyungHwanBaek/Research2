@@ -1,0 +1,493 @@
+{
+  "model": "DA3-LARGE",
+  "input_views": 88,
+  "resolution": [
+    700,
+    518
+  ],
+  "batches": [
+    {
+      "batch": 0,
+      "views": [
+        "left/000000.png",
+        "right/000000.png",
+        "left/000001.png",
+        "right/000001.png"
+      ],
+      "seconds": 5.833754777908325,
+      "depth_scale_from_RGB_poses": 23.264891839042626
+    },
+    {
+      "batch": 1,
+      "views": [
+        "left/000001.png",
+        "right/000001.png",
+        "left/000002.png",
+        "right/000002.png"
+      ],
+      "seconds": 5.420499324798584,
+      "depth_scale_from_RGB_poses": 21.797480990188948
+    },
+    {
+      "batch": 2,
+      "views": [
+        "left/000002.png",
+        "right/000002.png",
+        "left/000003.png",
+        "right/000003.png"
+      ],
+      "seconds": 5.643212080001831,
+      "depth_scale_from_RGB_poses": 22.07740548743607
+    },
+    {
+      "batch": 3,
+      "views": [
+        "left/000003.png",
+        "right/000003.png",
+        "left/000004.png",
+        "right/000004.png"
+      ],
+      "seconds": 5.406374931335449,
+      "depth_scale_from_RGB_poses": 19.667579536688166
+    },
+    {
+      "batch": 4,
+      "views": [
+        "left/000004.png",
+        "right/000004.png",
+        "left/000005.png",
+        "right/000005.png"
+      ],
+      "seconds": 5.436056852340698,
+      "depth_scale_from_RGB_poses": 18.19917306180272
+    },
+    {
+      "batch": 5,
+      "views": [
+        "left/000005.png",
+        "right/000005.png",
+        "left/000006.png",
+        "right/000006.png"
+      ],
+      "seconds": 5.467381954193115,
+      "depth_scale_from_RGB_poses": 15.932134705526506
+    },
+    {
+      "batch": 6,
+      "views": [
+        "left/000006.png",
+        "right/000006.png",
+        "left/000007.png",
+        "right/000007.png"
+      ],
+      "seconds": 5.45582389831543,
+      "depth_scale_from_RGB_poses": 13.282795029343887
+    },
+    {
+      "batch": 7,
+      "views": [
+        "left/000007.png",
+        "right/000007.png",
+        "left/000008.png",
+        "right/000008.png"
+      ],
+      "seconds": 5.486795902252197,
+      "depth_scale_from_RGB_poses": 9.749109209451312
+    },
+    {
+      "batch": 8,
+      "views": [
+        "left/000008.png",
+        "right/000008.png",
+        "left/000009.png",
+        "right/000009.png"
+      ],
+      "seconds": 5.615227222442627,
+      "depth_scale_from_RGB_poses": 13.254937379670531
+    },
+    {
+      "batch": 9,
+      "views": [
+        "left/000009.png",
+        "right/000009.png",
+        "left/000010.png",
+        "right/000010.png"
+      ],
+      "seconds": 5.523662090301514,
+      "depth_scale_from_RGB_poses": 17.245213405247537
+    },
+    {
+      "batch": 10,
+      "views": [
+        "left/000010.png",
+        "right/000010.png",
+        "left/000011.png",
+        "right/000011.png"
+      ],
+      "seconds": 5.510658025741577,
+      "depth_scale_from_RGB_poses": 16.88242905045554
+    },
+    {
+      "batch": 11,
+      "views": [
+        "left/000011.png",
+        "right/000011.png",
+        "left/000012.png",
+        "right/000012.png"
+      ],
+      "seconds": 5.428270101547241,
+      "depth_scale_from_RGB_poses": 16.503120318072824
+    },
+    {
+      "batch": 12,
+      "views": [
+        "left/000012.png",
+        "right/000012.png",
+        "left/000013.png",
+        "right/000013.png"
+      ],
+      "seconds": 5.519429683685303,
+      "depth_scale_from_RGB_poses": 17.795551761310875
+    },
+    {
+      "batch": 13,
+      "views": [
+        "left/000013.png",
+        "right/000013.png",
+        "left/000014.png",
+        "right/000014.png"
+      ],
+      "seconds": 5.448614835739136,
+      "depth_scale_from_RGB_poses": 17.846680042418832
+    },
+    {
+      "batch": 14,
+      "views": [
+        "left/000014.png",
+        "right/000014.png",
+        "left/000015.png",
+        "right/000015.png"
+      ],
+      "seconds": 5.478608131408691,
+      "depth_scale_from_RGB_poses": 16.712235271074768
+    },
+    {
+      "batch": 15,
+      "views": [
+        "left/000015.png",
+        "right/000015.png",
+        "left/000016.png",
+        "right/000016.png"
+      ],
+      "seconds": 5.493060111999512,
+      "depth_scale_from_RGB_poses": 14.483974444750954
+    },
+    {
+      "batch": 16,
+      "views": [
+        "left/000016.png",
+        "right/000016.png",
+        "left/000017.png",
+        "right/000017.png"
+      ],
+      "seconds": 5.50524377822876,
+      "depth_scale_from_RGB_poses": 11.628998103677278
+    },
+    {
+      "batch": 17,
+      "views": [
+        "left/000017.png",
+        "right/000017.png",
+        "left/000020.png",
+        "right/000020.png"
+      ],
+      "seconds": 5.484459638595581,
+      "depth_scale_from_RGB_poses": 21.863648319309004
+    },
+    {
+      "batch": 18,
+      "views": [
+        "left/000020.png",
+        "right/000020.png",
+        "left/000021.png",
+        "right/000021.png"
+      ],
+      "seconds": 5.48691725730896,
+      "depth_scale_from_RGB_poses": 16.99799747397283
+    },
+    {
+      "batch": 19,
+      "views": [
+        "left/000021.png",
+        "right/000021.png",
+        "left/000022.png",
+        "right/000022.png"
+      ],
+      "seconds": 5.4775779247283936,
+      "depth_scale_from_RGB_poses": 18.936866524423618
+    },
+    {
+      "batch": 20,
+      "views": [
+        "left/000022.png",
+        "right/000022.png",
+        "left/000023.png",
+        "right/000023.png"
+      ],
+      "seconds": 5.506171941757202,
+      "depth_scale_from_RGB_poses": 17.32451200989054
+    },
+    {
+      "batch": 21,
+      "views": [
+        "left/000023.png",
+        "right/000023.png",
+        "left/000024.png",
+        "right/000024.png"
+      ],
+      "seconds": 5.5167012214660645,
+      "depth_scale_from_RGB_poses": 14.719990253308017
+    },
+    {
+      "batch": 22,
+      "views": [
+        "left/000024.png",
+        "right/000024.png",
+        "left/000025.png",
+        "right/000025.png"
+      ],
+      "seconds": 5.580217123031616,
+      "depth_scale_from_RGB_poses": 14.127651949934439
+    },
+    {
+      "batch": 23,
+      "views": [
+        "left/000025.png",
+        "right/000025.png",
+        "left/000026.png",
+        "right/000026.png"
+      ],
+      "seconds": 5.517635107040405,
+      "depth_scale_from_RGB_poses": 12.52750786296864
+    },
+    {
+      "batch": 24,
+      "views": [
+        "left/000026.png",
+        "right/000026.png",
+        "left/000027.png",
+        "right/000027.png"
+      ],
+      "seconds": 5.566504955291748,
+      "depth_scale_from_RGB_poses": 10.786385865738612
+    },
+    {
+      "batch": 25,
+      "views": [
+        "left/000027.png",
+        "right/000027.png",
+        "left/000028.png",
+        "right/000028.png"
+      ],
+      "seconds": 5.50930380821228,
+      "depth_scale_from_RGB_poses": 15.57099946225902
+    },
+    {
+      "batch": 26,
+      "views": [
+        "left/000028.png",
+        "right/000028.png",
+        "left/000029.png",
+        "right/000029.png"
+      ],
+      "seconds": 5.420184135437012,
+      "depth_scale_from_RGB_poses": 21.574837011260787
+    },
+    {
+      "batch": 27,
+      "views": [
+        "left/000029.png",
+        "right/000029.png",
+        "left/000030.png",
+        "right/000030.png"
+      ],
+      "seconds": 5.426261901855469,
+      "depth_scale_from_RGB_poses": 27.6570547357273
+    },
+    {
+      "batch": 28,
+      "views": [
+        "left/000030.png",
+        "right/000030.png",
+        "left/000031.png",
+        "right/000031.png"
+      ],
+      "seconds": 5.473076105117798,
+      "depth_scale_from_RGB_poses": 20.924086469795448
+    },
+    {
+      "batch": 29,
+      "views": [
+        "left/000031.png",
+        "right/000031.png",
+        "left/000032.png",
+        "right/000032.png"
+      ],
+      "seconds": 5.495189905166626,
+      "depth_scale_from_RGB_poses": 21.204831233931206
+    },
+    {
+      "batch": 30,
+      "views": [
+        "left/000032.png",
+        "right/000032.png",
+        "left/000033.png",
+        "right/000033.png"
+      ],
+      "seconds": 5.4389259815216064,
+      "depth_scale_from_RGB_poses": 26.351785117910158
+    },
+    {
+      "batch": 31,
+      "views": [
+        "left/000033.png",
+        "right/000033.png",
+        "left/000034.png",
+        "right/000034.png"
+      ],
+      "seconds": 5.506623029708862,
+      "depth_scale_from_RGB_poses": 25.467694362985718
+    },
+    {
+      "batch": 32,
+      "views": [
+        "left/000034.png",
+        "right/000034.png",
+        "left/000035.png",
+        "right/000035.png"
+      ],
+      "seconds": 5.581858158111572,
+      "depth_scale_from_RGB_poses": 10.846082687039516
+    },
+    {
+      "batch": 33,
+      "views": [
+        "left/000035.png",
+        "right/000035.png",
+        "left/000036.png",
+        "right/000036.png"
+      ],
+      "seconds": 5.538959264755249,
+      "depth_scale_from_RGB_poses": 19.67077523395057
+    },
+    {
+      "batch": 34,
+      "views": [
+        "left/000036.png",
+        "right/000036.png",
+        "left/000037.png",
+        "right/000037.png"
+      ],
+      "seconds": 5.524004697799683,
+      "depth_scale_from_RGB_poses": 25.651137299302356
+    },
+    {
+      "batch": 35,
+      "views": [
+        "left/000037.png",
+        "right/000037.png",
+        "left/000038.png",
+        "right/000038.png"
+      ],
+      "seconds": 5.611189842224121,
+      "depth_scale_from_RGB_poses": 29.45896083971145
+    },
+    {
+      "batch": 36,
+      "views": [
+        "left/000038.png",
+        "right/000038.png",
+        "left/000039.png",
+        "right/000039.png"
+      ],
+      "seconds": 5.608966827392578,
+      "depth_scale_from_RGB_poses": 24.34478448312402
+    },
+    {
+      "batch": 37,
+      "views": [
+        "left/000039.png",
+        "right/000039.png",
+        "left/000040.png",
+        "right/000040.png"
+      ],
+      "seconds": 5.644177198410034,
+      "depth_scale_from_RGB_poses": 21.22737130638907
+    },
+    {
+      "batch": 38,
+      "views": [
+        "left/000040.png",
+        "right/000040.png",
+        "left/000041.png",
+        "right/000041.png"
+      ],
+      "seconds": 5.672827959060669,
+      "depth_scale_from_RGB_poses": 12.478342318486497
+    },
+    {
+      "batch": 39,
+      "views": [
+        "left/000041.png",
+        "right/000041.png",
+        "left/000042.png",
+        "right/000042.png"
+      ],
+      "seconds": 5.541076898574829,
+      "depth_scale_from_RGB_poses": 21.185468265506884
+    },
+    {
+      "batch": 40,
+      "views": [
+        "left/000042.png",
+        "right/000042.png",
+        "left/000043.png",
+        "right/000043.png"
+      ],
+      "seconds": 5.5487751960754395,
+      "depth_scale_from_RGB_poses": 20.882362863839393
+    },
+    {
+      "batch": 41,
+      "views": [
+        "left/000043.png",
+        "right/000043.png",
+        "left/000044.png",
+        "right/000044.png"
+      ],
+      "seconds": 5.55957293510437,
+      "depth_scale_from_RGB_poses": 18.56716484694319
+    },
+    {
+      "batch": 42,
+      "views": [
+        "left/000044.png",
+        "right/000044.png",
+        "left/000045.png",
+        "right/000045.png"
+      ],
+      "seconds": 5.597854137420654,
+      "depth_scale_from_RGB_poses": 15.335614130493433
+    }
+  ],
+  "pose_source": "RGB-only cameras.npz",
+  "window_size": 4,
+  "missing_weights": [
+    "head.scratch.output_conv2_aux.1.2.weight",
+    "head.scratch.output_conv2_aux.1.2.bias",
+    "head.scratch.output_conv2_aux.2.2.weight",
+    "head.scratch.output_conv2_aux.2.2.bias",
+    "head.scratch.output_conv2_aux.3.2.weight",
+    "head.scratch.output_conv2_aux.3.2.bias"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "method": "camera_long_fixed_weighted_t80",
+  "camera": "project:/experiments/rgb_expansion_20261204/cameras/long_fixed_validated/cameras.npz",
+  "depth_source": "camera_long_fixed",
+  "voxel_m": 0.06,
+  "truncation_m": 0.8,
+  "triangles": 13349089,
+  "weighting": "all1,near12 extra1,near6 extra2,measured extra1,measured-near12 extra1,measured-near6 extra1; no LiDAR",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

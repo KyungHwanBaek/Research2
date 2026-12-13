@@ -1,0 +1,8 @@
+{
+  "method": "weighted_compact",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source": "project:/experiments/rgb_improve_20261204/models/rgb_measured_plus_map_weighted_t80/surface.ply",
+  "triangles": 1500000,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

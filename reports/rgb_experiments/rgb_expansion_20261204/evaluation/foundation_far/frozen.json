@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "method": "foundation_map_near20_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/foundation_map_near20_weighted_t80/surface.ply",
+      "mesh_sha256": "43aebe3b8480a0b3b714530e38a3ccaa92f44f36207c9c040a8c724f6f2ef901",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T06:03:59Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

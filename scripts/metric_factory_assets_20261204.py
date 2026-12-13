@@ -1,0 +1,15 @@
+"""Append the factory-camera control to the verified offline result artifact."""
+import re,json,gzip,base64,gc
+import numpy as np,cv2,open3d as o
+import metric_calibration_20261204 as m
+from metric_calibration_assets_20261204 import DEST,AS,panel
+def run():
+ base=m.ROOT/'experiments/metric_calibration_factory_20261204';res=json.loads((base/'evaluation/summary.json').read_text())['results'];c=np.load(base/'../rgb_major_recovery_20261124/multitrack/factory/cameras.npz');j=c['names'].tolist().index('left/000034.png');P=c['poses'][j];k=m.CAL['mtx_left'].copy();k[:2]*=.45;rays=o.t.geometry.RaycastingScene.create_rays_pinhole(o.core.Tensor(k),o.core.Tensor(np.linalg.inv(P)),648,486)
+ htmlfile=DEST/'RGB_3D_비교.html';text=htmlfile.read_text();match=re.search(r'(<script id="data" type="application/json">)(.*?)(</script>)',text,re.S);data=json.loads(match[2]);labels=json.loads((DEST/'labels.json').read_text());newlabels={'raft_factory':'RAFT 제공 calibration 일치 대조','map_intrinsics_pose':'MapAnything 제공 calibration 일치 대조'}
+ for case in res:
+  key=case+'_factory_control';mesh=o.io.read_triangle_mesh(str(base/'models'/case/'surface.ply'));scene=o.t.geometry.RaycastingScene(nthreads=3);scene.add_triangles(o.t.geometry.TriangleMesh.from_legacy(mesh));hit=scene.cast_rays(rays,nthreads=3);valid=np.isfinite(hit['t_hit'].numpy());norm=hit['primitive_normals'].numpy();light=.3+.7*np.abs(norm@np.array([.3,-.5,-.8])/np.linalg.norm([.3,-.5,-.8]));im=np.zeros((486,648,3),np.uint8);im[:]=[17,26,22];im[valid]=np.clip(light[valid,None]*205,0,255).astype(np.uint8);cv2.imwrite(str(AS/f'{key}.jpg'),im[:,:,::-1]);del scene;full=len(mesh.triangles)
+  if full>90000:mesh=mesh.simplify_quadric_decimation(90000)
+  mesh.compute_vertex_normals();v=(np.asarray(mesh.vertices)-P[:3,3])@P[:3,:3];normal=np.asarray(mesh.vertex_normals)@P[:3,:3];color=np.asarray(mesh.vertex_colors) if mesh.has_vertex_colors() else np.full_like(v,.7);arrays={'position':((v-[0,-4,22])/32).astype('<f4'),'normal':np.rint(np.clip(normal,-1,1)*127).astype('int8'),'color':np.rint(np.clip(color,0,1)*255).astype('uint8'),'index':np.asarray(mesh.triangles).astype('<u4')};data['models'][key]={'title':newlabels[case],'triangles':full,'binary':{k:base64.b64encode(gzip.compress(a.tobytes(),mtime=0)).decode() for k,a in arrays.items()},'metrics':res[case]['mesh_all']};labels[key]=newlabels[case];del mesh;gc.collect();print('CONTROL_FIGURE',case,full,flush=True)
+ data['best']=min([c for c in data['models'] if c!='previous_RGB_mesh'],key=lambda c:data['models'][c]['metrics']['clipped_MAE_cm']);htmlfile.write_text(text[:match.start(2)]+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+text[match.end(2):]);m.save(DEST/'labels.json',labels)
+ keys=['previous_RGB_mesh','map_rgb_anchors','raft_factory_factory_control','map_intrinsics_pose_factory_control'];panel([AS/f'{k}.jpg' for k in keys],['Previous RGB','Map / RGB anchors','RAFT / consistent factory camera','Map / consistent factory camera'],AS/'factory_control.jpg');print('CONTROL_ASSETS_READY',flush=True)
+if __name__=='__main__':run()

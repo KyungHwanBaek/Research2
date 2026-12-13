@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:43:24Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/track_fixed/surface.ply",
+  "sha256": "a7bd4bda92349ff2d92e29cb4644a939ce7fbbce315f4146413c3e0fdef48388",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/fixed/cameras.npz",
+  "camera_sha256": "2638d2e03b924f8acf94efff1f7526fbb7953cda9d93c32813dd73cfbdbbad87",
+  "method": "track_fixed"
+}

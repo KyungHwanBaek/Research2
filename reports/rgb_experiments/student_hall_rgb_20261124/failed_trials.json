@@ -1,0 +1,26 @@
+{
+  "LiDAR_accessed_for_rejection": false,
+  "failed_trials": [
+    {
+      "method": "SuperPoint-LightGlue free-pose SfM -> DA3",
+      "outcome": "No usable mesh; almost all predicted metric depths fall below 1 m; TSDF returned zero triangles",
+      "RGB_camera_diagnostic": "Known stereo baseline 0.13213 m; free SfM varied 0.0108..0.3131 m, median relative stereo rotation deviation 3.61 deg; estimated trajectory implausibly collapsed",
+      "action": "Rejected before LiDAR evaluation; preserve predictions and logs"
+    },
+    {
+      "method": "SuperPoint-LightGlue free-pose SfM -> OpenMVS",
+      "outcome": "Stopped the dense stage after RGB-only metric camera validation failed",
+      "action": "Use the fixed physical stereo-rig solution instead"
+    },
+    {
+      "method": "RGB MVS points -> screened Poisson",
+      "outcome": "Open3D Poisson backend failed iso-surface loop extraction in all three attempts; no mesh emitted even though the native process exited with code 0",
+      "attempts": [
+        "depth 11, supplied MVS normals",
+        "depth 10, invalid normals removed, linear fit",
+        "depth 10, statistical outlier removal, PCA normals and globally consistent tangent orientation"
+      ],
+      "action": "Preserve logs; exclude from geometric quality ranking. This is an implementation/backend failure, not evidence that Poisson is inferior."
+    }
+  ]
+}

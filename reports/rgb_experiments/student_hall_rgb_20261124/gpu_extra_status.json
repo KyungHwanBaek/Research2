@@ -1,0 +1,17 @@
+[
+  {
+    "method": "raft_calibrated",
+    "exit_code": 0,
+    "seconds": 354.36174488067627
+  },
+  {
+    "method": "map_research",
+    "exit_code": 0,
+    "seconds": 384.75360894203186
+  },
+  {
+    "method": "da3_rig",
+    "exit_code": 0,
+    "seconds": 127.72063708305359
+  }
+]

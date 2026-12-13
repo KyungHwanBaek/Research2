@@ -1,0 +1,10 @@
+{
+  "RGB_images": 96,
+  "source": "Original 1440x1080 undistorted RGB",
+  "extractor": "SuperPoint max4096",
+  "matcher": "LightGlue",
+  "pair_policy": "all eye combinations within 6 timestamps; same eye at offsets 8,12,16",
+  "pairs": 1332,
+  "seconds": 529.1705749034882,
+  "LiDAR_used": false
+}

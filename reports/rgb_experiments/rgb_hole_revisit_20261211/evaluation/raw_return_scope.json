@@ -1,0 +1,366 @@
+{
+  "scope": "All positive finite raw returns from all44 RGB-registered timestamps in predeclared RGB top-down void mask. No sensor-derived geometry modification. Unregistered4 timestamps have no RGB pose and are not assigned arbitrary transforms.",
+  "regions": {
+    "2": {
+      "raw_all_positive": 134,
+      "range3to35_all_directions": 132,
+      "range3to35_RGB_FoV": 0
+    },
+    "63": {
+      "raw_all_positive": 19869,
+      "range3to35_all_directions": 19869,
+      "range3to35_RGB_FoV": 219
+    },
+    "16": {
+      "raw_all_positive": 820,
+      "range3to35_all_directions": 820,
+      "range3to35_RGB_FoV": 0
+    },
+    "57": {
+      "raw_all_positive": 154,
+      "range3to35_all_directions": 154,
+      "range3to35_RGB_FoV": 0
+    },
+    "228": {
+      "raw_all_positive": 2096,
+      "range3to35_all_directions": 2094,
+      "range3to35_RGB_FoV": 0
+    },
+    "7": {
+      "raw_all_positive": 441,
+      "range3to35_all_directions": 441,
+      "range3to35_RGB_FoV": 1
+    },
+    "97": {
+      "raw_all_positive": 1825,
+      "range3to35_all_directions": 1825,
+      "range3to35_RGB_FoV": 0
+    },
+    "160": {
+      "raw_all_positive": 5255,
+      "range3to35_all_directions": 5255,
+      "range3to35_RGB_FoV": 5
+    },
+    "166": {
+      "raw_all_positive": 19046,
+      "range3to35_all_directions": 19046,
+      "range3to35_RGB_FoV": 74
+    },
+    "33": {
+      "raw_all_positive": 92,
+      "range3to35_all_directions": 92,
+      "range3to35_RGB_FoV": 0
+    },
+    "178": {
+      "raw_all_positive": 8472,
+      "range3to35_all_directions": 7298,
+      "range3to35_RGB_FoV": 12
+    },
+    "244": {
+      "raw_all_positive": 518,
+      "range3to35_all_directions": 518,
+      "range3to35_RGB_FoV": 0
+    },
+    "107": {
+      "raw_all_positive": 3478,
+      "range3to35_all_directions": 3478,
+      "range3to35_RGB_FoV": 0
+    },
+    "115": {
+      "raw_all_positive": 1203,
+      "range3to35_all_directions": 1203,
+      "range3to35_RGB_FoV": 0
+    },
+    "373": {
+      "raw_all_positive": 2453,
+      "range3to35_all_directions": 2453,
+      "range3to35_RGB_FoV": 39
+    },
+    "295": {
+      "raw_all_positive": 1415,
+      "range3to35_all_directions": 1415,
+      "range3to35_RGB_FoV": 0
+    },
+    "457": {
+      "raw_all_positive": 5677,
+      "range3to35_all_directions": 5677,
+      "range3to35_RGB_FoV": 0
+    },
+    "301": {
+      "raw_all_positive": 24510,
+      "range3to35_all_directions": 24510,
+      "range3to35_RGB_FoV": 0
+    },
+    "313": {
+      "raw_all_positive": 215,
+      "range3to35_all_directions": 215,
+      "range3to35_RGB_FoV": 0
+    },
+    "323": {
+      "raw_all_positive": 17943,
+      "range3to35_all_directions": 17459,
+      "range3to35_RGB_FoV": 161
+    },
+    "442": {
+      "raw_all_positive": 23872,
+      "range3to35_all_directions": 23871,
+      "range3to35_RGB_FoV": 410
+    },
+    "500": {
+      "raw_all_positive": 589,
+      "range3to35_all_directions": 589,
+      "range3to35_RGB_FoV": 2
+    },
+    "347": {
+      "raw_all_positive": 16362,
+      "range3to35_all_directions": 15769,
+      "range3to35_RGB_FoV": 3
+    },
+    "397": {
+      "raw_all_positive": 17,
+      "range3to35_all_directions": 17,
+      "range3to35_RGB_FoV": 0
+    },
+    "404": {
+      "raw_all_positive": 127,
+      "range3to35_all_directions": 127,
+      "range3to35_RGB_FoV": 0
+    },
+    "529": {
+      "raw_all_positive": 3477,
+      "range3to35_all_directions": 3477,
+      "range3to35_RGB_FoV": 42
+    },
+    "609": {
+      "raw_all_positive": 17013,
+      "range3to35_all_directions": 15542,
+      "range3to35_RGB_FoV": 57
+    },
+    "698": {
+      "raw_all_positive": 115,
+      "range3to35_all_directions": 115,
+      "range3to35_RGB_FoV": 0
+    },
+    "307": {
+      "raw_all_positive": 5,
+      "range3to35_all_directions": 5,
+      "range3to35_RGB_FoV": 0
+    },
+    "596": {
+      "raw_all_positive": 710,
+      "range3to35_all_directions": 710,
+      "range3to35_RGB_FoV": 35
+    },
+    "607": {
+      "raw_all_positive": 96,
+      "range3to35_all_directions": 96,
+      "range3to35_RGB_FoV": 0
+    },
+    "771": {
+      "raw_all_positive": 116,
+      "range3to35_all_directions": 85,
+      "range3to35_RGB_FoV": 38
+    },
+    "815": {
+      "raw_all_positive": 61,
+      "range3to35_all_directions": 61,
+      "range3to35_RGB_FoV": 0
+    },
+    "813": {
+      "raw_all_positive": 423,
+      "range3to35_all_directions": 423,
+      "range3to35_RGB_FoV": 8
+    },
+    "860": {
+      "raw_all_positive": 71635,
+      "range3to35_all_directions": 69846,
+      "range3to35_RGB_FoV": 430
+    },
+    "734": {
+      "raw_all_positive": 830,
+      "range3to35_all_directions": 419,
+      "range3to35_RGB_FoV": 14
+    },
+    "847": {
+      "raw_all_positive": 5789,
+      "range3to35_all_directions": 5789,
+      "range3to35_RGB_FoV": 47
+    },
+    "852": {
+      "raw_all_positive": 315,
+      "range3to35_all_directions": 315,
+      "range3to35_RGB_FoV": 0
+    },
+    "612": {
+      "raw_all_positive": 53,
+      "range3to35_all_directions": 53,
+      "range3to35_RGB_FoV": 0
+    },
+    "725": {
+      "raw_all_positive": 125,
+      "range3to35_all_directions": 125,
+      "range3to35_RGB_FoV": 0
+    },
+    "731": {
+      "raw_all_positive": 1,
+      "range3to35_all_directions": 1,
+      "range3to35_RGB_FoV": 0
+    },
+    "739": {
+      "raw_all_positive": 122,
+      "range3to35_all_directions": 122,
+      "range3to35_RGB_FoV": 0
+    },
+    "842": {
+      "raw_all_positive": 46,
+      "range3to35_all_directions": 46,
+      "range3to35_RGB_FoV": 0
+    },
+    "911": {
+      "raw_all_positive": 1620,
+      "range3to35_all_directions": 749,
+      "range3to35_RGB_FoV": 9
+    },
+    "992": {
+      "raw_all_positive": 634,
+      "range3to35_all_directions": 634,
+      "range3to35_RGB_FoV": 0
+    },
+    "1017": {
+      "raw_all_positive": 58,
+      "range3to35_all_directions": 58,
+      "range3to35_RGB_FoV": 58
+    },
+    "1026": {
+      "raw_all_positive": 960,
+      "range3to35_all_directions": 555,
+      "range3to35_RGB_FoV": 19
+    },
+    "1081": {
+      "raw_all_positive": 46267,
+      "range3to35_all_directions": 34988,
+      "range3to35_RGB_FoV": 775
+    },
+    "885": {
+      "raw_all_positive": 108,
+      "range3to35_all_directions": 108,
+      "range3to35_RGB_FoV": 0
+    },
+    "932": {
+      "raw_all_positive": 105,
+      "range3to35_all_directions": 105,
+      "range3to35_RGB_FoV": 0
+    },
+    "1148": {
+      "raw_all_positive": 156,
+      "range3to35_all_directions": 156,
+      "range3to35_RGB_FoV": 3
+    },
+    "831": {
+      "raw_all_positive": 41,
+      "range3to35_all_directions": 41,
+      "range3to35_RGB_FoV": 0
+    },
+    "1121": {
+      "raw_all_positive": 602,
+      "range3to35_all_directions": 602,
+      "range3to35_RGB_FoV": 0
+    },
+    "1092": {
+      "raw_all_positive": 1357,
+      "range3to35_all_directions": 1357,
+      "range3to35_RGB_FoV": 0
+    },
+    "1109": {
+      "raw_all_positive": 1,
+      "range3to35_all_directions": 1,
+      "range3to35_RGB_FoV": 0
+    },
+    "1244": {
+      "raw_all_positive": 126,
+      "range3to35_all_directions": 126,
+      "range3to35_RGB_FoV": 4
+    },
+    "1117": {
+      "raw_all_positive": 59,
+      "range3to35_all_directions": 59,
+      "range3to35_RGB_FoV": 0
+    },
+    "1258": {
+      "raw_all_positive": 276,
+      "range3to35_all_directions": 276,
+      "range3to35_RGB_FoV": 0
+    },
+    "1123": {
+      "raw_all_positive": 443,
+      "range3to35_all_directions": 443,
+      "range3to35_RGB_FoV": 0
+    },
+    "1169": {
+      "raw_all_positive": 15,
+      "range3to35_all_directions": 15,
+      "range3to35_RGB_FoV": 0
+    },
+    "1215": {
+      "raw_all_positive": 200,
+      "range3to35_all_directions": 200,
+      "range3to35_RGB_FoV": 0
+    },
+    "1240": {
+      "raw_all_positive": 44,
+      "range3to35_all_directions": 44,
+      "range3to35_RGB_FoV": 0
+    },
+    "1262": {
+      "raw_all_positive": 13,
+      "range3to35_all_directions": 13,
+      "range3to35_RGB_FoV": 0
+    },
+    "1263": {
+      "raw_all_positive": 73,
+      "range3to35_all_directions": 73,
+      "range3to35_RGB_FoV": 8
+    },
+    "1281": {
+      "raw_all_positive": 40,
+      "range3to35_all_directions": 40,
+      "range3to35_RGB_FoV": 0
+    },
+    "1292": {
+      "raw_all_positive": 39,
+      "range3to35_all_directions": 39,
+      "range3to35_RGB_FoV": 0
+    },
+    "1303": {
+      "raw_all_positive": 12,
+      "range3to35_all_directions": 12,
+      "range3to35_RGB_FoV": 0
+    },
+    "1217": {
+      "raw_all_positive": 228,
+      "range3to35_all_directions": 228,
+      "range3to35_RGB_FoV": 200
+    },
+    "1218": {
+      "raw_all_positive": 132,
+      "range3to35_all_directions": 132,
+      "range3to35_RGB_FoV": 109
+    },
+    "1225": {
+      "raw_all_positive": 88,
+      "range3to35_all_directions": 88,
+      "range3to35_RGB_FoV": 0
+    },
+    "1127": {
+      "raw_all_positive": 1,
+      "range3to35_all_directions": 1,
+      "range3to35_RGB_FoV": 0
+    },
+    "1194": {
+      "raw_all_positive": 23,
+      "range3to35_all_directions": 23,
+      "range3to35_RGB_FoV": 0
+    }
+  },
+  "range3to35_all_directions": 292723
+}

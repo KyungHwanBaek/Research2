@@ -1,0 +1,1057 @@
+{
+  "RGB_axis_transfer_camera_center_median_cm": 83.46026041080523,
+  "regions": [
+    {
+      "region": 609,
+      "area_m2": 55.870000000000005,
+      "box_xz_m": [
+        -11.700000000000015,
+        -0.7000000000000544,
+        38.0,
+        61.5
+      ],
+      "max_distance_to_boundary_m": 0.447213595499958,
+      "boundary_samples": 6186,
+      "boundary_height_median_m": 2.595566749572754,
+      "upward_boundary_fraction": 0.9473003556417717
+    },
+    {
+      "region": 1081,
+      "area_m2": 41.830000000000005,
+      "box_xz_m": [
+        -4.900000000000039,
+        5.399999999999924,
+        65.9,
+        77.0
+      ],
+      "max_distance_to_boundary_m": 1.3,
+      "boundary_samples": 3583,
+      "boundary_height_median_m": 4.617525100708008,
+      "upward_boundary_fraction": 0.9441808540329333
+    },
+    {
+      "region": 347,
+      "area_m2": 40.03,
+      "box_xz_m": [
+        -10.800000000000018,
+        -0.9000000000000536,
+        24.0,
+        35.4
+      ],
+      "max_distance_to_boundary_m": 0.670820393249937,
+      "boundary_samples": 4150,
+      "boundary_height_median_m": 0.7106819152832031,
+      "upward_boundary_fraction": 0.9602409638554217
+    },
+    {
+      "region": 860,
+      "area_m2": 28.440000000000005,
+      "box_xz_m": [
+        1.2999999999999385,
+        6.999999999999918,
+        46.5,
+        64.10000000000001
+      ],
+      "max_distance_to_boundary_m": 0.9055385138137417,
+      "boundary_samples": 2561,
+      "boundary_height_median_m": 3.2157135009765625,
+      "upward_boundary_fraction": 0.9035532994923858
+    },
+    {
+      "region": 301,
+      "area_m2": 15.430000000000001,
+      "box_xz_m": [
+        -12.100000000000014,
+        -8.300000000000027,
+        21.900000000000002,
+        36.300000000000004
+      ],
+      "max_distance_to_boundary_m": 0.608276253029822,
+      "boundary_samples": 1863,
+      "boundary_height_median_m": 1.6339740753173828,
+      "upward_boundary_fraction": 0.8142780461621041
+    },
+    {
+      "region": 457,
+      "area_m2": 14.100000000000001,
+      "box_xz_m": [
+        -14.100000000000007,
+        -9.600000000000023,
+        29.6,
+        43.2
+      ],
+      "max_distance_to_boundary_m": 0.5,
+      "boundary_samples": 1958,
+      "boundary_height_median_m": 3.112316131591797,
+      "upward_boundary_fraction": 0.8401430030643514
+    },
+    {
+      "region": 1092,
+      "area_m2": 11.920000000000002,
+      "box_xz_m": [
+        -11.300000000000017,
+        -7.200000000000031,
+        66.4,
+        76.10000000000001
+      ],
+      "max_distance_to_boundary_m": 0.30000000000000004,
+      "boundary_samples": 1192,
+      "boundary_height_median_m": 4.675199508666992,
+      "upward_boundary_fraction": 0.9588926174496645
+    },
+    {
+      "region": 323,
+      "area_m2": 11.82,
+      "box_xz_m": [
+        2.1999999999999353,
+        5.7999999999999226,
+        23.0,
+        31.200000000000003
+      ],
+      "max_distance_to_boundary_m": 0.7071067811865476,
+      "boundary_samples": 1444,
+      "boundary_height_median_m": 0.7310447692871094,
+      "upward_boundary_fraction": 0.9023545706371191
+    },
+    {
+      "region": 442,
+      "area_m2": 10.830000000000002,
+      "box_xz_m": [
+        4.499999999999927,
+        7.099999999999918,
+        28.700000000000003,
+        43.6
+      ],
+      "max_distance_to_boundary_m": 0.5,
+      "boundary_samples": 1512,
+      "boundary_height_median_m": 8.094940185546875,
+      "upward_boundary_fraction": 0.8015873015873016
+    },
+    {
+      "region": 178,
+      "area_m2": 9.760000000000002,
+      "box_xz_m": [
+        -7.000000000000032,
+        -0.5000000000000551,
+        15.200000000000001,
+        19.400000000000002
+      ],
+      "max_distance_to_boundary_m": 0.36055512754639896,
+      "boundary_samples": 1823,
+      "boundary_height_median_m": -0.2517738342285156,
+      "upward_boundary_fraction": 0.9621503017004936
+    },
+    {
+      "region": 166,
+      "area_m2": 6.420000000000001,
+      "box_xz_m": [
+        3.69999999999993,
+        6.0999999999999215,
+        14.8,
+        21.200000000000003
+      ],
+      "max_distance_to_boundary_m": 0.41231056256176607,
+      "boundary_samples": 910,
+      "boundary_height_median_m": 0.6628007888793945,
+      "upward_boundary_fraction": 0.865934065934066
+    },
+    {
+      "region": 992,
+      "area_m2": 4.41,
+      "box_xz_m": [
+        -14.200000000000006,
+        -11.900000000000015,
+        56.5,
+        62.1
+      ],
+      "max_distance_to_boundary_m": 0.316227766016838,
+      "boundary_samples": 688,
+      "boundary_height_median_m": 3.3902692794799805,
+      "upward_boundary_fraction": 0.940406976744186
+    },
+    {
+      "region": 228,
+      "area_m2": 3.9800000000000004,
+      "box_xz_m": [
+        -13.30000000000001,
+        -11.100000000000017,
+        16.8,
+        25.200000000000003
+      ],
+      "max_distance_to_boundary_m": 0.30000000000000004,
+      "boundary_samples": 990,
+      "boundary_height_median_m": 8.268869400024414,
+      "upward_boundary_fraction": 0.7767676767676768
+    },
+    {
+      "region": 160,
+      "area_m2": 3.74,
+      "box_xz_m": [
+        6.0999999999999215,
+        8.299999999999914,
+        14.600000000000001,
+        25.1
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 1027,
+      "boundary_height_median_m": 8.1988525390625,
+      "upward_boundary_fraction": 0.7234664070107109
+    },
+    {
+      "region": 847,
+      "area_m2": 3.5700000000000003,
+      "box_xz_m": [
+        2.9999999999999325,
+        5.699999999999923,
+        45.400000000000006,
+        50.0
+      ],
+      "max_distance_to_boundary_m": 0.30000000000000004,
+      "boundary_samples": 767,
+      "boundary_height_median_m": 3.4845314025878906,
+      "upward_boundary_fraction": 0.9152542372881356
+    },
+    {
+      "region": 63,
+      "area_m2": 3.0,
+      "box_xz_m": [
+        5.199999999999925,
+        7.899999999999915,
+        5.1000000000000005,
+        8.9
+      ],
+      "max_distance_to_boundary_m": 0.316227766016838,
+      "boundary_samples": 451,
+      "boundary_height_median_m": 3.853893280029297,
+      "upward_boundary_fraction": 0.8470066518847007
+    },
+    {
+      "region": 115,
+      "area_m2": 2.6500000000000004,
+      "box_xz_m": [
+        -12.500000000000012,
+        -11.500000000000016,
+        8.9,
+        16.3
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 686,
+      "boundary_height_median_m": 2.1910667419433594,
+      "upward_boundary_fraction": 0.7784256559766763
+    },
+    {
+      "region": 607,
+      "area_m2": 2.18,
+      "box_xz_m": [
+        -9.100000000000025,
+        -7.100000000000032,
+        38.1,
+        42.800000000000004
+      ],
+      "max_distance_to_boundary_m": 0.316227766016838,
+      "boundary_samples": 605,
+      "boundary_height_median_m": 1.6791610717773438,
+      "upward_boundary_fraction": 0.9570247933884297
+    },
+    {
+      "region": 1026,
+      "area_m2": 2.1100000000000003,
+      "box_xz_m": [
+        -1.7000000000000508,
+        -0.9000000000000536,
+        59.0,
+        65.0
+      ],
+      "max_distance_to_boundary_m": 0.30000000000000004,
+      "boundary_samples": 681,
+      "boundary_height_median_m": 3.7748889923095703,
+      "upward_boundary_fraction": 0.8458149779735683
+    },
+    {
+      "region": 815,
+      "area_m2": 1.9900000000000002,
+      "box_xz_m": [
+        -13.10000000000001,
+        -12.000000000000014,
+        43.300000000000004,
+        49.400000000000006
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 483,
+      "boundary_height_median_m": 4.483198165893555,
+      "upward_boundary_fraction": 0.8612836438923396
+    },
+    {
+      "region": 1123,
+      "area_m2": 1.72,
+      "box_xz_m": [
+        -7.300000000000031,
+        -5.100000000000039,
+        67.9,
+        70.60000000000001
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 289,
+      "boundary_height_median_m": 4.607007026672363,
+      "upward_boundary_fraction": 0.9792387543252595
+    },
+    {
+      "region": 373,
+      "area_m2": 1.6300000000000001,
+      "box_xz_m": [
+        5.999999999999922,
+        8.099999999999914,
+        25.1,
+        30.6
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 679,
+      "boundary_height_median_m": 7.77449893951416,
+      "upward_boundary_fraction": 0.748159057437408
+    },
+    {
+      "region": 107,
+      "area_m2": 1.5,
+      "box_xz_m": [
+        5.999999999999922,
+        6.799999999999919,
+        8.3,
+        13.9
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 331,
+      "boundary_height_median_m": 2.9676055908203125,
+      "upward_boundary_fraction": 0.6465256797583081
+    },
+    {
+      "region": 16,
+      "area_m2": 1.4200000000000002,
+      "box_xz_m": [
+        3.5999999999999304,
+        5.199999999999925,
+        1.1,
+        4.800000000000001
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 518,
+      "boundary_height_median_m": -0.7692747116088867,
+      "upward_boundary_fraction": 0.971042471042471
+    },
+    {
+      "region": 1244,
+      "area_m2": 1.2000000000000002,
+      "box_xz_m": [
+        6.199999999999921,
+        7.299999999999917,
+        75.60000000000001,
+        78.2
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 181,
+      "boundary_height_median_m": 8.454787254333496,
+      "upward_boundary_fraction": 0.9116022099447514
+    },
+    {
+      "region": 397,
+      "area_m2": 1.1400000000000001,
+      "box_xz_m": [
+        -10.100000000000021,
+        -8.800000000000026,
+        26.3,
+        31.1
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 581,
+      "boundary_height_median_m": 1.0376319885253906,
+      "upward_boundary_fraction": 0.9380378657487092
+    },
+    {
+      "region": 500,
+      "area_m2": 1.05,
+      "box_xz_m": [
+        8.699999999999912,
+        10.199999999999907,
+        32.0,
+        35.300000000000004
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 426,
+      "boundary_height_median_m": 3.991619110107422,
+      "upward_boundary_fraction": 0.8474178403755869
+    },
+    {
+      "region": 612,
+      "area_m2": 1.0200000000000002,
+      "box_xz_m": [
+        -7.4000000000000306,
+        -5.600000000000037,
+        38.2,
+        40.400000000000006
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 415,
+      "boundary_height_median_m": 1.6055183410644531,
+      "upward_boundary_fraction": 0.9397590361445783
+    },
+    {
+      "region": 1217,
+      "area_m2": 0.9500000000000001,
+      "box_xz_m": [
+        -0.4000000000000554,
+        0.2999999999999421,
+        74.3,
+        77.80000000000001
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 325,
+      "boundary_height_median_m": 4.583416938781738,
+      "upward_boundary_fraction": 0.963076923076923
+    },
+    {
+      "region": 911,
+      "area_m2": 0.9300000000000002,
+      "box_xz_m": [
+        -2.200000000000049,
+        -0.9000000000000536,
+        48.2,
+        51.0
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 399,
+      "boundary_height_median_m": 2.6197967529296875,
+      "upward_boundary_fraction": 0.9624060150375939
+    },
+    {
+      "region": 1225,
+      "area_m2": 0.9300000000000002,
+      "box_xz_m": [
+        -5.400000000000038,
+        -4.100000000000042,
+        74.7,
+        77.60000000000001
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 171,
+      "boundary_height_median_m": 4.2347412109375,
+      "upward_boundary_fraction": 0.9649122807017544
+    },
+    {
+      "region": 1281,
+      "area_m2": 0.8300000000000001,
+      "box_xz_m": [
+        -10.100000000000021,
+        -9.000000000000025,
+        77.60000000000001,
+        79.7
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 92,
+      "boundary_height_median_m": 7.206623554229736,
+      "upward_boundary_fraction": 0.9782608695652174
+    },
+    {
+      "region": 97,
+      "area_m2": 0.81,
+      "box_xz_m": [
+        -12.800000000000011,
+        -11.100000000000017,
+        7.800000000000001,
+        9.0
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 179,
+      "boundary_height_median_m": 0.5020370483398438,
+      "upward_boundary_fraction": 0.776536312849162
+    },
+    {
+      "region": 813,
+      "area_m2": 0.79,
+      "box_xz_m": [
+        4.6999999999999265,
+        5.599999999999923,
+        43.1,
+        45.2
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 279,
+      "boundary_height_median_m": 3.9240150451660156,
+      "upward_boundary_fraction": 0.9068100358422939
+    },
+    {
+      "region": 1263,
+      "area_m2": 0.77,
+      "box_xz_m": [
+        -5.600000000000037,
+        -4.300000000000042,
+        76.5,
+        79.7
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 319,
+      "boundary_height_median_m": 4.220372200012207,
+      "upward_boundary_fraction": 0.9749216300940439
+    },
+    {
+      "region": 1292,
+      "area_m2": 0.7200000000000001,
+      "box_xz_m": [
+        8.899999999999912,
+        9.899999999999908,
+        77.80000000000001,
+        79.7
+      ],
+      "max_distance_to_boundary_m": 0.28284271247461906,
+      "boundary_samples": 263,
+      "boundary_height_median_m": 8.176900863647461,
+      "upward_boundary_fraction": 0.9505703422053232
+    },
+    {
+      "region": 596,
+      "area_m2": 0.6800000000000002,
+      "box_xz_m": [
+        2.6999999999999336,
+        3.7999999999999297,
+        37.4,
+        38.7
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 264,
+      "boundary_height_median_m": 2.584749221801758,
+      "upward_boundary_fraction": 0.9621212121212122
+    },
+    {
+      "region": 244,
+      "area_m2": 0.67,
+      "box_xz_m": [
+        -8.900000000000025,
+        -8.100000000000028,
+        17.3,
+        19.400000000000002
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 333,
+      "boundary_height_median_m": 0.0843048095703125,
+      "upward_boundary_fraction": 0.924924924924925
+    },
+    {
+      "region": 1258,
+      "area_m2": 0.6200000000000001,
+      "box_xz_m": [
+        -12.600000000000012,
+        -11.800000000000015,
+        76.3,
+        77.9
+      ],
+      "max_distance_to_boundary_m": 0.28284271247461906,
+      "boundary_samples": 95,
+      "boundary_height_median_m": 5.4412126541137695,
+      "upward_boundary_fraction": 0.8631578947368421
+    },
+    {
+      "region": 57,
+      "area_m2": 0.55,
+      "box_xz_m": [
+        -10.900000000000018,
+        -10.000000000000021,
+        4.800000000000001,
+        6.800000000000001
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 183,
+      "boundary_height_median_m": -1.0597286224365234,
+      "upward_boundary_fraction": 0.9890710382513661
+    },
+    {
+      "region": 940,
+      "area_m2": 0.54,
+      "box_xz_m": [
+        6.199999999999921,
+        6.799999999999919,
+        49.300000000000004,
+        51.0
+      ],
+      "max_distance_to_boundary_m": 0.28284271247461906,
+      "boundary_samples": 136,
+      "boundary_height_median_m": 4.14272403717041,
+      "upward_boundary_fraction": 0.7205882352941176
+    },
+    {
+      "region": 1121,
+      "area_m2": 0.54,
+      "box_xz_m": [
+        5.499999999999924,
+        5.999999999999922,
+        67.60000000000001,
+        69.9
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 168,
+      "boundary_height_median_m": 8.801681518554688,
+      "upward_boundary_fraction": 0.8154761904761905
+    },
+    {
+      "region": 7,
+      "area_m2": 0.52,
+      "box_xz_m": [
+        4.499999999999927,
+        5.299999999999924,
+        0.6000000000000001,
+        2.2
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 243,
+      "boundary_height_median_m": 2.5514469146728516,
+      "upward_boundary_fraction": 0.9176954732510288
+    },
+    {
+      "region": 852,
+      "area_m2": 0.52,
+      "box_xz_m": [
+        -9.700000000000022,
+        -8.600000000000026,
+        46.0,
+        47.800000000000004
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 243,
+      "boundary_height_median_m": 2.6497879028320312,
+      "upward_boundary_fraction": 0.9094650205761317
+    },
+    {
+      "region": 307,
+      "area_m2": 0.49000000000000005,
+      "box_xz_m": [
+        -8.100000000000028,
+        -7.200000000000031,
+        22.3,
+        23.8
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 248,
+      "boundary_height_median_m": 0.7076444625854492,
+      "upward_boundary_fraction": 0.9193548387096774
+    },
+    {
+      "region": 698,
+      "area_m2": 0.49000000000000005,
+      "box_xz_m": [
+        10.699999999999905,
+        11.699999999999902,
+        39.7,
+        41.5
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 203,
+      "boundary_height_median_m": 4.156310081481934,
+      "upward_boundary_fraction": 0.8275862068965517
+    },
+    {
+      "region": 404,
+      "area_m2": 0.4800000000000001,
+      "box_xz_m": [
+        -13.40000000000001,
+        -12.500000000000012,
+        26.6,
+        28.1
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 206,
+      "boundary_height_median_m": 8.726581573486328,
+      "upward_boundary_fraction": 0.8009708737864077
+    },
+    {
+      "region": 1262,
+      "area_m2": 0.4800000000000001,
+      "box_xz_m": [
+        -15.700000000000001,
+        -14.700000000000005,
+        76.4,
+        79.30000000000001
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 301,
+      "boundary_height_median_m": 7.860738754272461,
+      "upward_boundary_fraction": 0.9401993355481728
+    },
+    {
+      "region": 1303,
+      "area_m2": 0.4800000000000001,
+      "box_xz_m": [
+        -15.500000000000002,
+        -14.700000000000005,
+        78.4,
+        79.7
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 71,
+      "boundary_height_median_m": 7.9219560623168945,
+      "upward_boundary_fraction": 0.9859154929577465
+    },
+    {
+      "region": 1148,
+      "area_m2": 0.4600000000000001,
+      "box_xz_m": [
+        6.59999999999992,
+        7.299999999999917,
+        69.10000000000001,
+        70.3
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 171,
+      "boundary_height_median_m": 8.066960334777832,
+      "upward_boundary_fraction": 0.7719298245614035
+    },
+    {
+      "region": 1127,
+      "area_m2": 0.45,
+      "box_xz_m": [
+        -13.600000000000009,
+        -12.500000000000012,
+        68.3,
+        69.5
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 91,
+      "boundary_height_median_m": 9.34744930267334,
+      "upward_boundary_fraction": 0.7362637362637363
+    },
+    {
+      "region": 1215,
+      "area_m2": 0.45,
+      "box_xz_m": [
+        5.299999999999924,
+        5.999999999999922,
+        74.10000000000001,
+        75.3
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 57,
+      "boundary_height_median_m": 8.843209266662598,
+      "upward_boundary_fraction": 0.7017543859649122
+    },
+    {
+      "region": 295,
+      "area_m2": 0.43,
+      "box_xz_m": [
+        -11.700000000000015,
+        -10.50000000000002,
+        21.700000000000003,
+        23.5
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 262,
+      "boundary_height_median_m": 1.6576099395751953,
+      "upward_boundary_fraction": 0.8625954198473282
+    },
+    {
+      "region": 1017,
+      "area_m2": 0.42000000000000004,
+      "box_xz_m": [
+        0.9999999999999396,
+        1.2999999999999385,
+        58.0,
+        60.7
+      ],
+      "max_distance_to_boundary_m": 0.1,
+      "boundary_samples": 302,
+      "boundary_height_median_m": 3.0946617126464844,
+      "upward_boundary_fraction": 0.9139072847682119
+    },
+    {
+      "region": 1240,
+      "area_m2": 0.4100000000000001,
+      "box_xz_m": [
+        7.199999999999918,
+        7.7999999999999154,
+        75.2,
+        77.30000000000001
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 214,
+      "boundary_height_median_m": 8.922117233276367,
+      "upward_boundary_fraction": 0.9719626168224299
+    },
+    {
+      "region": 885,
+      "area_m2": 0.4,
+      "box_xz_m": [
+        -6.3000000000000345,
+        -5.800000000000036,
+        47.6,
+        49.6
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 220,
+      "boundary_height_median_m": 2.506563186645508,
+      "upward_boundary_fraction": 0.9727272727272728
+    },
+    {
+      "region": 1109,
+      "area_m2": 0.4,
+      "box_xz_m": [
+        -13.20000000000001,
+        -12.400000000000013,
+        67.0,
+        68.2
+      ],
+      "max_distance_to_boundary_m": 0.223606797749979,
+      "boundary_samples": 101,
+      "boundary_height_median_m": 8.930253982543945,
+      "upward_boundary_fraction": 0.8316831683168316
+    },
+    {
+      "region": 1169,
+      "area_m2": 0.4,
+      "box_xz_m": [
+        -15.500000000000002,
+        -14.600000000000005,
+        70.8,
+        72.2
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 138,
+      "boundary_height_median_m": 7.116448879241943,
+      "upward_boundary_fraction": 0.8623188405797102
+    },
+    {
+      "region": 734,
+      "area_m2": 0.39000000000000007,
+      "box_xz_m": [
+        1.199999999999939,
+        1.999999999999936,
+        40.7,
+        41.800000000000004
+      ],
+      "max_distance_to_boundary_m": 0.1,
+      "boundary_samples": 235,
+      "boundary_height_median_m": 1.6291446685791016,
+      "upward_boundary_fraction": 0.9659574468085106
+    },
+    {
+      "region": 739,
+      "area_m2": 0.39000000000000007,
+      "box_xz_m": [
+        -6.900000000000032,
+        -5.600000000000037,
+        40.900000000000006,
+        42.900000000000006
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 313,
+      "boundary_height_median_m": 1.6834964752197266,
+      "upward_boundary_fraction": 0.9552715654952076
+    },
+    {
+      "region": 831,
+      "area_m2": 0.38000000000000006,
+      "box_xz_m": [
+        10.399999999999906,
+        11.099999999999904,
+        43.7,
+        44.800000000000004
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 176,
+      "boundary_height_median_m": 3.455660820007324,
+      "upward_boundary_fraction": 0.9147727272727273
+    },
+    {
+      "region": 2,
+      "area_m2": 0.37000000000000005,
+      "box_xz_m": [
+        7.599999999999916,
+        8.399999999999913,
+        0.30000000000000004,
+        1.7000000000000002
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 152,
+      "boundary_height_median_m": 8.342759132385254,
+      "upward_boundary_fraction": 0.8157894736842105
+    },
+    {
+      "region": 33,
+      "area_m2": 0.36000000000000004,
+      "box_xz_m": [
+        -6.500000000000034,
+        -5.400000000000038,
+        2.5,
+        3.5
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 200,
+      "boundary_height_median_m": 0.8864116668701172,
+      "upward_boundary_fraction": 0.865
+    },
+    {
+      "region": 401,
+      "area_m2": 0.36000000000000004,
+      "box_xz_m": [
+        -12.500000000000012,
+        -12.100000000000014,
+        26.5,
+        29.3
+      ],
+      "max_distance_to_boundary_m": 0.1,
+      "boundary_samples": 297,
+      "boundary_height_median_m": 5.780096054077148,
+      "upward_boundary_fraction": 0.6430976430976431
+    },
+    {
+      "region": 1194,
+      "area_m2": 0.36000000000000004,
+      "box_xz_m": [
+        -12.000000000000014,
+        -10.900000000000018,
+        72.7,
+        74.10000000000001
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 139,
+      "boundary_height_median_m": 8.636289596557617,
+      "upward_boundary_fraction": 0.9280575539568345
+    },
+    {
+      "region": 529,
+      "area_m2": 0.3400000000000001,
+      "box_xz_m": [
+        5.499999999999924,
+        5.899999999999922,
+        34.0,
+        35.4
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 143,
+      "boundary_height_median_m": 1.8109912872314453,
+      "upward_boundary_fraction": 0.8251748251748252
+    },
+    {
+      "region": 1218,
+      "area_m2": 0.3400000000000001,
+      "box_xz_m": [
+        0.39999999999994174,
+        0.7999999999999403,
+        74.3,
+        76.0
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 200,
+      "boundary_height_median_m": 6.638690948486328,
+      "upward_boundary_fraction": 0.965
+    },
+    {
+      "region": 313,
+      "area_m2": 0.33000000000000007,
+      "box_xz_m": [
+        8.699999999999912,
+        9.39999999999991,
+        22.400000000000002,
+        23.8
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 164,
+      "boundary_height_median_m": 3.0090456008911133,
+      "upward_boundary_fraction": 0.8475609756097561
+    },
+    {
+      "region": 725,
+      "area_m2": 0.33000000000000007,
+      "box_xz_m": [
+        -5.500000000000037,
+        -4.6000000000000405,
+        40.400000000000006,
+        41.5
+      ],
+      "max_distance_to_boundary_m": 0.1,
+      "boundary_samples": 194,
+      "boundary_height_median_m": 1.6536369323730469,
+      "upward_boundary_fraction": 0.9536082474226805
+    },
+    {
+      "region": 950,
+      "area_m2": 0.33000000000000007,
+      "box_xz_m": [
+        -10.900000000000018,
+        -10.100000000000021,
+        50.400000000000006,
+        51.7
+      ],
+      "max_distance_to_boundary_m": 0.2,
+      "boundary_samples": 85,
+      "boundary_height_median_m": 2.3154869079589844,
+      "upward_boundary_fraction": 0.9529411764705882
+    },
+    {
+      "region": 1117,
+      "area_m2": 0.33000000000000007,
+      "box_xz_m": [
+        -11.400000000000016,
+        -10.700000000000019,
+        67.4,
+        68.9
+      ],
+      "max_distance_to_boundary_m": 0.1,
+      "boundary_samples": 238,
+      "boundary_height_median_m": 8.244623184204102,
+      "upward_boundary_fraction": 0.8823529411764706
+    },
+    {
+      "region": 771,
+      "area_m2": 0.32000000000000006,
+      "box_xz_m": [
+        1.199999999999939,
+        1.4999999999999378,
+        41.900000000000006,
+        43.400000000000006
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 204,
+      "boundary_height_median_m": 1.8148269653320312,
+      "upward_boundary_fraction": 0.9558823529411765
+    },
+    {
+      "region": 842,
+      "area_m2": 0.31000000000000005,
+      "box_xz_m": [
+        6.799999999999919,
+        7.599999999999916,
+        44.900000000000006,
+        46.1
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 40,
+      "boundary_height_median_m": 3.7130346298217773,
+      "upward_boundary_fraction": 0.9
+    },
+    {
+      "region": 731,
+      "area_m2": 0.30000000000000004,
+      "box_xz_m": [
+        -7.300000000000031,
+        -6.700000000000033,
+        40.7,
+        42.300000000000004
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 228,
+      "boundary_height_median_m": 1.635427474975586,
+      "upward_boundary_fraction": 0.9429824561403509
+    },
+    {
+      "region": 932,
+      "area_m2": 0.30000000000000004,
+      "box_xz_m": [
+        -5.200000000000038,
+        -4.500000000000041,
+        49.2,
+        50.5
+      ],
+      "max_distance_to_boundary_m": 0.14142135623730953,
+      "boundary_samples": 196,
+      "boundary_height_median_m": 2.5768203735351562,
+      "upward_boundary_fraction": 0.9591836734693877
+    }
+  ],
+  "total_bounded_void_m2": 308.21000000000004,
+  "coordinate_note": "Axes inherited from RGB vertical lines and camera trajectory, rotated to current RGB cameras. Not sensor-derived."
+}

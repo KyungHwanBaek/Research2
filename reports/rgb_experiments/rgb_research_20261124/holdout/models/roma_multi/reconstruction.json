@@ -1,0 +1,8 @@
+{
+  "method": "roma_multi",
+  "triangles": 840462,
+  "voxel_m": 0.05,
+  "RGB_depth_folder": "project:/experiments/rgb_research_20261124/holdout/ray_depth_original/multi",
+  "camera": "project:/experiments/rgb_research_20261124/holdout/cameras.npz",
+  "LiDAR_used": false
+}

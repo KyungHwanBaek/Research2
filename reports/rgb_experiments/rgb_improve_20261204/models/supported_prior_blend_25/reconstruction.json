@@ -1,0 +1,14 @@
+{
+  "method": "supported_prior_blend_25",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "base": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+  "prior": "cached8_local_geo_t80",
+  "moved_vertices": 109888,
+  "median_abs_move_m": 0.013361032403069163,
+  "triangles": 666228,
+  "strength": 0.25,
+  "max_displacement_m": 0.0375,
+  "local_constraints": "closest <=0.4m; abs normal dot>0.6; normal-only motion,3 rounds compatible-normal diffusion; topology retained",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

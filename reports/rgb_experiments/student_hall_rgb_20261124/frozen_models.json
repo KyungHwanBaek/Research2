@@ -1,0 +1,153 @@
+{
+  "utc": "2026-11-23T16:27:48Z",
+  "protocol_sha256": "2622adddb5b842f7d4b146917a063d2c27c15aa0b8253bedcbbc1be2e94ed529",
+  "models": [
+    {
+      "method": "da3",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3/surface.ply",
+      "sha256": "0d78a2293cad2febedd0156dbe353f6a730cd7d116a17ec770ebc712c50c4729",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "da3_detail",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3_detail/surface.ply",
+      "sha256": "9837b1c7dd459b1cbb9d8206f2bcf67ccbd90b96f89d92f4e7e8b6c2c3b0e59d",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "da3_learned_rig",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3_learned_rig/surface.ply",
+      "sha256": "050f8c35ff728e4ea10b366f9304542be6b5b967c5be3e13327ba00678080029",
+      "camera": "experiments/student_hall_rgb_20261124/cameras_learned_rig.npz",
+      "camera_sha256": "9d974894f3a90ef4dd4e32edf4f262d0885d39ff97130f6869c1f11af0c13c7b"
+    },
+    {
+      "method": "da3_photo_refine",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3_photo_refine/surface.ply",
+      "sha256": "504f7808cd3f878b691f51cf11a27c9aebb68956f39fc4c4097461f395e80fdb",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "da3_rig",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3_rig/surface.ply",
+      "sha256": "55a65622f02a11d0fc5e9aeae79bb35a415bf310d8fba3aae093afe6e156bf23",
+      "camera": "experiments/student_hall_rgb_20261124/cameras_rig.npz",
+      "camera_sha256": "119941a5c94ccac34167226e1b74186663e99ce0d0668b1661827bf0d22fa776"
+    },
+    {
+      "method": "da3_sfm",
+      "mesh": "experiments/student_hall_rgb_20261124/models/da3_sfm/surface.ply",
+      "sha256": "a2ea5874924dae35c876fef265418aade3bd28acc2c5735991b8ecaa4f392b71",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "map",
+      "mesh": "experiments/student_hall_rgb_20261124/models/map/surface.ply",
+      "sha256": "1446ad65c4c83a7db90f1326354f0b50a259cf2977c28f691b91bd0124247fe6",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "map_knownK",
+      "mesh": "experiments/student_hall_rgb_20261124/models/map_knownK/surface.ply",
+      "sha256": "95ab1e0d47ae09ca03bc5fb9279e8aa850026861dc60621ca627b21b21217bdd",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "map_research",
+      "mesh": "experiments/student_hall_rgb_20261124/models/map_research/surface.ply",
+      "sha256": "414885a3ebbb82400607e521a17fce60a31bc7ac80136f355f29b8dbe3b58613",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "map_research_knownK",
+      "mesh": "experiments/student_hall_rgb_20261124/models/map_research_knownK/surface.ply",
+      "sha256": "64dcc5c844f4ea3acfbecb8d7a2f4b0d63444d5f9c6827bf187e22707b8a897d",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "mvs_baseline",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_baseline/surface.ply",
+      "sha256": "b9ab153a768a874f7e6adf23c038ea14946fbd31d43dd1afe8de59637fb69b11",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "mvs_bilateral",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_bilateral/surface.ply",
+      "sha256": "f7e6d92f0cc4f8c52b021cf011969077a3f7935e0fc216e10e428909454c9482",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "mvs_contrast",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_contrast/surface.ply",
+      "sha256": "76a1be50abfe4ba9e9611222fdf90bce1df8d89346c845b651176269aa3bedf4",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "mvs_learned_rig",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_learned_rig/surface.ply",
+      "sha256": "c0ec57005a0c4bd97ab913e72e81b58471766e8b74f0d07773f0afa9b420b045",
+      "camera": "experiments/student_hall_rgb_20261124/cameras_learned_rig.npz",
+      "camera_sha256": "9d974894f3a90ef4dd4e32edf4f262d0885d39ff97130f6869c1f11af0c13c7b"
+    },
+    {
+      "method": "mvs_taubin",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_taubin/surface.ply",
+      "sha256": "40041c4c1f84ad465096203336c56da3b779115550ce3ec6251cac677aaa3138",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "mvs_tsdf",
+      "mesh": "experiments/student_hall_rgb_20261124/models/mvs_tsdf/surface.ply",
+      "sha256": "7efa13a1a3bf10e6b02b5ca58a91f43c978e292242c4ffcfc74a4ba3643b3fa1",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "raft",
+      "mesh": "experiments/student_hall_rgb_20261124/models/raft/surface.ply",
+      "sha256": "051bb23e06f969eae56f54ca8c6cbed94d18b24852662cdff857df3e8cc0db32",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "raft_calibrated",
+      "mesh": "experiments/student_hall_rgb_20261124/models/raft_calibrated/surface.ply",
+      "sha256": "a707ae8d4d15af322228de03f54f93f8fff6815ba4c4b3009fb4ffa03fbddc8f",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "rgb_complement",
+      "mesh": "experiments/student_hall_rgb_20261124/models/rgb_complement/surface.ply",
+      "sha256": "b81e873bc0d918287529c7d42bca70ba2268209ead443b03868101ed13e64b19",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "rgb_complement_detail",
+      "mesh": "experiments/student_hall_rgb_20261124/models/rgb_complement_detail/surface.ply",
+      "sha256": "aa662cf5894ee17d6c7b0b17e0bc0a680434a80b425ccd2ab053d961e4a2ab44",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "rgb_graphcut",
+      "mesh": "experiments/student_hall_rgb_20261124/models/rgb_graphcut/surface.ply",
+      "sha256": "b57f0f839f892213e88af1e9742a8ce2c401cc12963be6542f3c504b1632508f",
+      "camera": "experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    }
+  ]
+}

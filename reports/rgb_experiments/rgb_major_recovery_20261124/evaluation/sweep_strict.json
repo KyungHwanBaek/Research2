@@ -1,0 +1,88 @@
+{
+  "method": "sweep_strict",
+  "all_views": {
+    "returns": 203269,
+    "clipped_MAE_m": 0.46441909389304625,
+    "hit_coverage_percent": 95.61517004560459,
+    "within_10cm_percent": 17.118202972415865,
+    "within_20cm_percent": 33.77937609768337,
+    "hit_only_median_error_m": 0.3114842572152581
+  },
+  "student_hall": {
+    "returns": 112408,
+    "clipped_MAE_m": 0.44096074884784026,
+    "hit_coverage_percent": 98.95736958223614,
+    "within_10cm_percent": 18.35278627855669,
+    "within_20cm_percent": 35.133620382890896,
+    "hit_only_median_error_m": 0.30462513479054865
+  },
+  "source_geometry": {
+    "method": "sweep_strict",
+    "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+    "triangles": 678277,
+    "added_triangles": 146,
+    "LiDAR_used": false,
+    "reports": [
+      {
+        "region": 1,
+        "target_grid_points": 628,
+        "nominal_visible2plus": 0,
+        "maximum_score": 0.9865342378616333,
+        "score_pass_07": 151,
+        "sweep_strict": {
+          "accepted_points": 110,
+          "triangles": 28
+        },
+        "sweep_relaxed": {
+          "accepted_points": 140,
+          "triangles": 46
+        }
+      },
+      {
+        "region": 2,
+        "target_grid_points": 1116,
+        "nominal_visible2plus": 0,
+        "maximum_score": 0.9857295751571655,
+        "score_pass_07": 600,
+        "sweep_strict": {
+          "accepted_points": 391,
+          "triangles": 116
+        },
+        "sweep_relaxed": {
+          "accepted_points": 520,
+          "triangles": 194
+        }
+      },
+      {
+        "region": 3,
+        "target_grid_points": 745,
+        "nominal_visible2plus": 9,
+        "maximum_score": 0.9313120245933533,
+        "score_pass_07": 29,
+        "sweep_strict": {
+          "accepted_points": 22,
+          "triangles": 2
+        },
+        "sweep_relaxed": {
+          "accepted_points": 28,
+          "triangles": 4
+        }
+      }
+    ]
+  },
+  "gap_omni": {
+    "returns": 3717,
+    "clipped_MAE_m": 0.8975280147494883,
+    "hit_coverage_percent": 32.176486413774555,
+    "within_10cm_percent": 2.044659671778316,
+    "within_20cm_percent": 3.7126715092816784,
+    "hit_only_median_error_m": 0.7818944961470118
+  },
+  "gap_false_front_percent": 21.764864137745494,
+  "same_master_cameras": true,
+  "RGB_depth_audit": {
+    "known": 3643629,
+    "missing": 23937,
+    "behind50cm": 146554
+  }
+}

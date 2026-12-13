@@ -1,0 +1,26 @@
+{
+  "new_queries": 295,
+  "all_queries_including_main": 298,
+  "sampled_sequences": [
+    "01-26-15-57-57",
+    "01-26-16-12-52",
+    "01-26-16-19-13",
+    "01-26-16-24-35",
+    "09-05-17-34-36"
+  ],
+  "selected_queries": 37,
+  "dense_pair_checks": 111,
+  "positive_pairs": [
+    {
+      "file": "main_47_ref084.npz",
+      "matches": 510
+    },
+    {
+      "file": "main_47_ref086.npz",
+      "matches": 673
+    }
+  ],
+  "new_sequence_positive_pairs": 0,
+  "new_verified_poses": 0,
+  "statement": "No added-source photo passed even the required dense correspondence gate. Main47 was already tested and rejected by PnP; do not count it as a new source."
+}

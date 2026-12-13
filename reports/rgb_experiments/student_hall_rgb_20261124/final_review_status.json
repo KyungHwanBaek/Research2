@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "final_freeze",
+    "exit_code": 0,
+    "seconds": 2.2704899311065674
+  },
+  {
+    "stage": "final_evaluate",
+    "exit_code": 0,
+    "seconds": 24.29622983932495
+  },
+  {
+    "stage": "final_evidence",
+    "exit_code": 0,
+    "seconds": 1.5287652015686035
+  },
+  {
+    "stage": "final_assemble",
+    "exit_code": 0,
+    "seconds": 12.90582013130188
+  }
+]

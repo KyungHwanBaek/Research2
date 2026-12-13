@@ -1,0 +1,71 @@
+{
+  "reference_count": 100381,
+  "definition": "Reference pixels where the dense RGB depth input was ZERO, same set for all methods. Tests influence beyond exact copied depth pixels; nearby context, RGB observations and known camera poses remain available.",
+  "results": {
+    "map_native_sim3_control": {
+      "returns": 100381,
+      "valid_returns": 99465,
+      "coverage_percent": 99.08747671372072,
+      "MAE_valid_uncapped_cm": 161.24848372829646,
+      "RMSE_valid_uncapped_cm": 400.12282068339704,
+      "median_valid_uncapped_cm": 43.23465892558005,
+      "signed_median_bias_cm": 25.01359000387886,
+      "median_predicted_over_measured": 1.0414846019098378,
+      "within20_all_percent": 24.397047249977586,
+      "within20_valid_percent": 24.62172623535917,
+      "clipped1m_missing1m_cm": 53.234595723074854
+    },
+    "map_sparse": {
+      "returns": 100381,
+      "valid_returns": 99775,
+      "coverage_percent": 99.39630009663183,
+      "MAE_valid_uncapped_cm": 121.66153862191611,
+      "RMSE_valid_uncapped_cm": 339.04488904999096,
+      "median_valid_uncapped_cm": 31.88850174596105,
+      "signed_median_bias_cm": -4.305537496669576,
+      "median_predicted_over_measured": 0.9932014757010164,
+      "within20_all_percent": 35.049461551488825,
+      "within20_valid_percent": 35.262340265597594,
+      "clipped1m_missing1m_cm": 44.74467615975291
+    },
+    "map_dense": {
+      "returns": 100381,
+      "valid_returns": 99807,
+      "coverage_percent": 99.42817863938394,
+      "MAE_valid_uncapped_cm": 123.22860324133586,
+      "RMSE_valid_uncapped_cm": 324.004220030112,
+      "median_valid_uncapped_cm": 42.35860764390402,
+      "signed_median_bias_cm": -23.2407490606497,
+      "median_predicted_over_measured": 0.9638272894161921,
+      "within20_all_percent": 23.822237275978523,
+      "within20_valid_percent": 23.95924133577805,
+      "clipped1m_missing1m_cm": 49.77657415809412
+    },
+    "map_original_hard": {
+      "returns": 100381,
+      "valid_returns": 99465,
+      "coverage_percent": 99.08747671372072,
+      "MAE_valid_uncapped_cm": 161.24848372829646,
+      "RMSE_valid_uncapped_cm": 400.12282068339704,
+      "median_valid_uncapped_cm": 43.23465892558005,
+      "signed_median_bias_cm": 25.01359000387886,
+      "median_predicted_over_measured": 1.0414846019098378,
+      "within20_all_percent": 24.397047249977586,
+      "within20_valid_percent": 24.62172623535917,
+      "clipped1m_missing1m_cm": 53.234595723074854
+    },
+    "map_dense_hard": {
+      "returns": 100381,
+      "valid_returns": 99807,
+      "coverage_percent": 99.42817863938394,
+      "MAE_valid_uncapped_cm": 123.22860324133586,
+      "RMSE_valid_uncapped_cm": 324.004220030112,
+      "median_valid_uncapped_cm": 42.35860764390402,
+      "signed_median_bias_cm": -23.2407490606497,
+      "median_predicted_over_measured": 0.9638272894161921,
+      "within20_all_percent": 23.822237275978523,
+      "within20_valid_percent": 23.95924133577805,
+      "clipped1m_missing1m_cm": 49.77657415809412
+    }
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "method": "dense_native_joint",
+    "CID": "C13",
+    "still_empty_projected_m2": 67.35,
+    "clipped_MAE_cm": 87.41346207345386
+  },
+  {
+    "method": "wide_sgm_s1",
+    "CID": "C27",
+    "still_empty_projected_m2": 235.95999999999998,
+    "clipped_MAE_cm": 84.30532954746269
+  },
+  {
+    "method": "vggt_long_scaled",
+    "CID": "C19",
+    "still_empty_projected_m2": 201.19,
+    "clipped_MAE_cm": 97.16714540274008
+  },
+  {
+    "method": "dense960_graft",
+    "CID": "C12",
+    "still_empty_projected_m2": 258.18,
+    "clipped_MAE_cm": 89.12279553194136
+  },
+  {
+    "method": "vggt_long_anchor",
+    "CID": "C20",
+    "still_empty_projected_m2": 254.81,
+    "clipped_MAE_cm": 92.64002005733504
+  },
+  {
+    "method": "dense_native",
+    "CID": "C02",
+    "still_empty_projected_m2": 212.83,
+    "clipped_MAE_cm": 84.3646620497312
+  },
+  {
+    "method": "vggt_predcamera",
+    "CID": "C25",
+    "still_empty_projected_m2": 135.04,
+    "clipped_MAE_cm": 95.18173475267616
+  },
+  {
+    "method": "track_fixed",
+    "CID": "C05",
+    "still_empty_projected_m2": 185.55,
+    "clipped_MAE_cm": 86.85425177289213
+  },
+  {
+    "method": "supported_global",
+    "CID": "W02",
+    "still_empty_projected_m2": 266.38,
+    "clipped_MAE_cm": 90.7521601260406
+  },
+  {
+    "method": "vggt_high_anchor",
+    "CID": "C18",
+    "still_empty_projected_m2": 247.48,
+    "clipped_MAE_cm": 94.55459983056829
+  },
+  {
+    "method": "factory_rgb_graphcut",
+    "CID": "C24",
+    "still_empty_projected_m2": 185.88,
+    "clipped_MAE_cm": 85.18108117954611
+  },
+  {
+    "method": "sweep_strict",
+    "CID": "C09",
+    "still_empty_projected_m2": 265.81,
+    "clipped_MAE_cm": 91.1896784054996
+  },
+  {
+    "method": "vggt_high_scaled",
+    "CID": "C17",
+    "still_empty_projected_m2": 172.85,
+    "clipped_MAE_cm": 98.25532864866926
+  },
+  {
+    "method": "baseline",
+    "CID": "Base",
+    "still_empty_projected_m2": 268.73,
+    "clipped_MAE_cm": 91.23559712758134
+  },
+  {
+    "method": "vggt_scaled",
+    "CID": "C15",
+    "still_empty_projected_m2": 189.57,
+    "clipped_MAE_cm": 98.59303284593511
+  },
+  {
+    "method": "track_shared",
+    "CID": "C06",
+    "still_empty_projected_m2": 200.68,
+    "clipped_MAE_cm": 87.52024561729384
+  },
+  {
+    "method": "isotropic_rgb_graphcut",
+    "CID": "C26",
+    "still_empty_projected_m2": 216.15,
+    "clipped_MAE_cm": 81.39886280374441
+  },
+  {
+    "method": "vggt_anchor",
+    "CID": "C16",
+    "still_empty_projected_m2": 252.04,
+    "clipped_MAE_cm": 95.00681546228184
+  },
+  {
+    "method": "vggt_long_anchor_graft",
+    "CID": "C22",
+    "still_empty_projected_m2": 255.39,
+    "clipped_MAE_cm": 88.17751129808833
+  },
+  {
+    "method": "original_native",
+    "CID": "C03",
+    "still_empty_projected_m2": 192.53,
+    "clipped_MAE_cm": 85.16166735611175
+  },
+  {
+    "method": "dense960",
+    "CID": "C01",
+    "still_empty_projected_m2": 151.67000000000002,
+    "clipped_MAE_cm": 82.70453886690494
+  },
+  {
+    "method": "recovered90",
+    "CID": "C04",
+    "still_empty_projected_m2": 207.25,
+    "clipped_MAE_cm": 83.36577637256858
+  },
+  {
+    "method": "sweep_relaxed",
+    "CID": "C10",
+    "still_empty_projected_m2": 263.85,
+    "clipped_MAE_cm": 91.0166301867992
+  },
+  {
+    "method": "dense960_joint",
+    "CID": "C11",
+    "still_empty_projected_m2": 75.43,
+    "clipped_MAE_cm": 88.04728010589051
+  },
+  {
+    "method": "factory960",
+    "CID": "C23",
+    "still_empty_projected_m2": 203.35000000000002,
+    "clipped_MAE_cm": 87.5968450066978
+  },
+  {
+    "method": "vggt_high_anchor_graft",
+    "CID": "C21",
+    "still_empty_projected_m2": 248.13000000000002,
+    "clipped_MAE_cm": 89.64726701925959
+  },
+  {
+    "method": "wide_sgm_s1_graft",
+    "CID": "C29",
+    "still_empty_projected_m2": 268.07,
+    "clipped_MAE_cm": 88.0842911726931
+  },
+  {
+    "method": "wide_sgm_s2",
+    "CID": "C28",
+    "still_empty_projected_m2": 145.47,
+    "clipped_MAE_cm": 74.74552946748538
+  },
+  {
+    "method": "dense_native_graft",
+    "CID": "C14",
+    "still_empty_projected_m2": 261.83,
+    "clipped_MAE_cm": 90.10298673649879
+  }
+]

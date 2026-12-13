@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "method": "precise384_standard",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/precise384_standard/surface.ply",
+      "mesh_sha256": "ba9eca972af1fb4fd5193e827a15dee94d8f3e1e9467263b317bc105fcd44915",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T07:09:42Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

@@ -1,0 +1,11 @@
+{
+  "hypothesis": "Height charts cannot represent vertical and layered surfaces. Try actual mesh boundary loops in 3D, rather than an assumed floor height.",
+  "hole_radius_m": [
+    1.5,
+    3.0
+  ],
+  "method": "Open3D/VTK fill_holes on RGB context mesh; extract appended triangles only, subdivide new geometry and reject camera-depth contradictions. No modification of original mesh.",
+  "development": "Earlier FoV and all-direction sensor results are known. No sensor value in construction or parameter fitting.",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

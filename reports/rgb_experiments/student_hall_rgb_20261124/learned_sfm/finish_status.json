@@ -1,0 +1,17 @@
+[
+  {
+    "stage": "da3_learned_sfm",
+    "exit_code": 0,
+    "seconds": 141.4452850818634
+  },
+  {
+    "stage": "aggregate_da3_learned_sfm",
+    "exit_code": 0,
+    "seconds": 13.26442003250122
+  },
+  {
+    "stage": "fuse_da3_learned_sfm",
+    "exit_code": 1,
+    "seconds": 3.3915791511535645
+  }
+]

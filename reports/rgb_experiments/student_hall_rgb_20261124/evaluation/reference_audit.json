@@ -1,0 +1,24 @@
+{
+  "reference_files": [
+    {
+      "file": "data/extracted/01-26-15-41-24/cam2lidar.npy",
+      "sha256": "c5ebd152b8d0f9b005b4b19614e8107bb3dbc149f96b678364d1f94e25ae1389",
+      "bytes": 256
+    },
+    {
+      "file": "data/extracted/01-26-15-41-24/storage.hdf5",
+      "sha256": "f7bd131c47f5149e64fdc9a966413c071af006d60d109090a157c8f73c1f9b85",
+      "bytes": 302195288
+    },
+    {
+      "file": "data/extracted/01-26-15-41-24/calibration.npz",
+      "sha256": "f6e77f5bd8c7121e895149a06e5331c4d2436d6ea87e6efa0a7f79aff7c309e1",
+      "bytes": 46404
+    }
+  ],
+  "camera_LiDAR_rotation_determinant": 1.0000000000000007,
+  "camera_LiDAR_rotation_orthogonality_error": 2.8558959269095675e-14,
+  "translation_unit_conversion": "provided mm to m",
+  "transform_direction": "LiDAR to undistorted left RGB camera = inverse provided cam2lidar",
+  "sensor_reference_used_to_fit_geometry": false
+}

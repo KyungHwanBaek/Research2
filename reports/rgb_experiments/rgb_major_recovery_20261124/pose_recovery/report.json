@@ -1,0 +1,80 @@
+{
+  "method": "RoMa dense RGB-to-existing-RGB-depth anchors, PnP RANSAC, stereo-constrained joint refinement, held-out pixel matches",
+  "caveat": "Held-out matches come from same scenes/learned matcher, not independent ground truth; pose and anchor uncertainty remain.",
+  "accepted_photos": 2,
+  "rows": [
+    {
+      "frame": 18,
+      "side": "left",
+      "matches": 0,
+      "accepted": false
+    },
+    {
+      "frame": 18,
+      "side": "right",
+      "matches": 0,
+      "accepted": false
+    },
+    {
+      "frame": 19,
+      "side": "left",
+      "matches": 0,
+      "accepted": false
+    },
+    {
+      "frame": 19,
+      "side": "right",
+      "matches": 0,
+      "accepted": false
+    },
+    {
+      "frame": 46,
+      "side": "left",
+      "matches": 482,
+      "accepted": true,
+      "inliers": 299,
+      "inlier_ratio": 0.6203319502074689,
+      "heldout_median_px": 2.0855479825195036,
+      "joint_inliers": 248,
+      "joint_heldout_median_px": 2.5345356880084364,
+      "nearest_camera_m": 5.909051022066325
+    },
+    {
+      "frame": 46,
+      "side": "right",
+      "matches": 433,
+      "accepted": true,
+      "inliers": 238,
+      "inlier_ratio": 0.5496535796766744,
+      "heldout_median_px": 3.3792300794457435,
+      "joint_inliers": 220,
+      "joint_heldout_median_px": 3.1847342783408386,
+      "nearest_camera_m": 5.929850358169936
+    },
+    {
+      "frame": 47,
+      "side": "left",
+      "matches": 1677,
+      "accepted": false,
+      "inliers": 309,
+      "inlier_ratio": 0.18425760286225404,
+      "heldout_median_px": 9.647585551112599,
+      "joint_inliers": 297,
+      "joint_heldout_median_px": 9.820119125342487,
+      "nearest_camera_m": 11.059428540350133
+    },
+    {
+      "frame": 47,
+      "side": "right",
+      "matches": 1816,
+      "accepted": false,
+      "inliers": 336,
+      "inlier_ratio": 0.18502202643171806,
+      "heldout_median_px": 9.912771715042942,
+      "joint_inliers": 334,
+      "joint_heldout_median_px": 9.620609676231577,
+      "nearest_camera_m": 11.152062448866854
+    }
+  ],
+  "LiDAR_used": false
+}

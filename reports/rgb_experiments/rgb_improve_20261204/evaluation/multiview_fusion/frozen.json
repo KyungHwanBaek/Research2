@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T01:39:32Z",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "design_sha256": "1e79148e6e77a84adb56509824ac0ccc837e17a3eba16f9cda7ba7f851bf7c66",
+  "records": [
+    {
+      "method": "cached8_local_geo_t24",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/cached8_local_geo_t24/surface.ply",
+      "mesh_sha256": "6075e98b3cfe396b3788a4fef791ba8afd2fa7bffc423e474eae87ebab115698",
+      "record_sha256": "253423ed062c0f04242838ffc752d58b2987571f4e131522fa5e273017eaa665"
+    },
+    {
+      "method": "cached8_local_geo_t48",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/cached8_local_geo_t48/surface.ply",
+      "mesh_sha256": "b3d0cd35f408977bba393467166deef89340106e0683bd8b27aa61b7a7603d31",
+      "record_sha256": "035813d4c0a5fbff1731ac5bb9e61baf0beb30ceddcbd391f20e4465181a7196"
+    },
+    {
+      "method": "cached8_local_geo_t80",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/cached8_local_geo_t80/surface.ply",
+      "mesh_sha256": "2e4368c2aa572532bad86342ba46fbe1e92362aeba87dd736a6c2b8e915345ce",
+      "record_sha256": "2dec0e2ff353c2a810f5709ada965b7123375decab7eb8f46790148d13e53963"
+    },
+    {
+      "method": "previous_RGB_mesh",
+      "mesh": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+      "mesh_sha256": "af7a9989aa5318ab92940604a10ef34a5d8a515bfe8aa8da11d39f271c91e043"
+    }
+  ],
+  "LiDAR_fitting": false,
+  "same_development_scene": true
+}

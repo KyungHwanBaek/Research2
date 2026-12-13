@@ -1,0 +1,290 @@
+{
+  "method": "MapAnything input-conditioned on RGB sparse depth, native points aligned with all RGB cameras per12-view batch then rasterized",
+  "RGB_views": 88,
+  "complete": true,
+  "LiDAR_used": false,
+  "new_network_training": false,
+  "input_depth_sparsity_report": [
+    {
+      "batch": "batch_000.npz",
+      "input_depth_pixels": [
+        2100,
+        1702,
+        2783,
+        2391,
+        2516,
+        2311,
+        712,
+        624,
+        582,
+        541,
+        361,
+        253
+      ],
+      "uniform_scale": 1.0102121293841615,
+      "RGB_camera_RMSE_m": 0.04544679517199864,
+      "seconds": 18.04424285888672
+    },
+    {
+      "batch": "batch_001.npz",
+      "input_depth_pixels": [
+        712,
+        624,
+        582,
+        541,
+        361,
+        253,
+        197,
+        151,
+        183,
+        175,
+        478,
+        325
+      ],
+      "uniform_scale": 1.004883731425826,
+      "RGB_camera_RMSE_m": 0.05053382280203929,
+      "seconds": 17.743786811828613
+    },
+    {
+      "batch": "batch_002.npz",
+      "input_depth_pixels": [
+        197,
+        151,
+        183,
+        175,
+        478,
+        325,
+        1502,
+        846,
+        2422,
+        1652,
+        2787,
+        2368
+      ],
+      "uniform_scale": 1.0082785816955517,
+      "RGB_camera_RMSE_m": 0.0386432735313964,
+      "seconds": 17.94090485572815
+    },
+    {
+      "batch": "batch_003.npz",
+      "input_depth_pixels": [
+        1502,
+        846,
+        2422,
+        1652,
+        2787,
+        2368,
+        2696,
+        1507,
+        2083,
+        1786,
+        1699,
+        1052
+      ],
+      "uniform_scale": 1.0015503304780131,
+      "RGB_camera_RMSE_m": 0.027100090687816162,
+      "seconds": 17.94052505493164
+    },
+    {
+      "batch": "batch_004.npz",
+      "input_depth_pixels": [
+        2696,
+        1507,
+        2083,
+        1786,
+        1699,
+        1052,
+        1313,
+        830,
+        640,
+        630,
+        277,
+        279
+      ],
+      "uniform_scale": 1.0016869785059899,
+      "RGB_camera_RMSE_m": 0.04463170470454556,
+      "seconds": 17.82188081741333
+    },
+    {
+      "batch": "batch_005.npz",
+      "input_depth_pixels": [
+        1313,
+        830,
+        640,
+        630,
+        277,
+        279,
+        1316,
+        872,
+        1388,
+        1084,
+        1357,
+        736
+      ],
+      "uniform_scale": 1.012784438083853,
+      "RGB_camera_RMSE_m": 0.05377918618439771,
+      "seconds": 17.748138904571533
+    },
+    {
+      "batch": "batch_006.npz",
+      "input_depth_pixels": [
+        1316,
+        872,
+        1388,
+        1084,
+        1357,
+        736,
+        1085,
+        694,
+        2049,
+        1311,
+        2227,
+        1461
+      ],
+      "uniform_scale": 1.0150372762856859,
+      "RGB_camera_RMSE_m": 0.05277350458338404,
+      "seconds": 17.73892092704773
+    },
+    {
+      "batch": "batch_007.npz",
+      "input_depth_pixels": [
+        1085,
+        694,
+        2049,
+        1311,
+        2227,
+        1461,
+        2188,
+        1636,
+        1350,
+        1177,
+        1609,
+        1027
+      ],
+      "uniform_scale": 1.0099008722935507,
+      "RGB_camera_RMSE_m": 0.05211887284576049,
+      "seconds": 18.829596042633057
+    },
+    {
+      "batch": "batch_008.npz",
+      "input_depth_pixels": [
+        2188,
+        1636,
+        1350,
+        1177,
+        1609,
+        1027,
+        1646,
+        984,
+        1635,
+        1006,
+        952,
+        694
+      ],
+      "uniform_scale": 1.0098525889562595,
+      "RGB_camera_RMSE_m": 0.04336949550130161,
+      "seconds": 18.214314937591553
+    },
+    {
+      "batch": "batch_009.npz",
+      "input_depth_pixels": [
+        1646,
+        984,
+        1635,
+        1006,
+        952,
+        694,
+        1144,
+        823,
+        1280,
+        945,
+        1088,
+        825
+      ],
+      "uniform_scale": 1.010683588403129,
+      "RGB_camera_RMSE_m": 0.06226141363128801,
+      "seconds": 18.360554933547974
+    },
+    {
+      "batch": "batch_010.npz",
+      "input_depth_pixels": [
+        1144,
+        823,
+        1280,
+        945,
+        1088,
+        825,
+        811,
+        703,
+        383,
+        356,
+        469,
+        302
+      ],
+      "uniform_scale": 1.0122016751386822,
+      "RGB_camera_RMSE_m": 0.055545754150974375,
+      "seconds": 17.67784023284912
+    },
+    {
+      "batch": "batch_011.npz",
+      "input_depth_pixels": [
+        811,
+        703,
+        383,
+        356,
+        469,
+        302,
+        1217,
+        682,
+        1939,
+        986,
+        2358,
+        1542
+      ],
+      "uniform_scale": 1.0100050351756662,
+      "RGB_camera_RMSE_m": 0.07904329848254826,
+      "seconds": 17.836682081222534
+    },
+    {
+      "batch": "batch_012.npz",
+      "input_depth_pixels": [
+        1217,
+        682,
+        1939,
+        986,
+        2358,
+        1542,
+        1546,
+        977,
+        2008,
+        813,
+        2073,
+        1224
+      ],
+      "uniform_scale": 1.012814181902213,
+      "RGB_camera_RMSE_m": 0.07491547239852372,
+      "seconds": 18.231581926345825
+    },
+    {
+      "batch": "batch_013.npz",
+      "input_depth_pixels": [
+        2358,
+        1542,
+        1546,
+        977,
+        2008,
+        813,
+        2073,
+        1224,
+        1731,
+        1507,
+        948,
+        426
+      ],
+      "uniform_scale": 1.0114865548285368,
+      "RGB_camera_RMSE_m": 0.07026001707832931,
+      "seconds": 17.61797022819519
+    }
+  ],
+  "SfM_holdout": "Globally shared mixed64-bit point-ID20% excluded from sparse input. Dense variant is not independent of SfM holdout."
+}

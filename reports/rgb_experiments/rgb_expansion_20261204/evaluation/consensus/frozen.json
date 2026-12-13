@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "method": "depth_consensus1_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/depth_consensus1_weighted_t80/surface.ply",
+      "mesh_sha256": "9c67518d2bc091738b0f311cdab8a2d19a8886d1eccf37c22367e903c167b619",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "depth_consensus2_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/depth_consensus2_weighted_t80/surface.ply",
+      "mesh_sha256": "4d4912915dc01cdfac9c69f0eeb099fea10a48461121b4146352b7e713bb797a",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "photo_consensus1_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/photo_consensus1_weighted_t80/surface.ply",
+      "mesh_sha256": "aba5a848229a814afc7ed0a9b6171d56471c72dd5145fd4058ed9448c4434dbb",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "photo_consensus2_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/photo_consensus2_weighted_t80/surface.ply",
+      "mesh_sha256": "70012b424a26307647bf13f3c1a15e74f87e203fbc269235094123d2c7e926f3",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T02:26:11Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

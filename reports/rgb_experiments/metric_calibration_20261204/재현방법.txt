@@ -1,0 +1,35 @@
+2026-12-04 RAFT-Stereo / MapAnything metric calibration
+
+범위: RGB-only reconstruction. PatchMatch 수정/실행 없음. LiDAR는 평가 함수에서만 읽음.
+원본과 과거 실험 파일은 변경하지 않음. 이번 결과는 별도 metric_calibration_20261204 폴더에 저장함.
+
+프로젝트 루트에서 실행:
+.venv-gs-refine/bin/python scripts/metric_calibration_20261204.py setup
+.venv-gs-refine/bin/python scripts/metric_calibration_20261204.py infer --case map_intrinsics_pose
+.venv-gs-refine/bin/python scripts/metric_calibration_20261204.py infer --case map_intrinsics
+.venv-gs-refine/bin/python scripts/metric_calibration_20261204.py infer --case raft_factory
+.venv-gs-refine/bin/python scripts/metric_calibration_20261204.py infer --case raft_rgb_calibrated
+.venv-mesh312/bin/python scripts/metric_calibration_20261204.py calibrate_map
+.venv-gs-refine/bin/python scripts/metric_calibration_anchor_20261204.py
+.venv-mesh312/bin/python scripts/metric_calibration_20261204.py fuse
+.venv-mesh312/bin/python scripts/metric_calibration_evaluate_20261204.py freeze
+.venv-mesh312/bin/python scripts/metric_calibration_evaluate_20261204.py evaluate
+.venv-mesh312/bin/python scripts/metric_calibration_assets_20261204.py
+
+infer는 저장된 묶음과 시점을 건너뛰므로 중단 후 재개 가능함.
+setup은 초기 실험 설정을 쓰는 단계임. 완료 실험에 setup을 다시 실행해 protocol을 덮어쓰지 말 것.
+모델 재실험 시에는 기존 frozen 결과를 덮어쓰지 말고 새 실험 폴더를 만들 것.
+
+RGB SfM 위치는 기존 RGB-only rig / BA 결과를 재사용함. 실제 스테레오 간격 0.132133m를 크기의 기준으로 사용함.
+RAFT: Middlebury pretrained checkpoint, 960x720, 20 iterations, 양방향 일치 <1.5px.
+MapAnything: 로컬 map_research_weights checkpoint, longest side 518, 8 RGB views x 11 windows = 88 views. 겹치지 않는 4 stereo timestamps/window.
+MapAnything 출력은 calibration에 soft conditioning됨. 출력 K는 predicted ray에서 회복한 pinhole 근사임. TSDF에는 이 pinhole K와 z-depth를 사용하므로 모델의 원시 per-pixel 3D point를 그대로 meshing한 실험은 아님.
+Map native geometry는 각 묶음의 첫 카메라를 RGB 좌표로 rigid anchor함. 내부 상대 카메라는 교체하지 않음.
+Map stereo scale: 묶음별 예측 stereo 간격 중앙값을 제공된 물리 간격으로 맞추고 depth와 상대 translation을 함께 환산함.
+Map RGB anchors: track>=3, SfM point average reprojection error<=2px인 RGB 점을 사용함. inverse depth에 robust affine calibration. 80/20 RGB 내부 검사. 이 조건은 입력 K와 기존 RGB pose를 고정하는 별도 depth prior 재구성임.
+융합: 왼쪽 깊이 44장 공통, TSDF voxel 0.06m, sdf truncation 0.24m, depth 1..45m.
+Map stereo scale 조건은 native 출력에서 1..45m mask를 적용한 뒤 환산하므로 최초 mask 바깥 깊이는 복구하지 않음.
+평가: 원시 LiDAR return 3..35m, 같은 factory RGB pixel의 최근접 측정점. 모든 조건의 영상 영역 교집합. 형상은 LiDAR ray-range 기준, 깊이는 광축 z 기준. 두 지표는 서로 직접 비교하지 않음.
+오차는 1m에서 clipping, 면/깊이 미검출은 1m. 교차율은 정확도 아님.
+동일 장면의 개발 실험이며 blind test 아님. 별도 장소 검증은 미수행.
+공식 소스: https://github.com/princeton-vl/RAFT-Stereo , https://github.com/facebookresearch/map-anything

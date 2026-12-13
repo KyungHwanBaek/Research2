@@ -1,0 +1,18 @@
+{
+  "pair": "000_008",
+  "AB": {
+    "tested": 4065,
+    "accepted": 585,
+    "updated_pixels512": 144,
+    "median_move_native_px": 0.9064710736274719,
+    "mean_ncc_gain": 0.08535885065793991
+  },
+  "BA": {
+    "tested": 5963,
+    "accepted": 550,
+    "updated_pixels512": 87,
+    "median_move_native_px": 0.7910217642784119,
+    "mean_ncc_gain": 0.06883984804153442
+  },
+  "seconds": 0.4332571029663086
+}

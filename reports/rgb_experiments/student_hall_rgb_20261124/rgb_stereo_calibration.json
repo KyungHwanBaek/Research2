@@ -1,0 +1,82 @@
+{
+  "method": "RGB-only Sampson epipolar fit with factory-rig prior",
+  "training_frames": [
+    0,
+    6,
+    10,
+    16,
+    22,
+    28,
+    34,
+    40,
+    44
+  ],
+  "validation_frames": [
+    3,
+    9,
+    15,
+    21,
+    27,
+    33,
+    39,
+    45
+  ],
+  "physical_baseline_m": 0.13213321424130742,
+  "correction": [
+    0.0007942551622285506,
+    -0.002517427488268646,
+    0.0006217654043583597,
+    0.0019999999999999996,
+    -0.0019999999999999996
+  ],
+  "validation": [
+    {
+      "frame": 3,
+      "matches": 2306,
+      "original_vertical_median_px": 0.4361572265625,
+      "refined_vertical_median_px": 0.73968505859375
+    },
+    {
+      "frame": 9,
+      "matches": 2586,
+      "original_vertical_median_px": 0.8843994140625,
+      "refined_vertical_median_px": 0.6044921875
+    },
+    {
+      "frame": 15,
+      "matches": 2211,
+      "original_vertical_median_px": 0.445556640625,
+      "refined_vertical_median_px": 0.7197265625
+    },
+    {
+      "frame": 21,
+      "matches": 2179,
+      "original_vertical_median_px": 0.6842041015625,
+      "refined_vertical_median_px": 0.5595703125
+    },
+    {
+      "frame": 27,
+      "matches": 2079,
+      "original_vertical_median_px": 1.311614990234375,
+      "refined_vertical_median_px": 0.497589111328125
+    },
+    {
+      "frame": 33,
+      "matches": 2024,
+      "original_vertical_median_px": 0.7633056640625,
+      "refined_vertical_median_px": 0.69012451171875
+    },
+    {
+      "frame": 39,
+      "matches": 2001,
+      "original_vertical_median_px": 1.275909423828125,
+      "refined_vertical_median_px": 0.768768310546875
+    },
+    {
+      "frame": 45,
+      "matches": 1478,
+      "original_vertical_median_px": 0.7450408935546875,
+      "refined_vertical_median_px": 0.346282958984375
+    }
+  ]
+}

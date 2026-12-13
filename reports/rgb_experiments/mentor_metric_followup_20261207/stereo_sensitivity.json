@@ -1,0 +1,73 @@
+{
+  "equation": "First-order delta-z approximately z^2/(f*B)*delta-disparity. Not an observed error or sensor resolution limit; subpixel estimates are possible.",
+  "conditions": [
+    {
+      "resolution": [
+        960,
+        720
+      ],
+      "f_times_baseline_m_px": 168.66084839856757,
+      "rows": [
+        {
+          "depth_m": 3,
+          "disparity_px": 56.22028279952252,
+          "depth_sensitivity_cm_per_0p1px": 0.5336152453550944
+        },
+        {
+          "depth_m": 5,
+          "disparity_px": 33.732169679713515,
+          "depth_sensitivity_cm_per_0p1px": 1.4822645704308177
+        },
+        {
+          "depth_m": 10,
+          "disparity_px": 16.866084839856757,
+          "depth_sensitivity_cm_per_0p1px": 5.929058281723271
+        },
+        {
+          "depth_m": 20,
+          "disparity_px": 8.433042419928379,
+          "depth_sensitivity_cm_per_0p1px": 23.716233126893083
+        },
+        {
+          "depth_m": 30,
+          "disparity_px": 5.622028279952252,
+          "depth_sensitivity_cm_per_0p1px": 53.36152453550944
+        }
+      ]
+    },
+    {
+      "resolution": [
+        1440,
+        1080
+      ],
+      "f_times_baseline_m_px": 246.78865846864062,
+      "rows": [
+        {
+          "depth_m": 3,
+          "disparity_px": 82.26288615621354,
+          "depth_sensitivity_cm_per_0p1px": 0.3646845059998423
+        },
+        {
+          "depth_m": 5,
+          "disparity_px": 49.35773169372813,
+          "depth_sensitivity_cm_per_0p1px": 1.0130125166662287
+        },
+        {
+          "depth_m": 10,
+          "disparity_px": 24.678865846864063,
+          "depth_sensitivity_cm_per_0p1px": 4.052050066664915
+        },
+        {
+          "depth_m": 20,
+          "disparity_px": 12.339432923432032,
+          "depth_sensitivity_cm_per_0p1px": 16.20820026665966
+        },
+        {
+          "depth_m": 30,
+          "disparity_px": 8.226288615621353,
+          "depth_sensitivity_cm_per_0p1px": 36.46845059998423
+        }
+      ]
+    }
+  ]
+}

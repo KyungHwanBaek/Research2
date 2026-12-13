@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "method": "factory_rigfree_standard",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/factory_rigfree_standard/surface.ply",
+      "mesh_sha256": "16b45223ec12d5409171a1f244d86efe283eb40fccff0b02676e7614097c1829",
+      "camera": "project:/experiments/rgb_surface_recovery_20261204/cameras/factory_rigfree/cameras.npz",
+      "camera_sha256": "6b4329444a3d671951069ac6fc849134367b5fb20681f4f4ace7df7de83ed490"
+    }
+  ],
+  "frozen_utc": "2026-12-04T07:07:10Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

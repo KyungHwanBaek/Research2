@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-24T07:27:06Z",
+  "hypothesis": "Independentfx/fy selfcalibration may deform metricgeometry. FactoryRGB aspect isnear1, soSIMPLE_PINHOLE f unifiesfx/fy while fixedfactory stereoR/T providesphysical baseline. Comparefactory fixedK vsisotropic focalBA; noLiDARfitting.",
+  "pipeline": "Same4+view tracks, robustBA, unchangedRoMacorrespondences re-triangulated, support1visibilitygraphcut.",
+  "approximation": "Factoryfx/fy differ<0.2percent;isotropic is a modelconstraint,not exact originalcalibration. Experimental."
+}

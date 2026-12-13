@@ -1,0 +1,361 @@
+{
+  "method": "map_original_hard",
+  "RGB_views": 88,
+  "complete": true,
+  "LiDAR_used": false,
+  "ablation": "Same RGB measurements imposed exactly; original model vs RGB-depth-conditioned model elsewhere. Not an independent data split.",
+  "rows": [
+    {
+      "view": 0,
+      "hard_RGB_pixels": 26611
+    },
+    {
+      "view": 1,
+      "hard_RGB_pixels": 26605
+    },
+    {
+      "view": 2,
+      "hard_RGB_pixels": 44650
+    },
+    {
+      "view": 3,
+      "hard_RGB_pixels": 44681
+    },
+    {
+      "view": 4,
+      "hard_RGB_pixels": 56624
+    },
+    {
+      "view": 5,
+      "hard_RGB_pixels": 56549
+    },
+    {
+      "view": 6,
+      "hard_RGB_pixels": 39559
+    },
+    {
+      "view": 7,
+      "hard_RGB_pixels": 39493
+    },
+    {
+      "view": 8,
+      "hard_RGB_pixels": 24628
+    },
+    {
+      "view": 9,
+      "hard_RGB_pixels": 24713
+    },
+    {
+      "view": 10,
+      "hard_RGB_pixels": 29360
+    },
+    {
+      "view": 11,
+      "hard_RGB_pixels": 29189
+    },
+    {
+      "view": 12,
+      "hard_RGB_pixels": 16587
+    },
+    {
+      "view": 13,
+      "hard_RGB_pixels": 16582
+    },
+    {
+      "view": 14,
+      "hard_RGB_pixels": 28981
+    },
+    {
+      "view": 15,
+      "hard_RGB_pixels": 28985
+    },
+    {
+      "view": 16,
+      "hard_RGB_pixels": 7161
+    },
+    {
+      "view": 17,
+      "hard_RGB_pixels": 7028
+    },
+    {
+      "view": 18,
+      "hard_RGB_pixels": 20356
+    },
+    {
+      "view": 19,
+      "hard_RGB_pixels": 20722
+    },
+    {
+      "view": 20,
+      "hard_RGB_pixels": 59358
+    },
+    {
+      "view": 21,
+      "hard_RGB_pixels": 59096
+    },
+    {
+      "view": 22,
+      "hard_RGB_pixels": 71051
+    },
+    {
+      "view": 23,
+      "hard_RGB_pixels": 70715
+    },
+    {
+      "view": 24,
+      "hard_RGB_pixels": 69686
+    },
+    {
+      "view": 25,
+      "hard_RGB_pixels": 69195
+    },
+    {
+      "view": 26,
+      "hard_RGB_pixels": 77590
+    },
+    {
+      "view": 27,
+      "hard_RGB_pixels": 77348
+    },
+    {
+      "view": 28,
+      "hard_RGB_pixels": 75967
+    },
+    {
+      "view": 29,
+      "hard_RGB_pixels": 75868
+    },
+    {
+      "view": 30,
+      "hard_RGB_pixels": 72947
+    },
+    {
+      "view": 31,
+      "hard_RGB_pixels": 72921
+    },
+    {
+      "view": 32,
+      "hard_RGB_pixels": 37249
+    },
+    {
+      "view": 33,
+      "hard_RGB_pixels": 37466
+    },
+    {
+      "view": 34,
+      "hard_RGB_pixels": 1459
+    },
+    {
+      "view": 35,
+      "hard_RGB_pixels": 1495
+    },
+    {
+      "view": 36,
+      "hard_RGB_pixels": 5989
+    },
+    {
+      "view": 37,
+      "hard_RGB_pixels": 5989
+    },
+    {
+      "view": 38,
+      "hard_RGB_pixels": 17564
+    },
+    {
+      "view": 39,
+      "hard_RGB_pixels": 17566
+    },
+    {
+      "view": 40,
+      "hard_RGB_pixels": 58043
+    },
+    {
+      "view": 41,
+      "hard_RGB_pixels": 57937
+    },
+    {
+      "view": 42,
+      "hard_RGB_pixels": 24498
+    },
+    {
+      "view": 43,
+      "hard_RGB_pixels": 24468
+    },
+    {
+      "view": 44,
+      "hard_RGB_pixels": 65597
+    },
+    {
+      "view": 45,
+      "hard_RGB_pixels": 65479
+    },
+    {
+      "view": 46,
+      "hard_RGB_pixels": 69376
+    },
+    {
+      "view": 47,
+      "hard_RGB_pixels": 69357
+    },
+    {
+      "view": 48,
+      "hard_RGB_pixels": 65100
+    },
+    {
+      "view": 49,
+      "hard_RGB_pixels": 64875
+    },
+    {
+      "view": 50,
+      "hard_RGB_pixels": 54523
+    },
+    {
+      "view": 51,
+      "hard_RGB_pixels": 54216
+    },
+    {
+      "view": 52,
+      "hard_RGB_pixels": 50201
+    },
+    {
+      "view": 53,
+      "hard_RGB_pixels": 49903
+    },
+    {
+      "view": 54,
+      "hard_RGB_pixels": 40974
+    },
+    {
+      "view": 55,
+      "hard_RGB_pixels": 40818
+    },
+    {
+      "view": 56,
+      "hard_RGB_pixels": 48698
+    },
+    {
+      "view": 57,
+      "hard_RGB_pixels": 47053
+    },
+    {
+      "view": 58,
+      "hard_RGB_pixels": 51595
+    },
+    {
+      "view": 59,
+      "hard_RGB_pixels": 51548
+    },
+    {
+      "view": 60,
+      "hard_RGB_pixels": 44881
+    },
+    {
+      "view": 61,
+      "hard_RGB_pixels": 45240
+    },
+    {
+      "view": 62,
+      "hard_RGB_pixels": 45205
+    },
+    {
+      "view": 63,
+      "hard_RGB_pixels": 45243
+    },
+    {
+      "view": 64,
+      "hard_RGB_pixels": 59028
+    },
+    {
+      "view": 65,
+      "hard_RGB_pixels": 59296
+    },
+    {
+      "view": 66,
+      "hard_RGB_pixels": 60623
+    },
+    {
+      "view": 67,
+      "hard_RGB_pixels": 60682
+    },
+    {
+      "view": 68,
+      "hard_RGB_pixels": 35405
+    },
+    {
+      "view": 69,
+      "hard_RGB_pixels": 35189
+    },
+    {
+      "view": 70,
+      "hard_RGB_pixels": 32370
+    },
+    {
+      "view": 71,
+      "hard_RGB_pixels": 32371
+    },
+    {
+      "view": 72,
+      "hard_RGB_pixels": 29995
+    },
+    {
+      "view": 73,
+      "hard_RGB_pixels": 29976
+    },
+    {
+      "view": 74,
+      "hard_RGB_pixels": 51567
+    },
+    {
+      "view": 75,
+      "hard_RGB_pixels": 51185
+    },
+    {
+      "view": 76,
+      "hard_RGB_pixels": 81194
+    },
+    {
+      "view": 77,
+      "hard_RGB_pixels": 81129
+    },
+    {
+      "view": 78,
+      "hard_RGB_pixels": 85344
+    },
+    {
+      "view": 79,
+      "hard_RGB_pixels": 85647
+    },
+    {
+      "view": 80,
+      "hard_RGB_pixels": 62904
+    },
+    {
+      "view": 81,
+      "hard_RGB_pixels": 63025
+    },
+    {
+      "view": 82,
+      "hard_RGB_pixels": 79307
+    },
+    {
+      "view": 83,
+      "hard_RGB_pixels": 79479
+    },
+    {
+      "view": 84,
+      "hard_RGB_pixels": 100484
+    },
+    {
+      "view": 85,
+      "hard_RGB_pixels": 100710
+    },
+    {
+      "view": 86,
+      "hard_RGB_pixels": 49430
+    },
+    {
+      "view": 87,
+      "hard_RGB_pixels": 49324
+    }
+  ]
+}

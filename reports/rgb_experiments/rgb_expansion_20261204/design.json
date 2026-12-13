@@ -1,0 +1,19 @@
+{
+  "date_KST": "2026-12-04",
+  "goal": "Substantially improve RGB reconstruction beyond previous36.756cm development result.",
+  "excluded": [
+    "LiDAR geometry, scale, pose, depth as reconstruction input",
+    "PatchMatch invocation",
+    "Word authoring"
+  ],
+  "branches": [
+    "Long, high-parallax RGB track robust bundle adjustment; known metric stereo rig; fixed or re-estimated focal lengths",
+    "FoundationStereo zero-shot stereo inference on Mac; no CUDA-only kernels; compare calibration and prior-guided recovery",
+    "Depth/source consensus and local structural surface regularization beyond uniform fusion",
+    "Representative8 captures rerun FoundationStereo at960px; all other36 remain640px. No sensor-driven capture selection.",
+    "Direct RGB photo-consistency optimization of the fused surface against88 RGB images at native resolution, comparing regularization strengths. Copies of original mesh used."
+  ],
+  "RGB_calibration_selection": "Track-ID-held-out reprojection checks; same scene, initial cameras already estimated from project data. Not independent scene testing.",
+  "evaluation": "Hash completed geometries, then common155754 raw sensor returns. No fitted LiDAR alignment or supervision. New camera variants evaluated with their own RGB poses and same raw samples. All scores are development scores.",
+  "stereo_pair_geometry_diagnostic": "Cameras mostly translate forward, with very little lateral temporal baseline. No unrectified temporal stereo or fabricated extra images used."
+}

@@ -1,0 +1,39 @@
+{
+  "known_Sim3_recovered": true,
+  "uniform_scale": 1.17,
+  "rectified_stereo_metric_depth": [
+    {
+      "resolution": [
+        960,
+        720
+      ],
+      "known_depth_m": [
+        3.0,
+        10.0,
+        30.0
+      ],
+      "recovered_depth_m": [
+        3.0,
+        10.00000000000001,
+        30.000000000000032
+      ]
+    },
+    {
+      "resolution": [
+        1440,
+        1080
+      ],
+      "known_depth_m": [
+        3.0,
+        10.0,
+        30.0
+      ],
+      "recovered_depth_m": [
+        3.0,
+        10.000000000000014,
+        30.000000000000043
+      ]
+    }
+  ],
+  "note": "Math/unit convention checks only, not real-scene accuracy."
+}

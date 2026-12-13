@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "method": "direct_RGB_photofit_r5",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/direct_RGB_photofit_r5/surface.ply",
+      "mesh_sha256": "6e50e27cc4195a0886569c022826ff880c3143c38204bf6983752746b71c3345",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T06:10:07Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

@@ -1,0 +1,92 @@
+{
+  "method": "graph_rgb_photo",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source_depth": "map_sparse_gp_hard",
+  "RGB_views": 88,
+  "points": 445172,
+  "triangles": 465711,
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "DensifyPointCloud_used": false,
+  "point_visibility": ">=2 other capture timestamps agree within15cm+2% depth",
+  "stages": [
+    {
+      "stage": "import",
+      "args": [
+        "project:/third_party/openmvs/InterfaceCOLMAP",
+        "-i",
+        "project:/experiments/final_rgb_20261211/graph/colmap",
+        "-o",
+        "project:/experiments/final_rgb_20261211/graph/scene.mvs",
+        "--image-folder",
+        "project:/experiments/student_hall_refinement_20261027/sfm_full/images",
+        "--max-threads",
+        "3"
+      ],
+      "exit": 0,
+      "seconds": 0.15248680114746094
+    },
+    {
+      "stage": "reconstruct",
+      "args": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/final_rgb_20261211/graph/scene.mvs",
+        "-p",
+        "project:/experiments/final_rgb_20261211/graph/points.ply",
+        "-o",
+        "project:/experiments/final_rgb_20261211/graph/mesh.mvs",
+        "-w",
+        "project:/experiments/final_rgb_20261211/graph",
+        "--max-threads",
+        "3",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ],
+      "exit": 0,
+      "seconds": 20.83429503440857
+    },
+    {
+      "stage": "photo_refine",
+      "args": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/final_rgb_20261211/graph/scene.mvs",
+        "--mesh-file",
+        "project:/experiments/final_rgb_20261211/graph/mesh.ply",
+        "-o",
+        "project:/experiments/final_rgb_20261211/graph/refined.mvs",
+        "-w",
+        "project:/experiments/final_rgb_20261211/graph",
+        "--max-threads",
+        "3",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ],
+      "exit": 0,
+      "seconds": 50.643556118011475
+    }
+  ]
+}

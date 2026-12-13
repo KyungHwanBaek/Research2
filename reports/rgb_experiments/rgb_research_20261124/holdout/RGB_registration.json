@@ -1,0 +1,10 @@
+{
+  "sequence": "01-26-15-36-18",
+  "selected_sparse": "project:/experiments/rgb_research_20261124/holdout/sparse/1",
+  "registered": 30,
+  "source_RGB": 32,
+  "scale_from_RGB_stereo": 1.816627004207161,
+  "baseline_p90_p10": 1.178239433574119,
+  "reprojection_px": 0.5721087544432472,
+  "LiDAR_opened": false
+}

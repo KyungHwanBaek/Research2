@@ -1,0 +1,27 @@
+{
+  "method": "factory_fullBA",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "factory_K_fixed": true,
+  "factory_R_T_fixed": true,
+  "all_camera_poses_fixed": false,
+  "RGB_internal_before": {
+    "tracks": 6902,
+    "median_px": 1.549260869806461,
+    "p90_px": 4.108955635306626,
+    "mean_clipped20_px": 2.222707069766284,
+    "fraction_below2px": 0.6369168356997972
+  },
+  "RGB_internal_after": {
+    "tracks": 6899,
+    "median_px": 2.186208388581286,
+    "p90_px": 5.365247572555853,
+    "mean_clipped20_px": 2.8843722578404085,
+    "fraction_below2px": 0.45557327148862153
+  },
+  "first_left_gauge_fixed": true,
+  "camera_shift_median_m": 0.4114656711951543,
+  "heldout_tracks": 6913,
+  "training_points": 56513,
+  "baseline_m": 0.13213321424130756
+}

@@ -1,0 +1,266 @@
+{
+  "method": "Dense RoMa/SIFT stereo BA + consensus points + visibility graph cut + RGB photometric refinement",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "RGB_points": 489720,
+  "triangles": 590877,
+  "view_counts": [
+    {
+      "view": 0,
+      "kept": 5021
+    },
+    {
+      "view": 2,
+      "kept": 5305
+    },
+    {
+      "view": 4,
+      "kept": 5074
+    },
+    {
+      "view": 6,
+      "kept": 8781
+    },
+    {
+      "view": 8,
+      "kept": 8946
+    },
+    {
+      "view": 10,
+      "kept": 7650
+    },
+    {
+      "view": 12,
+      "kept": 4316
+    },
+    {
+      "view": 14,
+      "kept": 5676
+    },
+    {
+      "view": 16,
+      "kept": 3953
+    },
+    {
+      "view": 18,
+      "kept": 7654
+    },
+    {
+      "view": 20,
+      "kept": 12915
+    },
+    {
+      "view": 22,
+      "kept": 13462
+    },
+    {
+      "view": 24,
+      "kept": 14285
+    },
+    {
+      "view": 26,
+      "kept": 15523
+    },
+    {
+      "view": 28,
+      "kept": 15725
+    },
+    {
+      "view": 30,
+      "kept": 17153
+    },
+    {
+      "view": 32,
+      "kept": 7476
+    },
+    {
+      "view": 34,
+      "kept": 543
+    },
+    {
+      "view": 36,
+      "kept": 4718
+    },
+    {
+      "view": 38,
+      "kept": 6128
+    },
+    {
+      "view": 40,
+      "kept": 14283
+    },
+    {
+      "view": 42,
+      "kept": 11258
+    },
+    {
+      "view": 44,
+      "kept": 15109
+    },
+    {
+      "view": 46,
+      "kept": 15331
+    },
+    {
+      "view": 48,
+      "kept": 12544
+    },
+    {
+      "view": 50,
+      "kept": 10456
+    },
+    {
+      "view": 52,
+      "kept": 9722
+    },
+    {
+      "view": 54,
+      "kept": 9518
+    },
+    {
+      "view": 56,
+      "kept": 11199
+    },
+    {
+      "view": 58,
+      "kept": 8089
+    },
+    {
+      "view": 60,
+      "kept": 11425
+    },
+    {
+      "view": 62,
+      "kept": 12451
+    },
+    {
+      "view": 64,
+      "kept": 12202
+    },
+    {
+      "view": 66,
+      "kept": 10264
+    },
+    {
+      "view": 68,
+      "kept": 9016
+    },
+    {
+      "view": 70,
+      "kept": 11181
+    },
+    {
+      "view": 72,
+      "kept": 13837
+    },
+    {
+      "view": 74,
+      "kept": 16192
+    },
+    {
+      "view": 76,
+      "kept": 17186
+    },
+    {
+      "view": 78,
+      "kept": 13375
+    },
+    {
+      "view": 80,
+      "kept": 18148
+    },
+    {
+      "view": 82,
+      "kept": 20805
+    },
+    {
+      "view": 84,
+      "kept": 22058
+    },
+    {
+      "view": 86,
+      "kept": 13767
+    }
+  ],
+  "stages": [
+    {
+      "stage": "import",
+      "command": [
+        "project:/third_party/openmvs/InterfaceCOLMAP",
+        "-i",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/colmap",
+        "-o",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+        "--image-folder",
+        "project:/experiments/student_hall_refinement_20261027/sfm_full/images",
+        "--max-threads",
+        "3"
+      ],
+      "exit": 0,
+      "seconds": 0.09516406059265137
+    },
+    {
+      "stage": "mesh",
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+        "-p",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/points.ply",
+        "-o",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/mesh.mvs",
+        "-w",
+        "project:/experiments/rgb_research_20261124/dense_graphcut",
+        "--max-threads",
+        "3",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ],
+      "exit": 0,
+      "seconds": 26.12807869911194
+    },
+    {
+      "stage": "refine",
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+        "--mesh-file",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/mesh.ply",
+        "-o",
+        "project:/experiments/rgb_research_20261124/dense_graphcut/refined.mvs",
+        "-w",
+        "project:/experiments/rgb_research_20261124/dense_graphcut",
+        "--max-threads",
+        "3",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ],
+      "exit": 0,
+      "seconds": 52.51410412788391
+    }
+  ],
+  "LiDAR_used": false,
+  "scope": "Exploratory original scene, not a repeat of the separate-scene final test"
+}

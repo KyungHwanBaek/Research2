@@ -1,0 +1,4 @@
+{
+  "input_views": 44,
+  "overlap_rule": "Median depth; discard relative window disagreement above 8 percent"
+}

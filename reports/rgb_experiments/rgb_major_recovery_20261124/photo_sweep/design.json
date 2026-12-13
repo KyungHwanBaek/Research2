@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-24T06:51:05Z",
+  "inputs": "RGB only. Three floor-like boundary plane hypotheses from previous RGB void audit.",
+  "search": "At each20cm grid point search31 plane offsets from-1.5m to1.5m;5x5 plane patches spanning32cm. Reference fixed using closest unoccluded nominal photo. Other cameras must be>=0.5m away and>=1deg ray separation.",
+  "strict": "Top2 other NCC mean>=0.8 and margin over non-neighboring height>=0.05;minstd3.",
+  "relaxed": "Top2 other NCC mean>=0.7 and margin>=0.03;minstd3.",
+  "faces": "All4 grid corners must pass;neighbor height jump<=0.25m. Existing mesh used only for visibility. No arbitrary caps.",
+  "LiDAR_used": false
+}

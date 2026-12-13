@@ -2,12 +2,16 @@
 
 여러 시점의 RGB 사진에서 학생회관 계단·입구·벽의 **실제 3D 표면**을 만드는 프로젝트입니다. COLMAP, LiDAR, OpenMVS와 Mac용 Gaussian Splatting을 적용·비교한 코드와 실험 기록을 정리했습니다.
 
+**2026-12-13 코드·결과 추가 공유:** [친구에게 전달할 실행 안내](docs/RGB_HANDOFF_20261213.md), [새 공간 RGB 실행 코드](reusable/rgb_reconstruction/START_HERE.md), [최종 mesh·camera 다운로드](https://github.com/KyungHwanBaek/Research2/releases/tag/rgb-handoff-20261213).
+아래 네 가지 결과는 초기 비교 기록입니다. 이후 RGB-only 보정·weighted TSDF·빈 영역 실험은 위 추가 안내와 `reports/rgb_experiments/`를 참고하세요.
+
 **현재 결과:** 사진 기반 점군·메시·텍스처 GLB를 만들었습니다. 기존 LiDAR 기반 표면보다 구조적으로 정확하다는 근거는 확보하지 못했습니다. 새로운 알고리즘이나 공개 벤치마크 최고 성능을 주장하지 않습니다.
 
 [**실제 결과 ①~④ 비교하기**](https://stereo-reconstruction-lab-kyunghwan.qj8scj68m5.chatgpt.site/student-hall-overview#viewer-section)
 
 ## 먼저 읽을 문서
 
+- [새 공간의 RGB로 실행하는 코드 / 친구 2DGS 연결](reusable/rgb_reconstruction/START_HERE.md)
 - [전체 작업 요약 / 다른 LLM에 전달할 문서](docs/PROJECT_SUMMARY_KO.md)
 - [환경·데이터·단계별 재현 안내](docs/REPRODUCIBILITY.md)
 - [외부 코드·데이터 출처와 포함 범위](docs/SOURCES_AND_SCOPE.md)

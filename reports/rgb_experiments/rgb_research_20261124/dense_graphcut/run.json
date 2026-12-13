@@ -1,0 +1,80 @@
+[
+  {
+    "stage": "import",
+    "command": [
+      "project:/third_party/openmvs/InterfaceCOLMAP",
+      "-i",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/colmap",
+      "-o",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+      "--image-folder",
+      "project:/experiments/student_hall_refinement_20261027/sfm_full/images",
+      "--max-threads",
+      "3"
+    ],
+    "exit": 0,
+    "seconds": 0.09516406059265137
+  },
+  {
+    "stage": "mesh",
+    "command": [
+      "project:/third_party/openmvs/ReconstructMesh",
+      "-i",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+      "-p",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/points.ply",
+      "-o",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/mesh.mvs",
+      "-w",
+      "project:/experiments/rgb_research_20261124/dense_graphcut",
+      "--max-threads",
+      "3",
+      "--close-holes",
+      "10",
+      "--smooth",
+      "1",
+      "--free-space-support",
+      "1",
+      "--crop-to-roi",
+      "0"
+    ],
+    "exit": 0,
+    "seconds": 26.12807869911194
+  },
+  {
+    "stage": "refine",
+    "command": [
+      "project:/third_party/openmvs/RefineMesh",
+      "-i",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/scene.mvs",
+      "--mesh-file",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/mesh.ply",
+      "-o",
+      "project:/experiments/rgb_research_20261124/dense_graphcut/refined.mvs",
+      "-w",
+      "project:/experiments/rgb_research_20261124/dense_graphcut",
+      "--max-threads",
+      "3",
+      "--resolution-level",
+      "1",
+      "--min-resolution",
+      "640",
+      "--max-views",
+      "8",
+      "--decimate",
+      "1",
+      "--close-holes",
+      "10",
+      "--ensure-edge-size",
+      "0",
+      "--scales",
+      "2",
+      "--gradient-step",
+      "10.02",
+      "--archive-type",
+      "2"
+    ],
+    "exit": 0,
+    "seconds": 52.51410412788391
+  }
+]

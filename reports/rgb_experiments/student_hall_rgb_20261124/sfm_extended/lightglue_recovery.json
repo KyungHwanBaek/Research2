@@ -1,0 +1,402 @@
+{
+  "method": "SuperPoint + LightGlue \u2192 existing RGB SfM track transfer within 3px \u2192 2D-3D PnP RANSAC",
+  "RGB_images_recovered": 0,
+  "seconds": 49.201754093170166,
+  "rows": [
+    {
+      "name": "left/000018.png",
+      "RGB_correspondences": 8,
+      "pairs": [
+        {
+          "known": "left/000012.png",
+          "matches": 20,
+          "linked_RGB_tracks": 4
+        },
+        {
+          "known": "left/000013.png",
+          "matches": 21,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "left/000014.png",
+          "matches": 27,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000015.png",
+          "matches": 25,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000016.png",
+          "matches": 12,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000017.png",
+          "matches": 9,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000020.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000021.png",
+          "matches": 9,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000022.png",
+          "matches": 3,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000023.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000024.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000018.png",
+      "RGB_correspondences": 9,
+      "pairs": [
+        {
+          "known": "right/000012.png",
+          "matches": 28,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "right/000013.png",
+          "matches": 48,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000014.png",
+          "matches": 9,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000015.png",
+          "matches": 42,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000016.png",
+          "matches": 23,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000017.png",
+          "matches": 20,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000020.png",
+          "matches": 15,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000021.png",
+          "matches": 10,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "right/000022.png",
+          "matches": 6,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000023.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000024.png",
+          "matches": 6,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000019.png",
+      "RGB_correspondences": 11,
+      "pairs": [
+        {
+          "known": "left/000013.png",
+          "matches": 10,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000014.png",
+          "matches": 20,
+          "linked_RGB_tracks": 5
+        },
+        {
+          "known": "left/000015.png",
+          "matches": 41,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "left/000016.png",
+          "matches": 19,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000017.png",
+          "matches": 26,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000020.png",
+          "matches": 13,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000021.png",
+          "matches": 7,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000022.png",
+          "matches": 1,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "left/000023.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000024.png",
+          "matches": 9,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000025.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000019.png",
+      "RGB_correspondences": 13,
+      "pairs": [
+        {
+          "known": "right/000013.png",
+          "matches": 32,
+          "linked_RGB_tracks": 6
+        },
+        {
+          "known": "right/000014.png",
+          "matches": 25,
+          "linked_RGB_tracks": 4
+        },
+        {
+          "known": "right/000015.png",
+          "matches": 26,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000016.png",
+          "matches": 23,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000017.png",
+          "matches": 41,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000020.png",
+          "matches": 31,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "right/000021.png",
+          "matches": 5,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000022.png",
+          "matches": 5,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000023.png",
+          "matches": 3,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000024.png",
+          "matches": 6,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "right/000025.png",
+          "matches": 3,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000046.png",
+      "RGB_correspondences": 8,
+      "pairs": [
+        {
+          "known": "left/000040.png",
+          "matches": 6,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000041.png",
+          "matches": 1,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "left/000042.png",
+          "matches": 10,
+          "linked_RGB_tracks": 3
+        },
+        {
+          "known": "left/000043.png",
+          "matches": 13,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000044.png",
+          "matches": 13,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "left/000045.png",
+          "matches": 4,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000046.png",
+      "RGB_correspondences": 8,
+      "pairs": [
+        {
+          "known": "right/000040.png",
+          "matches": 4,
+          "linked_RGB_tracks": 1
+        },
+        {
+          "known": "right/000041.png",
+          "matches": 6,
+          "linked_RGB_tracks": 0
+        },
+        {
+          "known": "right/000042.png",
+          "matches": 29,
+          "linked_RGB_tracks": 4
+        },
+        {
+          "known": "right/000043.png",
+          "matches": 29,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "right/000044.png",
+          "matches": 13,
+          "linked_RGB_tracks": 2
+        },
+        {
+          "known": "right/000045.png",
+          "matches": 16,
+          "linked_RGB_tracks": 0
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000047.png",
+      "RGB_correspondences": 41,
+      "pairs": [
+        {
+          "known": "left/000041.png",
+          "matches": 52,
+          "linked_RGB_tracks": 6
+        },
+        {
+          "known": "left/000042.png",
+          "matches": 115,
+          "linked_RGB_tracks": 11
+        },
+        {
+          "known": "left/000043.png",
+          "matches": 112,
+          "linked_RGB_tracks": 14
+        },
+        {
+          "known": "left/000044.png",
+          "matches": 183,
+          "linked_RGB_tracks": 22
+        },
+        {
+          "known": "left/000045.png",
+          "matches": 355,
+          "linked_RGB_tracks": 24
+        }
+      ],
+      "accepted": false,
+      "inliers": 8,
+      "inlier_ratio": 0.1951219512195122,
+      "median_reprojection_px": 1.6011611825567018,
+      "nearest_existing_camera_m": 10.301958225237653
+    },
+    {
+      "name": "right/000047.png",
+      "RGB_correspondences": 35,
+      "pairs": [
+        {
+          "known": "right/000041.png",
+          "matches": 62,
+          "linked_RGB_tracks": 6
+        },
+        {
+          "known": "right/000042.png",
+          "matches": 93,
+          "linked_RGB_tracks": 9
+        },
+        {
+          "known": "right/000043.png",
+          "matches": 139,
+          "linked_RGB_tracks": 10
+        },
+        {
+          "known": "right/000044.png",
+          "matches": 178,
+          "linked_RGB_tracks": 13
+        },
+        {
+          "known": "right/000045.png",
+          "matches": 388,
+          "linked_RGB_tracks": 19
+        }
+      ],
+      "accepted": false,
+      "inliers": 8,
+      "inlier_ratio": 0.22857142857142856,
+      "median_reprojection_px": 1.012448835546281,
+      "nearest_existing_camera_m": 10.29517124067577
+    }
+  ],
+  "LiDAR_used": false
+}

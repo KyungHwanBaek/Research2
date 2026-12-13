@@ -1,0 +1,146 @@
+{
+  "date_kst": "2026-11-24",
+  "images": 88,
+  "reconstruction_inputs": "RGB photos, RGB-only SfM poses, camera calibration and physical stereo baseline",
+  "scale_source": "Known stereo camera baseline, 0.1321332142413074 metres",
+  "reference": "Existing independent RGB SfM, same 88 registered views for learned multi-view methods",
+  "reconstruction_exclusions": [
+    "NIR",
+    "target LiDAR points/depth",
+    "LiDAR-derived poses",
+    "previous LiDAR surfaces"
+  ],
+  "comparison_candidates": [
+    "da3",
+    "da3_detail",
+    "da3_learned_rig",
+    "da3_photo_refine",
+    "da3_rig",
+    "da3_sfm",
+    "map",
+    "map_knownK",
+    "map_research",
+    "map_research_knownK",
+    "mvs_baseline",
+    "mvs_bilateral",
+    "mvs_contrast",
+    "mvs_learned_rig",
+    "mvs_taubin",
+    "mvs_tsdf",
+    "raft",
+    "raft_calibrated",
+    "rgb_complement",
+    "rgb_complement_detail",
+    "rgb_graphcut"
+  ],
+  "fusion_parameters": {
+    "voxel_m": 0.06,
+    "truncation_m": 0.24,
+    "depth_range_m": [
+      1,
+      45
+    ],
+    "relative_consistency": 0.025,
+    "absolute_consistency_m": 0.08
+  },
+  "evaluation": "Freeze all candidate geometry before comparing against target LiDAR. Evaluate the same registered camera views and camera FOV. No post-evaluation parameter selection.",
+  "evaluation_limits": "LiDAR consistency includes RGB pose and sensor calibration uncertainty; this is not surveyed ground truth.",
+  "evaluation_common_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "evaluation_protocol": {
+    "reference": "Raw per-capture LiDAR returns, never fused LiDAR maps",
+    "range_m": [
+      3,
+      35
+    ],
+    "camera": "Calibrated left-camera RGB field of view",
+    "sampling": "All finite returns; closest return per projected RGB pixel",
+    "alignment": "Factory camera-to-LiDAR transform and each RGB pipeline camera poses; no fitted LiDAR alignment",
+    "distance": "First mesh intersection along the actual emitted LiDAR ray",
+    "missing_penalty_m": 1,
+    "error_clip_m": 1,
+    "metrics": [
+      "clipped MAE including misses",
+      "hit coverage",
+      "within 10 cm of all returns",
+      "within 20 cm of all returns"
+    ],
+    "subsets": [
+      "all 44 registered stereo timestamps",
+      "student hall timestamps 20..45",
+      "RGB-central region in timestamps 26,34,42"
+    ],
+    "central_region_normalized_xy": [
+      0.25,
+      0.2,
+      0.75,
+      0.95
+    ],
+    "stair_ROI_boxes_RGB_normalized_xy": {
+      "26": [
+        0.03,
+        0.4,
+        0.4,
+        0.7
+      ],
+      "34": [
+        0.03,
+        0.43,
+        0.42,
+        0.76
+      ],
+      "42": [
+        0.4,
+        0.78,
+        0.7,
+        0.98
+      ]
+    },
+    "stair_ROI_definition": "Manual bounding boxes from RGB photos only, fixed before first LiDAR access; includes visible step faces, not a surveyed step-height ground truth.",
+    "independence_limits": "RGB cameras are estimated from all reconstruction RGB views. Withheld sensor observations, not an independent scene; uncertainty includes extrinsic calibration and RGB trajectory."
+  }
+}

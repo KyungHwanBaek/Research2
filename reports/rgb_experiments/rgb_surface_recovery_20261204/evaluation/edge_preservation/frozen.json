@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "method": "precise_compact",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/precise_compact/surface.ply",
+      "mesh_sha256": "7dd394673525b58b748753d475903a1a6b14327cef8ee1c5c8429c94bf5416c2",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "precise_edge_preserved_50",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/precise_edge_preserved_50/surface.ply",
+      "mesh_sha256": "d167df4c17fddd783be1d88e70aa2fc8fef560bdff1024b9947c9c6415f38084",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "precise_edge_preserved_100",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/precise_edge_preserved_100/surface.ply",
+      "mesh_sha256": "df8971daf56ebd6483542dc2e1caf0869dc981845c49e443ccd97864c6533a9f",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T07:13:44Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

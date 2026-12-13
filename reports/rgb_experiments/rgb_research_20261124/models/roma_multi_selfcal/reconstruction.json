@@ -1,0 +1,8 @@
+{
+  "method": "roma_multi_selfcal",
+  "triangles": 4851778,
+  "voxel_m": 0.05,
+  "RGB_depth_folder": "project:/experiments/rgb_research_20261124/ray_depth_focal/multi",
+  "camera": "project:/experiments/rgb_research_20261124/selfcal_focal/cameras.npz",
+  "LiDAR_used": false
+}

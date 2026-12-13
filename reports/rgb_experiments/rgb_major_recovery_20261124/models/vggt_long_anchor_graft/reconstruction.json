@@ -1,0 +1,9 @@
+{
+  "method": "vggt_long_anchor_graft",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "source": "vggt_long_anchor",
+  "triangles": 3362905,
+  "added_triangles": 2684774,
+  "support": "All7 triangle samples<=20cm from fresh RGB MVS fused points;maxedge80cm;centroid>12cm from baseline. Unmodified original mesh elsewhere.",
+  "LiDAR_used": false
+}

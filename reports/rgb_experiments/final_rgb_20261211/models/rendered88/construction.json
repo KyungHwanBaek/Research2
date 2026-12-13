@@ -1,0 +1,13 @@
+{
+  "method": "rendered88",
+  "source": "project:/experiments/final_rgb_20261211/depths/rendered88",
+  "RGB_views": 88,
+  "truncation_m": 0.8,
+  "voxel_m": 0.06,
+  "weighting": "all1,near12+1,near6+2,RGBmeasured+1,RGBmeasuredNear12+1,RGBmeasuredNear6+1; same previous finished fusion policy",
+  "post_face_trimming": false,
+  "triangles": 8521566,
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

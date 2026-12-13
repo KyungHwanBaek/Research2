@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T11:45:18Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/dense_native_graft/surface.ply",
+  "sha256": "72c536e08e50735dd52b0185bf2d1886233c250fb6e18c9edc053bcc807e2032",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "dense_native_graft"
+}

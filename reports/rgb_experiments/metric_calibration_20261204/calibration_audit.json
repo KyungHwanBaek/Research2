@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "case": "factory",
+      "baseline_m": 0.13213321424130742,
+      "rectified_fx_px": 1276.4455127122828,
+      "max_synthetic_depth_roundtrip_error_m": 0.0,
+      "rotation_determinant": 0.9999999999999999
+    },
+    {
+      "case": "rgb_refined",
+      "baseline_m": 0.13213321424130742,
+      "rectified_fx_px": 1310.6894908504437,
+      "max_synthetic_depth_roundtrip_error_m": 0.0,
+      "rotation_determinant": 0.9999999999999999
+    }
+  ],
+  "raw_image_shape": [
+    1080,
+    1440
+  ],
+  "working_shape": [
+    720,
+    960
+  ],
+  "stereo_calibration_source": "Factory intrinsics; factory or previous RGB-only epipolar refined rig; no LiDAR",
+  "PatchMatch_files_edited_or_executed": false
+}

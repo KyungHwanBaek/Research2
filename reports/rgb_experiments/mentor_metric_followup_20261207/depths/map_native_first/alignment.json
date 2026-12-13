@@ -1,0 +1,96 @@
+{
+  "mode": "first",
+  "uniform_batch_transform": true,
+  "native_3D_rays_preserved_until_rasterization": true,
+  "no_per_view_pose_replacement_before_transform": true,
+  "rasterization": "z-buffer nearest pixel in calibrated RGB camera, then median across overlapping batches; not lossless point-cloud meshing",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "RGB_views": 88,
+  "rows": [
+    {
+      "batch": "batch_000.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.13284862568089795,
+      "rigid_rotation_determinant": 0.9999999827815049
+    },
+    {
+      "batch": "batch_001.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.11831863507562013,
+      "rigid_rotation_determinant": 1.000000024500574
+    },
+    {
+      "batch": "batch_002.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.06642588813892455,
+      "rigid_rotation_determinant": 1.000000026229418
+    },
+    {
+      "batch": "batch_003.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.18277606752329448,
+      "rigid_rotation_determinant": 0.9999999905053857
+    },
+    {
+      "batch": "batch_004.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.16534295552585063,
+      "rigid_rotation_determinant": 1.0000000620080083
+    },
+    {
+      "batch": "batch_005.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.10629347979968165,
+      "rigid_rotation_determinant": 1.0000000149166492
+    },
+    {
+      "batch": "batch_006.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.08287395869262655,
+      "rigid_rotation_determinant": 1.000000026785914
+    },
+    {
+      "batch": "batch_007.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.17468528508336653,
+      "rigid_rotation_determinant": 1.0000000260591781
+    },
+    {
+      "batch": "batch_008.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.2396501422559537,
+      "rigid_rotation_determinant": 1.0000000518423413
+    },
+    {
+      "batch": "batch_009.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.2531990497055393,
+      "rigid_rotation_determinant": 1.0000000707383276
+    },
+    {
+      "batch": "batch_010.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.23607277098876916,
+      "rigid_rotation_determinant": 1.0000000702374074
+    },
+    {
+      "batch": "batch_011.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.35345205892832854,
+      "rigid_rotation_determinant": 1.0000000636290594
+    },
+    {
+      "batch": "batch_012.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.2056423812631806,
+      "rigid_rotation_determinant": 1.0000000289977053
+    },
+    {
+      "batch": "batch_013.npz",
+      "uniform_scale": 1.0,
+      "RGB_camera_center_RMSE_m": 0.18691844088344392,
+      "rigid_rotation_determinant": 0.9999999630210048
+    }
+  ]
+}

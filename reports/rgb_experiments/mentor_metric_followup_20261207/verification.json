@@ -1,0 +1,44 @@
+{
+  "batches": [
+    {
+      "batch": "native_map",
+      "frozen_files_verified": true,
+      "cases": 4
+    },
+    {
+      "batch": "raft_eth3d",
+      "frozen_files_verified": true,
+      "cases": 2
+    },
+    {
+      "batch": "raft_middlebury",
+      "frozen_files_verified": true,
+      "cases": 2
+    },
+    {
+      "batch": "raft_middlebury1440",
+      "frozen_files_verified": true,
+      "cases": 2
+    },
+    {
+      "batch": "raft_sceneflow",
+      "frozen_files_verified": true,
+      "cases": 2
+    }
+  ],
+  "primary_protocol_unchanged_since_evaluation": true,
+  "additional_sequence_depths_frozen": true,
+  "final_source_sha256": {
+    "project:/scripts/mentor_metric_build.py": "cd415a610916b6863be9019d15242f580e5a99150acca539d4fefe0a6c3ad845",
+    "project:/scripts/mentor_metric_common.py": "755d9dd6706f37314bcfa15a4844bcb19da9f29eba8bf88aa183b43a0a7de79d",
+    "project:/scripts/mentor_metric_eval.py": "5b92c39c4e0733b65df98dd611cab53a776b1c20f25d845fd7a4529ef7b821ee",
+    "project:/scripts/mentor_metric_native_map.py": "914d282402e2955fbfc01cd2c2e55f16ea5d2e6b4951f546f85d85daf859ab00",
+    "project:/scripts/mentor_metric_raft.py": "672992c8eaec1563ca03766657dd56d76155cfd252f92058f7f71ed6c419e864",
+    "project:/scripts/mentor_metric_report.py": "39300660b1bb0c3e2ffd5ee90db53b85bbc2ac7307381ecd9405444688013b27",
+    "project:/scripts/mentor_metric_separate.py": "a35f5b25d58533e3c11f9e84ac47586b30d9b1bff90dd38d5bb09ba708c97427"
+  },
+  "synthetic_geometry_check": "project:/experiments/mentor_metric_followup_20261207/synthetic_geometry_check.json",
+  "no_network_training": true,
+  "LiDAR_for_geometry_or_fitting": false,
+  "PatchMatch_or_DensifyPointCloud_executed": false
+}

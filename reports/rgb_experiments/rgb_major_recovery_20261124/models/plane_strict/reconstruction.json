@@ -1,0 +1,90 @@
+{
+  "method": "plane_strict",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "triangles": 678131,
+  "added_triangles": 0,
+  "LiDAR_used": false,
+  "plane_reports": [
+    {
+      "region": 1,
+      "local_box_xz": [
+        1.3999999999999986,
+        5.333333333333332,
+        68.13333333333333,
+        77.33333333333333
+      ],
+      "boundary_points": 2984,
+      "status": "photo_tested",
+      "plane": [
+        -0.0019515388489339833,
+        0.9998449303909733,
+        -0.01750161899913641,
+        -3.283738108515079
+      ],
+      "plane_inliers": 2661,
+      "grid_points": 628,
+      "plane_strict": {
+        "accepted_grid_points": 0,
+        "triangles": 0
+      },
+      "plane_relaxed": {
+        "accepted_grid_points": 0,
+        "triangles": 0
+      }
+    },
+    {
+      "region": 2,
+      "local_box_xz": [
+        -11.266666666666666,
+        -3.533333333333333,
+        48.6,
+        57.33333333333333
+      ],
+      "boundary_points": 2941,
+      "status": "photo_tested",
+      "plane": [
+        0.012396387096927548,
+        0.9999104721200702,
+        -0.005037591841455798,
+        -2.354415720119129
+      ],
+      "plane_inliers": 924,
+      "grid_points": 1116,
+      "plane_strict": {
+        "accepted_grid_points": 0,
+        "triangles": 0
+      },
+      "plane_relaxed": {
+        "accepted_grid_points": 1,
+        "triangles": 0
+      }
+    },
+    {
+      "region": 3,
+      "local_box_xz": [
+        -11.533333333333333,
+        -7.133333333333333,
+        25.333333333333336,
+        35.666666666666664
+      ],
+      "boundary_points": 2029,
+      "status": "photo_tested",
+      "plane": [
+        0.16478407936013736,
+        0.9647174981678186,
+        -0.2053444811000695,
+        7.10785891245845
+      ],
+      "plane_inliers": 640,
+      "grid_points": 745,
+      "plane_strict": {
+        "accepted_grid_points": 0,
+        "triangles": 0
+      },
+      "plane_relaxed": {
+        "accepted_grid_points": 4,
+        "triangles": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,3050 @@
+{
+  "RGB_queries": 80,
+  "reference_RGB_photos": 44,
+  "criterion": "Global SIFT-neighbor retrieval, top5 references; Lowe ratio0.75, fundamental MAGSAC1.5px, at least40 inliers spanning>=5% of image. This is screening only; even a passing pair still needs metric pose verification before insertion.",
+  "candidate_queries": 4,
+  "registered_photos": 0,
+  "rows": [
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_56_127.jpg",
+      "RGB_member": "09-08-17-27-33/17_39_56_127/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2629418306954363
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.29442272597374347
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.25621046441294104
+        },
+        {
+          "reference": "left/000000.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.14122221801455992
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2093924371021122
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_33_31_521.jpg",
+      "RGB_member": "09-08-17-27-33/17_33_31_521/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000042.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.10040391641594847
+        },
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.32458622154576977
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.1905806526893586
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.28400106243536455
+        },
+        {
+          "reference": "left/000038.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.12780725392483186
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_33_01_938.jpg",
+      "RGB_member": "09-08-17-27-33/17_33_01_938/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1412390656219866
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.5135524429306463
+        },
+        {
+          "reference": "left/000032.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.43766942503388157
+        },
+        {
+          "reference": "left/000037.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.41017535215406464
+        },
+        {
+          "reference": "left/000002.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.147256212356667
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_42_954.jpg",
+      "RGB_member": "09-08-17-27-33/17_35_42_954/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.2435324014509443
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.266900752779887
+        },
+        {
+          "reference": "left/000022.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.26767061595351344
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.28425231787777044
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.20778296871306012
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_47_037.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_47_037/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.3140896441654695
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3050005467986425
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.34060250117162133
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.16217961605551015
+        },
+        {
+          "reference": "left/000020.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3320027327120719
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_40_09_044.jpg",
+      "RGB_member": "09-08-17-27-33/17_40_09_044/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.33629309581048855
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.1891100710648138
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.1572788635959661
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.26732729398090854
+        },
+        {
+          "reference": "left/000021.png",
+          "ratio_matches": 52,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.31139989364193493
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_38_124.jpg",
+      "RGB_member": "09-08-17-27-33/17_38_38_124/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.15302437121721865
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.3769592802324904
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3323977217795174
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.22122209330520334
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_07_037.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_07_037/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 55,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.13122768750640854
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.25586778360076406
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 62,
+          "fundamental_inliers": 25,
+          "query_hull_fraction": 0.534740656505977
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 56,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.44367661038753636
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.39938515253312223
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_47_939.jpg",
+      "RGB_member": "09-08-17-27-33/17_27_47_939/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4435192144045057
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.38127577400158874
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.12400823242997842
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.38706791605993923
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.33785773952577186
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_38_106.jpg",
+      "RGB_member": "09-08-17-27-33/17_27_38_106/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 10,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.1455943906244327
+        },
+        {
+          "reference": "left/000021.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.16775793091390115
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 7,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 8,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_32_08_021.jpg",
+      "RGB_member": "09-08-17-27-33/17_32_08_021/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.386023101277312
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.27218478631361714
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.47157846952875887
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.35268796531234875
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.24026393209587876
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_02_707.jpg",
+      "RGB_member": "09-08-17-27-33/17_39_02_707/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3891204189265659
+        },
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.4717417023826333
+        },
+        {
+          "reference": "left/000028.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.5148435318367341
+        },
+        {
+          "reference": "left/000020.png",
+          "ratio_matches": 51,
+          "fundamental_inliers": 34,
+          "query_hull_fraction": 0.306132080633418
+        },
+        {
+          "reference": "left/000031.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3703288123166944
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_56_790.jpg",
+      "RGB_member": "09-08-17-27-33/17_38_56_790/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000020.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.23691971492205338
+        },
+        {
+          "reference": "left/000032.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.3026104587094614
+        },
+        {
+          "reference": "left/000002.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.36433302039847115
+        },
+        {
+          "reference": "left/000038.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4513393308176724
+        },
+        {
+          "reference": "left/000035.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.15940021717914882
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_27_58_106.jpg",
+      "RGB_member": "09-08-17-27-33/17_27_58_106/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 20,
+          "query_hull_fraction": 0.3548575458241775
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.5381141956513219
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.41280417540945513
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4187604724055989
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.20358256170382805
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_06_370.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_06_370/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 50,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.2624424000587266
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.416638241761059
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4051556337515985
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 43,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.4827888104185049
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 51,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.3992652105619613
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_44_022.jpg",
+      "RGB_member": "09-08-17-27-33/17_28_44_022/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4095058631881533
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.34658686740375905
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.17039387037213002
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 20,
+          "query_hull_fraction": 0.43831804116569917
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.17687419296441836
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_30_26_605.jpg",
+      "RGB_member": "09-08-17-27-33/17_30_26_605/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4478324869605932
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.21421955261400605
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2621171978566894
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 64,
+          "fundamental_inliers": 51,
+          "query_hull_fraction": 0.6323550124877241
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.13457275402694976
+        }
+      ],
+      "geometric_candidate": true
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_53_124.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_53_124/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.12159857706329678
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.24171752084614412
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.38914316668341087
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.44145995179097286
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.33861793220965325
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_24_038.jpg",
+      "RGB_member": "09-08-17-27-33/17_35_24_038/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000020.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.22205728550126863
+        },
+        {
+          "reference": "left/000027.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2872511481697176
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.43430857660448974
+        },
+        {
+          "reference": "left/000001.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.40938125341166454
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 19,
+          "query_hull_fraction": 0.3209723157511501
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_32_34_355.jpg",
+      "RGB_member": "09-08-17-27-33/17_32_34_355/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.6125195071367872
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.325292196957555
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3908415598944364
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.288550700195022
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.5039287599538571
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_40_624.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_40_624/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 43,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.21354496229469552
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 47,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.45766927727014217
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.25127472628024944
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.38668479042264764
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 19,
+          "query_hull_fraction": 0.4546376877707223
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_16_870.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_16_870/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 51,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.25299291659167583
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3746408171682073
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 38,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.26239676440250376
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 47,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.4310157018520978
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.4041649124933901
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_00_120.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_00_120/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 48,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.21597814837186274
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4225765468089128
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 42,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.23064745428922243
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.15849179646573525
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.1699958977643917
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_48_044.jpg",
+      "RGB_member": "09-08-17-27-33/17_39_48_044/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.28942368380010336
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.32118967436766904
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 43,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.4599209396059509
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.5143036887830358
+        },
+        {
+          "reference": "left/000037.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.23379082226436615
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_29_20_189.jpg",
+      "RGB_member": "09-08-17-27-33/17_29_20_189/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.3204750747056884
+        },
+        {
+          "reference": "left/000036.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.4489325580263185
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.2741523996214974
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.20519272374604267
+        },
+        {
+          "reference": "left/000028.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.38218826697029007
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_34_704.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_34_704/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 48,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.20456635312770755
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 50,
+          "fundamental_inliers": 20,
+          "query_hull_fraction": 0.17160808777646525
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4695780539542332
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.41921771874913755
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.4754538052467841
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_26_704.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_26_704/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 28,
+          "query_hull_fraction": 0.4014793872302391
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 39,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.2341606733637053
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3999319187554607
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 38,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.5480634585399256
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3549725391592436
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_37_53_541.jpg",
+      "RGB_member": "09-08-17-27-33/17_37_53_541/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.3115652466711064
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.525173939305162
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.31009365907063025
+        },
+        {
+          "reference": "left/000001.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.42596237030561174
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.20322199754901646
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_09_121.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_09_121/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000038.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.2976314019497761
+        },
+        {
+          "reference": "left/000042.png",
+          "ratio_matches": 43,
+          "fundamental_inliers": 21,
+          "query_hull_fraction": 0.11439158070587035
+        },
+        {
+          "reference": "left/000043.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.04818967431285677
+        },
+        {
+          "reference": "left/000035.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1056794330099254
+        },
+        {
+          "reference": "left/000000.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.13068968092671002
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_23_037.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_23_037/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.498740694096858
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 82,
+          "fundamental_inliers": 40,
+          "query_hull_fraction": 0.3827414746750473
+        },
+        {
+          "reference": "left/000023.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 20,
+          "query_hull_fraction": 0.30233426909782024
+        },
+        {
+          "reference": "left/000024.png",
+          "ratio_matches": 52,
+          "fundamental_inliers": 19,
+          "query_hull_fraction": 0.5213373886633264
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.523336287266423
+        }
+      ],
+      "geometric_candidate": true
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_29_08_355.jpg",
+      "RGB_member": "09-08-17-27-33/17_29_08_355/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2448403414228682
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.28557773134293596
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2902891101053171
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.12118518620390306
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.25658765010717144
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_41_374.jpg",
+      "RGB_member": "09-08-17-27-33/17_38_41_374/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2114813572622546
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 21,
+          "query_hull_fraction": 0.2413812876598884
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.07455428371365574
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 7,
+          "query_hull_fraction": 0.1427101604402241
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.4736720855746702
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_36_55_621.jpg",
+      "RGB_member": "09-08-17-27-33/17_36_55_621/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.33683853697298083
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.08253036998023582
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.17375872873677756
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 39,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.39360000422229297
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3860068963155473
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_38_522.jpg",
+      "RGB_member": "09-08-17-27-33/17_28_38_522/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2986219216217245
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3361030084876746
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.18286574665900532
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.4058977726714396
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.23135971647928474
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_31_22_438.jpg",
+      "RGB_member": "09-08-17-27-33/17_31_22_438/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 42,
+          "fundamental_inliers": 27,
+          "query_hull_fraction": 0.1766415344976635
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.33665125327157763
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.40936342657042335
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.25008906077859
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.22161073702902637
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_35_27_538.jpg",
+      "RGB_member": "09-08-17-27-33/17_35_27_538/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000027.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.1688119262148823
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.3075436102792919
+        },
+        {
+          "reference": "left/000039.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2788873514566205
+        },
+        {
+          "reference": "left/000035.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.1108013463415764
+        },
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3224260483908265
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_39_02_040.jpg",
+      "RGB_member": "09-08-17-27-33/17_39_02_040/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4470211761570298
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1947882685021425
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2841357330061941
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.5203791812886169
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.3208605653945417
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_40_14_044.jpg",
+      "RGB_member": "09-08-17-27-33/17_40_14_044/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000021.png",
+          "ratio_matches": 51,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.23602919093168293
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 85,
+          "fundamental_inliers": 23,
+          "query_hull_fraction": 0.42863535308812445
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.14947982141045746
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 59,
+          "fundamental_inliers": 21,
+          "query_hull_fraction": 0.39595257980214654
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 48,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.5746692874327928
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_28_09_439.jpg",
+      "RGB_member": "09-08-17-27-33/17_28_09_439/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 21,
+          "query_hull_fraction": 0.24689818538483313
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.3084888320432848
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.19643616652499424
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.31493643033703056
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.28297377970414295
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "09-08-17-27-33",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/09-08-17-27-33_17_38_52_040.jpg",
+      "RGB_member": "09-08-17-27-33/17_38_52_040/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 20,
+          "query_hull_fraction": 0.27397027599201607
+        },
+        {
+          "reference": "left/000028.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.20385036430327771
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.32744583856763976
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.31189662569322374
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.5598715823234605
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_46_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_24_46_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000038.png",
+          "ratio_matches": 43,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.446065513806703
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4090321333358001
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 39,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.4339911225688737
+        },
+        {
+          "reference": "left/000042.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3576359989963928
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.497982449040021
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_10_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_24_10_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.20922271394983602
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.4567777787030448
+        },
+        {
+          "reference": "left/000031.png",
+          "ratio_matches": 39,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.405278208185471
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.18617873980640579
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 66,
+          "fundamental_inliers": 42,
+          "query_hull_fraction": 0.3918913058210936
+        }
+      ],
+      "geometric_candidate": true
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_27_57_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_27_57_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.4345934629588508
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.22816903742204503
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.3839684462807024
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.24788842947570433
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.20904265990925272
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_30_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_24_30_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 39,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.42233540276957
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 53,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.4714662082615146
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.37015871266328026
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2953000206451195
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 73,
+          "fundamental_inliers": 44,
+          "query_hull_fraction": 0.5459294163089868
+        }
+      ],
+      "geometric_candidate": true
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_33_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_28_33_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.17127671481975817
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2626674781863045
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.42341508318617105
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.103738709055149
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.14237098384520575
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_24_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_21_24_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.4328621648922404
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.24865328899066352
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 6,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.11363036543271124
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1842199888338742
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_33_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_21_33_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2676880941230466
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.3456475333096813
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.4810542628084244
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 7,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.13068822289667953
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_56_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_36_56_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.12767471422923674
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.4179641405975926
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.4930971945310817
+        },
+        {
+          "reference": "left/000000.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.1825918944091269
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.706442838130908
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_34_31_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_34_31_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.12103792599673603
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000041.png",
+          "ratio_matches": 10,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000042.png",
+          "ratio_matches": 8,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000031.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_16_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_22_16_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.24528357141917498
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.2397742808314243
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.20604534584163534
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2900743561355552
+        },
+        {
+          "reference": "left/000020.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.15483102196157686
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_25_02_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_25_02_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.18181562227387363
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.14077986006603244
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2109614792887307
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_12_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_35_12_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.17205484960902298
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.18970644856394542
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 3,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_26_05_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_26_05_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.44497370826540944
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.14703780840726305
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.39015827764962563
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2649324225291941
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.32663344018649926
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_30_08_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_30_08_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.23222130462781274
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2366761462465401
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.16349244594626614
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.16791497069712583
+        },
+        {
+          "reference": "left/000031.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.260097020388994
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_36_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_35_36_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3614251776135128
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2627835719985498
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.4780589103641039
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.262329485362691
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.26387597788992667
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_45_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_29_45_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.38966261134779706
+        },
+        {
+          "reference": "left/000028.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.3329702419966505
+        },
+        {
+          "reference": "left/000029.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 29,
+          "query_hull_fraction": 0.5049541829282402
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.6326923981032987
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.36869942446494003
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_14_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_22_14_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2101243788429472
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 7,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.3312639873578219
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_30_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_20_30_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1982725759811926
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.3434258444270997
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 17,
+          "query_hull_fraction": 0.40830856110664726
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4707854088762891
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.30534297265775007
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_35_28_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_35_28_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.04887132431175047
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 10,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.07421113086122609
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_50_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_22_50_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.23374781437530276
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2524425305056741
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1616383066126079
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.18432572977968606
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 44,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.2562270657566793
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_21_54_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_21_54_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.20350293850634957
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000005.png",
+          "ratio_matches": 5,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.24413516578875535
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_06_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_28_06_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 27,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.47590795235045436
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.1053800575378204
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.532867272312702
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.31971618134340973
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.07412586643345741
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_49_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_22_49_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.23898805304617882
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 38,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.41573431131771194
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.24340019540442148
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2710222407597844
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.35127139863946816
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_27_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_36_27_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.12516780089410168
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2627557554893245
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.17428842649214296
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2395923179128347
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 49,
+          "fundamental_inliers": 19,
+          "query_hull_fraction": 0.10990507885386018
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_36_56_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_36_56_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.5421408957237068
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 42,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.2791799396498503
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 38,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.3196092672483354
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.5261072980994612
+        },
+        {
+          "reference": "left/000025.png",
+          "ratio_matches": 31,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.421134300068609
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_34_00_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_34_00_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.17870479054441327
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.18120772389662168
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.13106813238283802
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3917693227258653
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2997164107471997
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_26_40_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_26_40_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.20467814470060092
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2445902684831753
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.3072461184210042
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.23373858347460494
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.3948270429143429
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_27_04_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_27_04_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.16890608628754045
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 9,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.15074741252287047
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2190775092005755
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.454674224692746
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_30_17_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_30_17_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.17145903597708964
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 18,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.16596072043034663
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.17550425171704154
+        },
+        {
+          "reference": "left/000036.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.23880044163321545
+        },
+        {
+          "reference": "left/000002.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.10780750828597996
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_10_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_29_10_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 42,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.5530361760657171
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.37010426969303795
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 18,
+          "query_hull_fraction": 0.4372119118775646
+        },
+        {
+          "reference": "left/000031.png",
+          "ratio_matches": 40,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3704928843841368
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.25071511747503433
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_46_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_20_46_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.40417843868123604
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.5229486189131773
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2777383523629016
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2762585174553928
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 16,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.22915374824182105
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_28_40_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_28_40_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.1467241231932377
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2501143858114691
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 49,
+          "fundamental_inliers": 22,
+          "query_hull_fraction": 0.37937071918354626
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.4768669427195646
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 41,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.45033992475801793
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_22_12_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_22_12_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.29295871109485405
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 11,
+          "fundamental_inliers": 0,
+          "query_hull_fraction": 0
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 12,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.22111944241409534
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2307248616548381
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.23980369042419206
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_25_13_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_25_13_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 19,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.27951134163575525
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.27561938559719734
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.20438225080065467
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2310209377355646
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 29,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4606494003158581
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_07_557.jpg",
+      "RGB_member": "10-01-16-20-28/16_29_07_557/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 37,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.4907951049156403
+        },
+        {
+          "reference": "left/000011.png",
+          "ratio_matches": 48,
+          "fundamental_inliers": 15,
+          "query_hull_fraction": 0.2509593142038013
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 14,
+          "query_hull_fraction": 0.24001965211699477
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2144501188959928
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 46,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.39141179075524046
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_32_23_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_32_23_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.21983446586921349
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 21,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.23480829289234692
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.29429959727954186
+        },
+        {
+          "reference": "left/000006.png",
+          "ratio_matches": 23,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2531027182001974
+        },
+        {
+          "reference": "left/000004.png",
+          "ratio_matches": 20,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.45737131775474826
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_20_56_157.jpg",
+      "RGB_member": "10-01-16-20-28/16_20_56_157/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.34368167701832003
+        },
+        {
+          "reference": "left/000007.png",
+          "ratio_matches": 22,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.3483589149545451
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.5573789764160608
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2957019345370944
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 33,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.40769226977156914
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_29_27_757.jpg",
+      "RGB_member": "10-01-16-20-28/16_29_27_757/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 32,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.12792839076917764
+        },
+        {
+          "reference": "left/000012.png",
+          "ratio_matches": 30,
+          "fundamental_inliers": 11,
+          "query_hull_fraction": 0.2593952500595342
+        },
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 25,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.30569563131406335
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 24,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.28046746203493705
+        },
+        {
+          "reference": "left/000014.png",
+          "ratio_matches": 36,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.2728188049502323
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_24_37_357.jpg",
+      "RGB_member": "10-01-16-20-28/16_24_37_357/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000009.png",
+          "ratio_matches": 28,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2549226782731285
+        },
+        {
+          "reference": "left/000017.png",
+          "ratio_matches": 35,
+          "fundamental_inliers": 13,
+          "query_hull_fraction": 0.470399543992575
+        },
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 42,
+          "fundamental_inliers": 16,
+          "query_hull_fraction": 0.2932892884793419
+        },
+        {
+          "reference": "left/000010.png",
+          "ratio_matches": 34,
+          "fundamental_inliers": 12,
+          "query_hull_fraction": 0.37297013127762607
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 26,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.4245661234591756
+        }
+      ],
+      "geometric_candidate": false
+    },
+    {
+      "sequence": "10-01-16-20-28",
+      "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB_samples/10-01-16-20-28_16_33_04_957.jpg",
+      "RGB_member": "10-01-16-20-28/16_33_04_957/rgb/left.png",
+      "pairs": [
+        {
+          "reference": "left/000016.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.2246372926549982
+        },
+        {
+          "reference": "left/000015.png",
+          "ratio_matches": 14,
+          "fundamental_inliers": 8,
+          "query_hull_fraction": 0.36772985923780577
+        },
+        {
+          "reference": "left/000013.png",
+          "ratio_matches": 15,
+          "fundamental_inliers": 10,
+          "query_hull_fraction": 0.2696642520530626
+        },
+        {
+          "reference": "left/000008.png",
+          "ratio_matches": 17,
+          "fundamental_inliers": 9,
+          "query_hull_fraction": 0.3079232269845766
+        },
+        {
+          "reference": "left/000003.png",
+          "ratio_matches": 13,
+          "fundamental_inliers": 7,
+          "query_hull_fraction": 0.3872067734370086
+        }
+      ],
+      "geometric_candidate": false
+    }
+  ],
+  "LiDAR_used": false
+}

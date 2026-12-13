@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:42:51Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+  "sha256": "af7a9989aa5318ab92940604a10ef34a5d8a515bfe8aa8da11d39f271c91e043",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "method": "isotropic_rgb_graphcut"
+}

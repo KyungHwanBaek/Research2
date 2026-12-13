@@ -1,0 +1,21 @@
+{
+  "records": [
+    {
+      "method": "reprojection_rgb_standard",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/reprojection_rgb_standard/surface.ply",
+      "mesh_sha256": "f9a0b06c9d0066adcae780d38ba917f380c648a52a960e719920fa278ffee2a4",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "reprojection_rgb_strong_rgb",
+      "mesh": "project:/experiments/rgb_surface_recovery_20261204/models/reprojection_rgb_strong_rgb/surface.ply",
+      "mesh_sha256": "14eb0c5f8cd714ef5d8959491fd24fb81a094896d616c511e49ba4aba867f476",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T06:36:18Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

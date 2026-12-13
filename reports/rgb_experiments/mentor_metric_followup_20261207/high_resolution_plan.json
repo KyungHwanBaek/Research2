@@ -1,0 +1,17 @@
+{
+  "created": "2026-12-07",
+  "purpose": "Test resolution without LiDAR fitting, after main960px development results inspected. Not a blind test.",
+  "weights": "same official Middlebury",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "iterations": 20,
+  "pairs": 44,
+  "fusion": "same6cm TSDF and support pruning",
+  "LR_thresholds": "same residual in equivalent960px units; native residual multiplied by2/3",
+  "photo_window": 13,
+  "LiDAR_used_for_inference_or_fitting": false,
+  "selection_basis": "Original sensor resolution, not optimized on LiDAR",
+  "rectification_note": "OpenCV stereoRectify recomputed for requested output size with alpha=0. This slightly changes crop/focal scaling, so the comparison is operational input resolution + recomputed crop, not a perfectly isolated resampling experiment."
+}

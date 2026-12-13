@@ -1,0 +1,1770 @@
+{
+  "method": "response_gp_masked",
+  "RGB_views": 88,
+  "complete": true,
+  "LiDAR_used": false,
+  "training": "Only RGB SfM anchor metric depths, globally held-out point IDs20%",
+  "uncertainty_gate": null,
+  "records": [
+    {
+      "view": 0,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.026382059749071773,
+        -0.011303285145021684,
+        8.909803337200966
+      ],
+      "train_anchors": 2199,
+      "gp_subset": 320,
+      "outer_test_count": 578,
+      "outer_test_raw_median_cm": 16.77408969760288,
+      "outer_test_global_median_cm": 9.960030429079936,
+      "outer_test_gp_median_cm": 5.583609428788616,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 1,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9999999999999984,
+        0.05571520609229479,
+        -0.02324528908795635,
+        8.805315113405216
+      ],
+      "train_anchors": 1780,
+      "gp_subset": 320,
+      "outer_test_count": 455,
+      "outer_test_raw_median_cm": 18.849252178193687,
+      "outer_test_global_median_cm": 11.287186257157256,
+      "outer_test_gp_median_cm": 5.5468752242900266,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 2,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        0.03939204450121669,
+        -0.04192077437249287,
+        7.375657166105219
+      ],
+      "train_anchors": 2876,
+      "gp_subset": 320,
+      "outer_test_count": 752,
+      "outer_test_raw_median_cm": 29.459018669135606,
+      "outer_test_global_median_cm": 7.231052284291284,
+      "outer_test_gp_median_cm": 3.8859822350958417,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 3,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        0.010044531327560294,
+        -0.028833313618659498,
+        7.000822635184023
+      ],
+      "train_anchors": 2485,
+      "gp_subset": 320,
+      "outer_test_count": 629,
+      "outer_test_raw_median_cm": 20.08142251363667,
+      "outer_test_global_median_cm": 9.474735758877184,
+      "outer_test_gp_median_cm": 3.7410938131274385,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 4,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.013729445070724457,
+        -0.03678986005849643,
+        6.782603996706932
+      ],
+      "train_anchors": 2566,
+      "gp_subset": 320,
+      "outer_test_count": 634,
+      "outer_test_raw_median_cm": 27.053759010238743,
+      "outer_test_global_median_cm": 7.763957673005217,
+      "outer_test_gp_median_cm": 4.108274210000484,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 5,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.01935415024294147,
+        -0.03540566295711863,
+        6.565850385946917
+      ],
+      "train_anchors": 2375,
+      "gp_subset": 320,
+      "outer_test_count": 596,
+      "outer_test_raw_median_cm": 22.74382852310537,
+      "outer_test_global_median_cm": 5.034532445101658,
+      "outer_test_gp_median_cm": 3.5413933098917827,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 6,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9359785253469515,
+        0.0839561824923186,
+        -0.034598918927518346,
+        12.62778885071494
+      ],
+      "train_anchors": 737,
+      "gp_subset": 320,
+      "outer_test_count": 202,
+      "outer_test_raw_median_cm": 44.29068452859113,
+      "outer_test_global_median_cm": 19.346360497259106,
+      "outer_test_gp_median_cm": 12.194952454554642,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 7,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.4400677506601265,
+        0.08142358223419123,
+        -0.03631209019098253,
+        12.229158420757493
+      ],
+      "train_anchors": 649,
+      "gp_subset": 320,
+      "outer_test_count": 186,
+      "outer_test_raw_median_cm": 46.516286374143604,
+      "outer_test_global_median_cm": 26.00307881544164,
+      "outer_test_gp_median_cm": 12.267180987344872,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 8,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.0912975369644079,
+        -0.043865793925871546,
+        11.72687261405959
+      ],
+      "train_anchors": 574,
+      "gp_subset": 320,
+      "outer_test_count": 166,
+      "outer_test_raw_median_cm": 68.03087128801818,
+      "outer_test_global_median_cm": 26.49019210515382,
+      "outer_test_gp_median_cm": 14.515713220654103,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 9,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -0.7458533059712932,
+        0.08059296737131146,
+        -0.04004288663535823,
+        11.126387929314353
+      ],
+      "train_anchors": 539,
+      "gp_subset": 320,
+      "outer_test_count": 161,
+      "outer_test_raw_median_cm": 63.58314610404712,
+      "outer_test_global_median_cm": 29.679327494745955,
+      "outer_test_gp_median_cm": 18.465135879777783,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 10,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.9999999999540086,
+        0.03224340810217153,
+        0.007714388537157393,
+        14.277877711247609
+      ],
+      "train_anchors": 360,
+      "gp_subset": 320,
+      "outer_test_count": 77,
+      "outer_test_raw_median_cm": 68.27259635867442,
+      "outer_test_global_median_cm": 71.40789604129161,
+      "outer_test_gp_median_cm": 28.006187987197784,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 11,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.053138003803487516,
+        0.015067622444444921,
+        13.808766103446239
+      ],
+      "train_anchors": 253,
+      "gp_subset": 253,
+      "outer_test_count": 61,
+      "outer_test_raw_median_cm": 68.49294193639359,
+      "outer_test_global_median_cm": 67.72846929817646,
+      "outer_test_gp_median_cm": 23.685406523683916,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 12,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.14069870122286665,
+        -0.0005660936462495329,
+        11.822203827041148
+      ],
+      "train_anchors": 206,
+      "gp_subset": 206,
+      "outer_test_count": 50,
+      "outer_test_raw_median_cm": 40.2625886561041,
+      "outer_test_global_median_cm": 41.54424982084883,
+      "outer_test_gp_median_cm": 16.542518726423605,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 13,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.07426561973974428,
+        0.005035282933265097,
+        11.104609416738205
+      ],
+      "train_anchors": 159,
+      "gp_subset": 159,
+      "outer_test_count": 34,
+      "outer_test_raw_median_cm": 31.43811564949539,
+      "outer_test_global_median_cm": 38.985899523528246,
+      "outer_test_gp_median_cm": 17.5312531641465,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 14,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.1275194992930501,
+        -0.07260780972816486,
+        8.788384108512902
+      ],
+      "train_anchors": 188,
+      "gp_subset": 188,
+      "outer_test_count": 50,
+      "outer_test_raw_median_cm": 66.30098059235942,
+      "outer_test_global_median_cm": 23.944066566460755,
+      "outer_test_gp_median_cm": 8.755686303928645,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 15,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.9999999819718774,
+        -0.28059978588935947,
+        -0.08160759955331254,
+        8.77635607388349
+      ],
+      "train_anchors": 180,
+      "gp_subset": 180,
+      "outer_test_count": 46,
+      "outer_test_raw_median_cm": 60.37717433490046,
+      "outer_test_global_median_cm": 16.598647576945645,
+      "outer_test_gp_median_cm": 9.026444407616019,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 16,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        0.9592147346307983,
+        0.00159281885430243,
+        -0.033129303148550525,
+        16.265777371504708
+      ],
+      "train_anchors": 446,
+      "gp_subset": 320,
+      "outer_test_count": 117,
+      "outer_test_raw_median_cm": 69.58930546537641,
+      "outer_test_global_median_cm": 30.441790533166646,
+      "outer_test_gp_median_cm": 13.25845992092809,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 17,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.05793167137458145,
+        -0.03614464640317911,
+        15.456009109660837
+      ],
+      "train_anchors": 303,
+      "gp_subset": 303,
+      "outer_test_count": 80,
+      "outer_test_raw_median_cm": 67.78230631106395,
+      "outer_test_global_median_cm": 32.714198871862976,
+      "outer_test_gp_median_cm": 17.943919504138428,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 18,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.05262196518231947,
+        -0.008406721666616344,
+        19.798547667698834
+      ],
+      "train_anchors": 1305,
+      "gp_subset": 320,
+      "outer_test_count": 292,
+      "outer_test_raw_median_cm": 54.17593340817373,
+      "outer_test_global_median_cm": 55.36110387643123,
+      "outer_test_gp_median_cm": 28.736083230471543,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 19,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.0422868642815414,
+        0.010692037752337173,
+        19.426234891069946
+      ],
+      "train_anchors": 692,
+      "gp_subset": 320,
+      "outer_test_count": 154,
+      "outer_test_raw_median_cm": 53.691797671958156,
+      "outer_test_global_median_cm": 70.21773076549138,
+      "outer_test_gp_median_cm": 29.286550082152374,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 20,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.03141640662264291,
+        -0.012952133032789867,
+        17.390147596867926
+      ],
+      "train_anchors": 2420,
+      "gp_subset": 320,
+      "outer_test_count": 591,
+      "outer_test_raw_median_cm": 62.73596816183371,
+      "outer_test_global_median_cm": 62.90108146811697,
+      "outer_test_gp_median_cm": 30.104098590728512,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 21,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.3734707489053137,
+        -0.06578255675265489,
+        -0.025767169254571513,
+        16.46924182257223
+      ],
+      "train_anchors": 1608,
+      "gp_subset": 320,
+      "outer_test_count": 367,
+      "outer_test_raw_median_cm": 60.75708775154318,
+      "outer_test_global_median_cm": 56.08588098320855,
+      "outer_test_gp_median_cm": 24.342388754314115,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 22,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        0.14998145739631488,
+        -0.0062594324710003365,
+        -0.04986785524486741,
+        14.849089006515495
+      ],
+      "train_anchors": 2791,
+      "gp_subset": 320,
+      "outer_test_count": 681,
+      "outer_test_raw_median_cm": 84.00472068812333,
+      "outer_test_global_median_cm": 53.22521483509277,
+      "outer_test_gp_median_cm": 25.140084168272026,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 23,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.99999998612971,
+        -0.09338329967603631,
+        -0.041073613748911095,
+        14.084781582540263
+      ],
+      "train_anchors": 2341,
+      "gp_subset": 320,
+      "outer_test_count": 561,
+      "outer_test_raw_median_cm": 73.0885355381572,
+      "outer_test_global_median_cm": 53.52678835778946,
+      "outer_test_gp_median_cm": 28.330218368427396,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 24,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.051370113487568446,
+        -0.0014745768690804968,
+        18.049900682438906
+      ],
+      "train_anchors": 2756,
+      "gp_subset": 320,
+      "outer_test_count": 647,
+      "outer_test_raw_median_cm": 66.6852280681141,
+      "outer_test_global_median_cm": 65.67920636109861,
+      "outer_test_gp_median_cm": 34.44566039761092,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 25,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.08580815936909865,
+        -0.028776498296884633,
+        15.734674406136294
+      ],
+      "train_anchors": 1556,
+      "gp_subset": 320,
+      "outer_test_count": 378,
+      "outer_test_raw_median_cm": 63.44985932376126,
+      "outer_test_global_median_cm": 61.357085135441515,
+      "outer_test_gp_median_cm": 29.55248497918337,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 26,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.07640719428967527,
+        -0.036976847276737924,
+        19.977298912120602
+      ],
+      "train_anchors": 2178,
+      "gp_subset": 320,
+      "outer_test_count": 530,
+      "outer_test_raw_median_cm": 98.02537551725035,
+      "outer_test_global_median_cm": 99.66928794673109,
+      "outer_test_gp_median_cm": 40.5645147948011,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 27,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.09160284241534129,
+        -0.03985899247841791,
+        19.849324917766893
+      ],
+      "train_anchors": 1865,
+      "gp_subset": 320,
+      "outer_test_count": 464,
+      "outer_test_raw_median_cm": 108.84459872390977,
+      "outer_test_global_median_cm": 97.09519531275008,
+      "outer_test_gp_median_cm": 46.217685486884896,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 28,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.10796447151046164,
+        -0.06132166221192608,
+        19.255725858699797
+      ],
+      "train_anchors": 1784,
+      "gp_subset": 320,
+      "outer_test_count": 420,
+      "outer_test_raw_median_cm": 154.05285402322536,
+      "outer_test_global_median_cm": 108.9921766070705,
+      "outer_test_gp_median_cm": 41.1066362536328,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 29,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9999999997683868,
+        -0.08183586745522843,
+        -0.03700379483107366,
+        18.2493329183445
+      ],
+      "train_anchors": 1138,
+      "gp_subset": 320,
+      "outer_test_count": 262,
+      "outer_test_raw_median_cm": 188.12852155612134,
+      "outer_test_global_median_cm": 100.36643209601922,
+      "outer_test_gp_median_cm": 39.68982430780876,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 30,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.07335202982235499,
+        -0.11215401676763374,
+        17.218449947937575
+      ],
+      "train_anchors": 1380,
+      "gp_subset": 320,
+      "outer_test_count": 332,
+      "outer_test_raw_median_cm": 309.4234489141785,
+      "outer_test_global_median_cm": 86.33749883928789,
+      "outer_test_gp_median_cm": 34.975528555362345,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 31,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.030469028801034918,
+        -0.09942929727372489,
+        16.045054091216336
+      ],
+      "train_anchors": 903,
+      "gp_subset": 320,
+      "outer_test_count": 205,
+      "outer_test_raw_median_cm": 295.45989124042507,
+      "outer_test_global_median_cm": 87.61747458149713,
+      "outer_test_gp_median_cm": 30.949719147872834,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 32,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.01914029362235046,
+        -0.11288189099741047,
+        10.507766544742879
+      ],
+      "train_anchors": 650,
+      "gp_subset": 320,
+      "outer_test_count": 173,
+      "outer_test_raw_median_cm": 77.5340137907885,
+      "outer_test_global_median_cm": 35.27300876187365,
+      "outer_test_gp_median_cm": 12.295803059680033,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 33,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.04493201702911371,
+        -0.10499215997493574,
+        10.356998998214955
+      ],
+      "train_anchors": 626,
+      "gp_subset": 320,
+      "outer_test_count": 171,
+      "outer_test_raw_median_cm": 66.95685490910508,
+      "outer_test_global_median_cm": 36.048061769544404,
+      "outer_test_gp_median_cm": 10.43912458157843,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 34,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        0.05207970337581022,
+        -0.07786002655290307,
+        7.809903171690228
+      ],
+      "train_anchors": 276,
+      "gp_subset": 276,
+      "outer_test_count": 79,
+      "outer_test_raw_median_cm": 56.385770829456035,
+      "outer_test_global_median_cm": 9.445829521885507,
+      "outer_test_gp_median_cm": 3.973588361420166,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 35,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.0022281310020531957,
+        -0.06670757278488444,
+        7.724941633754045
+      ],
+      "train_anchors": 271,
+      "gp_subset": 271,
+      "outer_test_count": 75,
+      "outer_test_raw_median_cm": 53.516888253567615,
+      "outer_test_global_median_cm": 9.479352094075821,
+      "outer_test_gp_median_cm": 6.670370051271668,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 36,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.03220781216555779,
+        0.0330809647195464,
+        19.81334593221556
+      ],
+      "train_anchors": 1344,
+      "gp_subset": 320,
+      "outer_test_count": 329,
+      "outer_test_raw_median_cm": 57.71326945274815,
+      "outer_test_global_median_cm": 34.90837705477077,
+      "outer_test_gp_median_cm": 26.96134995339179,
+      "masked_RGB_anchor_count": 29,
+      "masked_raw_median_cm": 46.220758000580986,
+      "masked_GP_median_cm": 92.29571054213821,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 37,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.029161226815529583,
+        0.013379877163566273,
+        15.8039870014303
+      ],
+      "train_anchors": 905,
+      "gp_subset": 320,
+      "outer_test_count": 227,
+      "outer_test_raw_median_cm": 30.046216001825243,
+      "outer_test_global_median_cm": 17.570761200184126,
+      "outer_test_gp_median_cm": 11.864306580252304,
+      "masked_RGB_anchor_count": 12,
+      "masked_raw_median_cm": 35.826433816114545,
+      "masked_GP_median_cm": 30.776261509370073,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 38,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        0.009386698929233215,
+        0.020909850600822462,
+        17.834102153808182
+      ],
+      "train_anchors": 1412,
+      "gp_subset": 320,
+      "outer_test_count": 347,
+      "outer_test_raw_median_cm": 40.62691838977166,
+      "outer_test_global_median_cm": 44.652594505008736,
+      "outer_test_gp_median_cm": 24.490064980226123,
+      "masked_RGB_anchor_count": 27,
+      "masked_raw_median_cm": 46.07776006895392,
+      "masked_GP_median_cm": 60.675452312834466,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 39,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.012924247373829925,
+        0.01667443830841499,
+        15.370135949440792
+      ],
+      "train_anchors": 1109,
+      "gp_subset": 320,
+      "outer_test_count": 295,
+      "outer_test_raw_median_cm": 30.997094065631003,
+      "outer_test_global_median_cm": 32.033974081213756,
+      "outer_test_gp_median_cm": 19.05729416115598,
+      "masked_RGB_anchor_count": 18,
+      "masked_raw_median_cm": 33.32394105298242,
+      "masked_GP_median_cm": 41.97652895730215,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 40,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.05703300164139894,
+        0.028572988245890673,
+        25.074322673888997
+      ],
+      "train_anchors": 1311,
+      "gp_subset": 320,
+      "outer_test_count": 323,
+      "outer_test_raw_median_cm": 70.59632039698762,
+      "outer_test_global_median_cm": 66.93908059127622,
+      "outer_test_gp_median_cm": 42.635245843861824,
+      "masked_RGB_anchor_count": 89,
+      "masked_raw_median_cm": 52.03521410976535,
+      "masked_GP_median_cm": 22.12691727975482,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 41,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.00944757759204546,
+        0.007527421084172458,
+        23.991829103169632
+      ],
+      "train_anchors": 693,
+      "gp_subset": 320,
+      "outer_test_count": 166,
+      "outer_test_raw_median_cm": 59.844003127633,
+      "outer_test_global_median_cm": 66.41604839746478,
+      "outer_test_gp_median_cm": 38.74984104258363,
+      "masked_RGB_anchor_count": 35,
+      "masked_raw_median_cm": 30.62663233007008,
+      "masked_GP_median_cm": 36.021020152863414,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 42,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.0013031976830061842,
+        -0.009074608424950607,
+        20.588689456957685
+      ],
+      "train_anchors": 1034,
+      "gp_subset": 320,
+      "outer_test_count": 262,
+      "outer_test_raw_median_cm": 55.73498239732846,
+      "outer_test_global_median_cm": 47.94088669603802,
+      "outer_test_gp_median_cm": 26.959599925166344,
+      "masked_RGB_anchor_count": 95,
+      "masked_raw_median_cm": 47.652890430403616,
+      "masked_GP_median_cm": 24.846109027275887,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 43,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.01749575882886682,
+        -0.017264450117154856,
+        21.019320350813757
+      ],
+      "train_anchors": 643,
+      "gp_subset": 320,
+      "outer_test_count": 169,
+      "outer_test_raw_median_cm": 72.56296700798757,
+      "outer_test_global_median_cm": 52.29064591544201,
+      "outer_test_gp_median_cm": 27.564742101321116,
+      "masked_RGB_anchor_count": 79,
+      "masked_raw_median_cm": 72.00035141097167,
+      "masked_GP_median_cm": 35.9991654658991,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 44,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.2122224478502082,
+        0.05870704476287613,
+        -0.014202692311669601,
+        19.502087653333767
+      ],
+      "train_anchors": 1946,
+      "gp_subset": 320,
+      "outer_test_count": 474,
+      "outer_test_raw_median_cm": 52.95531243671121,
+      "outer_test_global_median_cm": 46.336399018690244,
+      "outer_test_gp_median_cm": 22.490153075481523,
+      "masked_RGB_anchor_count": 173,
+      "masked_raw_median_cm": 52.44782436684581,
+      "masked_GP_median_cm": 19.501252024799953,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 45,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9999999999999512,
+        0.08296120989202589,
+        -0.017798614135598894,
+        18.819901715793286
+      ],
+      "train_anchors": 1233,
+      "gp_subset": 320,
+      "outer_test_count": 306,
+      "outer_test_raw_median_cm": 65.62851256542731,
+      "outer_test_global_median_cm": 53.87283818185651,
+      "outer_test_gp_median_cm": 21.887867619855683,
+      "masked_RGB_anchor_count": 128,
+      "masked_raw_median_cm": 51.478570259966894,
+      "masked_GP_median_cm": 24.38933966103214,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 46,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.026099442151586733,
+        -0.008514736846098915,
+        17.28460906113677
+      ],
+      "train_anchors": 2048,
+      "gp_subset": 320,
+      "outer_test_count": 529,
+      "outer_test_raw_median_cm": 36.847719334261164,
+      "outer_test_global_median_cm": 32.39957021208966,
+      "outer_test_gp_median_cm": 19.794719724190024,
+      "masked_RGB_anchor_count": 257,
+      "masked_raw_median_cm": 30.054761411675734,
+      "masked_GP_median_cm": 14.22700580857903,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 47,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        0.050202018623186594,
+        -0.013051517507084498,
+        16.639353358455338
+      ],
+      "train_anchors": 1332,
+      "gp_subset": 320,
+      "outer_test_count": 334,
+      "outer_test_raw_median_cm": 59.37052602850912,
+      "outer_test_global_median_cm": 47.70040456556526,
+      "outer_test_gp_median_cm": 31.480655412764325,
+      "masked_RGB_anchor_count": 177,
+      "masked_raw_median_cm": 53.78775671868521,
+      "masked_GP_median_cm": 32.88648797352938,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 48,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.999999999999537,
+        0.058073299856692816,
+        -0.024049264218111738,
+        16.355839530228465
+      ],
+      "train_anchors": 1980,
+      "gp_subset": 320,
+      "outer_test_count": 507,
+      "outer_test_raw_median_cm": 40.58308519265399,
+      "outer_test_global_median_cm": 26.048756182930077,
+      "outer_test_gp_median_cm": 18.85827318789417,
+      "masked_RGB_anchor_count": 271,
+      "masked_raw_median_cm": 22.81421122851288,
+      "masked_GP_median_cm": 10.222622470147336,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 49,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.02131784599745198,
+        -0.014880078177534834,
+        14.56761965848242
+      ],
+      "train_anchors": 1451,
+      "gp_subset": 320,
+      "outer_test_count": 374,
+      "outer_test_raw_median_cm": 31.017792129984212,
+      "outer_test_global_median_cm": 25.30738023291006,
+      "outer_test_gp_median_cm": 17.711420312799042,
+      "masked_RGB_anchor_count": 229,
+      "masked_raw_median_cm": 19.675079130006168,
+      "masked_GP_median_cm": 19.853664234488022,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 50,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.02973484710534805,
+        -0.019043151110146032,
+        14.880535082936252
+      ],
+      "train_anchors": 1159,
+      "gp_subset": 320,
+      "outer_test_count": 323,
+      "outer_test_raw_median_cm": 44.720775133901114,
+      "outer_test_global_median_cm": 36.20682816113572,
+      "outer_test_gp_median_cm": 22.858255751605583,
+      "masked_RGB_anchor_count": 202,
+      "masked_raw_median_cm": 13.758477079136888,
+      "masked_GP_median_cm": 15.017314070801469,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 51,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.0503530012027977,
+        0.03638144799541044,
+        -0.03021376744527266,
+        13.774571534991956
+      ],
+      "train_anchors": 947,
+      "gp_subset": 320,
+      "outer_test_count": 268,
+      "outer_test_raw_median_cm": 47.057181888508204,
+      "outer_test_global_median_cm": 35.623646074527706,
+      "outer_test_gp_median_cm": 27.103849383479073,
+      "masked_RGB_anchor_count": 177,
+      "masked_raw_median_cm": 16.567410802271176,
+      "masked_GP_median_cm": 46.10857358031693,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 52,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        0.0073466775890369184,
+        0.007641043239000567,
+        22.87468406502464
+      ],
+      "train_anchors": 1485,
+      "gp_subset": 320,
+      "outer_test_count": 369,
+      "outer_test_raw_median_cm": 57.72980198177464,
+      "outer_test_global_median_cm": 55.28270833799169,
+      "outer_test_gp_median_cm": 39.8282560112472,
+      "masked_RGB_anchor_count": 59,
+      "masked_raw_median_cm": 20.145266851834265,
+      "masked_GP_median_cm": 23.12078763497878,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 53,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.020259292773325593,
+        -0.004734341580988339,
+        19.089832967054548
+      ],
+      "train_anchors": 868,
+      "gp_subset": 320,
+      "outer_test_count": 214,
+      "outer_test_raw_median_cm": 86.39082966793872,
+      "outer_test_global_median_cm": 59.10510347385794,
+      "outer_test_gp_median_cm": 31.80258942372447,
+      "masked_RGB_anchor_count": 43,
+      "masked_raw_median_cm": 24.239407818259373,
+      "masked_GP_median_cm": 10.66657468236194,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 54,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.021609341836817605,
+        -0.00022839063699259772,
+        22.13611899018229
+      ],
+      "train_anchors": 1479,
+      "gp_subset": 320,
+      "outer_test_count": 361,
+      "outer_test_raw_median_cm": 72.34417948938514,
+      "outer_test_global_median_cm": 50.96508026415023,
+      "outer_test_gp_median_cm": 41.11832267455018,
+      "masked_RGB_anchor_count": 1,
+      "masked_raw_median_cm": 3981.7715616524642,
+      "masked_GP_median_cm": 3853.480223240421,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 55,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9999999999998244,
+        -0.050640381148779695,
+        0.009401719675025939,
+        21.342497970033403
+      ],
+      "train_anchors": 808,
+      "gp_subset": 320,
+      "outer_test_count": 207,
+      "outer_test_raw_median_cm": 100.5032488676143,
+      "outer_test_global_median_cm": 67.10499270327901,
+      "outer_test_gp_median_cm": 38.31761402871603,
+      "masked_RGB_anchor_count": 1,
+      "masked_raw_median_cm": 28.392449304219536,
+      "masked_GP_median_cm": 175.25632560423458,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 56,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.029573441689354718,
+        0.005076297926586539,
+        23.573358416133786
+      ],
+      "train_anchors": 1532,
+      "gp_subset": 320,
+      "outer_test_count": 410,
+      "outer_test_raw_median_cm": 74.52951171795749,
+      "outer_test_global_median_cm": 60.90183930327662,
+      "outer_test_gp_median_cm": 33.3446181208648,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 57,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.062209717693699554,
+        -0.0021472030996072364,
+        23.236101159056044
+      ],
+      "train_anchors": 877,
+      "gp_subset": 320,
+      "outer_test_count": 260,
+      "outer_test_raw_median_cm": 125.50927923302595,
+      "outer_test_global_median_cm": 67.15057583819134,
+      "outer_test_gp_median_cm": 35.8069042677025,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 58,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.999999921555749,
+        -0.045462049190072976,
+        -0.023241460511747292,
+        17.302956559141368
+      ],
+      "train_anchors": 953,
+      "gp_subset": 320,
+      "outer_test_count": 281,
+      "outer_test_raw_median_cm": 219.5747015832545,
+      "outer_test_global_median_cm": 208.92439348299484,
+      "outer_test_gp_median_cm": 28.13808849723607,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 59,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.05076604397722061,
+        -0.03651183497504766,
+        15.600468457546015
+      ],
+      "train_anchors": 696,
+      "gp_subset": 320,
+      "outer_test_count": 205,
+      "outer_test_raw_median_cm": 206.2529501480842,
+      "outer_test_global_median_cm": 177.67683514575108,
+      "outer_test_gp_median_cm": 42.39944906164155,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 60,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.013184323705952477,
+        -0.00015698220972728085,
+        22.404897464357994
+      ],
+      "train_anchors": 1116,
+      "gp_subset": 320,
+      "outer_test_count": 286,
+      "outer_test_raw_median_cm": 59.03397303137119,
+      "outer_test_global_median_cm": 52.10946940793342,
+      "outer_test_gp_median_cm": 36.01791800733238,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 61,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.035394720551608895,
+        -0.012420488079565677,
+        22.57597350490602
+      ],
+      "train_anchors": 775,
+      "gp_subset": 320,
+      "outer_test_count": 192,
+      "outer_test_raw_median_cm": 114.45016657700195,
+      "outer_test_global_median_cm": 107.555831010907,
+      "outer_test_gp_median_cm": 45.51999497769623,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 62,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.9999999981758347,
+        -0.017121744853762347,
+        0.004608614699159489,
+        21.310436078602603
+      ],
+      "train_anchors": 1214,
+      "gp_subset": 320,
+      "outer_test_count": 305,
+      "outer_test_raw_median_cm": 58.584227434838,
+      "outer_test_global_median_cm": 53.671214327660266,
+      "outer_test_gp_median_cm": 36.83680034205672,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 63,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.03432665534324417,
+        0.0010184953954394862,
+        21.168221676048216
+      ],
+      "train_anchors": 877,
+      "gp_subset": 320,
+      "outer_test_count": 236,
+      "outer_test_raw_median_cm": 82.48837007099077,
+      "outer_test_global_median_cm": 61.95618976453492,
+      "outer_test_gp_median_cm": 36.67287600289075,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 64,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.02338211284785234,
+        -0.008772665088118832,
+        16.607269209598716
+      ],
+      "train_anchors": 1070,
+      "gp_subset": 320,
+      "outer_test_count": 255,
+      "outer_test_raw_median_cm": 45.53132994580089,
+      "outer_test_global_median_cm": 43.30725347053175,
+      "outer_test_gp_median_cm": 22.383099742194545,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 65,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        -1.179694396498374,
+        -0.011127613829116869,
+        -0.012331248085493138,
+        15.942434101284022
+      ],
+      "train_anchors": 798,
+      "gp_subset": 320,
+      "outer_test_count": 198,
+      "outer_test_raw_median_cm": 34.173416511110055,
+      "outer_test_global_median_cm": 34.88258506655626,
+      "outer_test_gp_median_cm": 25.481270387527832,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 66,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.01590289319164914,
+        -0.0033703318705722717,
+        14.271147670452788
+      ],
+      "train_anchors": 800,
+      "gp_subset": 320,
+      "outer_test_count": 212,
+      "outer_test_raw_median_cm": 38.758206559858706,
+      "outer_test_global_median_cm": 47.411926706075256,
+      "outer_test_gp_median_cm": 20.12943967111651,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 67,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        -0.04189603878989229,
+        0.0012682808108294616,
+        13.310236838678803
+      ],
+      "train_anchors": 675,
+      "gp_subset": 320,
+      "outer_test_count": 173,
+      "outer_test_raw_median_cm": 50.74874501467139,
+      "outer_test_global_median_cm": 48.09572049353452,
+      "outer_test_gp_median_cm": 20.484571309599175,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 68,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.0320023387366012,
+        -0.002383940545660616,
+        14.142379883813382
+      ],
+      "train_anchors": 370,
+      "gp_subset": 320,
+      "outer_test_count": 83,
+      "outer_test_raw_median_cm": 89.86718528730862,
+      "outer_test_global_median_cm": 78.60597590042211,
+      "outer_test_gp_median_cm": 36.13213574694356,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 69,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.05811995141553725,
+        -0.003168659565170925,
+        13.231707859009354
+      ],
+      "train_anchors": 327,
+      "gp_subset": 320,
+      "outer_test_count": 62,
+      "outer_test_raw_median_cm": 84.35901561326827,
+      "outer_test_global_median_cm": 63.32335344434945,
+      "outer_test_gp_median_cm": 23.59212972124274,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 70,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.05688853464972279,
+        0.0043221957738006555,
+        18.90147566258327
+      ],
+      "train_anchors": 465,
+      "gp_subset": 320,
+      "outer_test_count": 116,
+      "outer_test_raw_median_cm": 134.52298801793398,
+      "outer_test_global_median_cm": 101.50427034560039,
+      "outer_test_gp_median_cm": 48.52671250122871,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 71,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.07784764096303308,
+        -0.006136836129394768,
+        15.385344212719614
+      ],
+      "train_anchors": 287,
+      "gp_subset": 287,
+      "outer_test_count": 71,
+      "outer_test_raw_median_cm": 143.48050296730648,
+      "outer_test_global_median_cm": 101.03914151108704,
+      "outer_test_gp_median_cm": 54.25265899337273,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 72,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.05097468352523032,
+        -0.012825983581095123,
+        17.67609950081054
+      ],
+      "train_anchors": 947,
+      "gp_subset": 320,
+      "outer_test_count": 220,
+      "outer_test_raw_median_cm": 68.28170987948718,
+      "outer_test_global_median_cm": 58.90624129374791,
+      "outer_test_gp_median_cm": 29.306037797231177,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 73,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.17389611043132652,
+        -0.03752153153619879,
+        17.228578048463667
+      ],
+      "train_anchors": 504,
+      "gp_subset": 320,
+      "outer_test_count": 111,
+      "outer_test_raw_median_cm": 123.74954045481523,
+      "outer_test_global_median_cm": 91.64235148951789,
+      "outer_test_gp_median_cm": 33.11926583843352,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 74,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.550048473073897,
+        -0.0803065482181885,
+        -0.024336212951117868,
+        19.203820008391116
+      ],
+      "train_anchors": 1750,
+      "gp_subset": 320,
+      "outer_test_count": 423,
+      "outer_test_raw_median_cm": 79.56061586001404,
+      "outer_test_global_median_cm": 44.24223977625701,
+      "outer_test_gp_median_cm": 32.29032505645293,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 75,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        1.999998790878305,
+        -0.11720053481394184,
+        -0.033081594795516214,
+        17.48017753618516
+      ],
+      "train_anchors": 885,
+      "gp_subset": 320,
+      "outer_test_count": 208,
+      "outer_test_raw_median_cm": 90.98690737902615,
+      "outer_test_global_median_cm": 51.40795305324737,
+      "outer_test_gp_median_cm": 41.006147762810926,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 76,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.026794433084525622,
+        -0.0446639339987934,
+        20.342429490113247
+      ],
+      "train_anchors": 2292,
+      "gp_subset": 320,
+      "outer_test_count": 587,
+      "outer_test_raw_median_cm": 188.041364138007,
+      "outer_test_global_median_cm": 29.82673887061864,
+      "outer_test_gp_median_cm": 27.12479317717662,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 77,
+      "response_coordinate": "adaptive",
+      "response_parameters": [
+        0.021158070537968896,
+        -0.030378532642268738,
+        -0.04674723643112551,
+        16.526138169720486
+      ],
+      "train_anchors": 1479,
+      "gp_subset": 320,
+      "outer_test_count": 361,
+      "outer_test_raw_median_cm": 139.45524853475854,
+      "outer_test_global_median_cm": 43.152201729734685,
+      "outer_test_gp_median_cm": 25.553614375039047,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 78,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.05554327614157575,
+        -0.0686641338073663,
+        19.966667331754373
+      ],
+      "train_anchors": 1606,
+      "gp_subset": 320,
+      "outer_test_count": 397,
+      "outer_test_raw_median_cm": 227.69079659416036,
+      "outer_test_global_median_cm": 46.317462334168624,
+      "outer_test_gp_median_cm": 29.78797583149504,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 79,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.08245169633454018,
+        -0.09158950283401836,
+        16.32438940434363
+      ],
+      "train_anchors": 1028,
+      "gp_subset": 320,
+      "outer_test_count": 272,
+      "outer_test_raw_median_cm": 228.56094068455945,
+      "outer_test_global_median_cm": 50.52290013692193,
+      "outer_test_gp_median_cm": 30.982413335222823,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 80,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.07649817612441862,
+        -0.09247130398694303,
+        26.099288964261973
+      ],
+      "train_anchors": 2085,
+      "gp_subset": 320,
+      "outer_test_count": 563,
+      "outer_test_raw_median_cm": 262.23058079356286,
+      "outer_test_global_median_cm": 45.30927672661882,
+      "outer_test_gp_median_cm": 29.997307268214968,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 81,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.13697437074880778,
+        -0.11395790538907438,
+        25.917979631127533
+      ],
+      "train_anchors": 859,
+      "gp_subset": 320,
+      "outer_test_count": 240,
+      "outer_test_raw_median_cm": 290.4851568007265,
+      "outer_test_global_median_cm": 65.0722124901403,
+      "outer_test_gp_median_cm": 36.13187389332637,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 82,
+      "response_coordinate": "0",
+      "response_parameters": [
+        0.0,
+        -0.03691724400864043,
+        -0.09218359243656682,
+        21.461406755608063
+      ],
+      "train_anchors": 2116,
+      "gp_subset": 320,
+      "outer_test_count": 524,
+      "outer_test_raw_median_cm": 233.43975618555905,
+      "outer_test_global_median_cm": 48.84756257326632,
+      "outer_test_gp_median_cm": 31.975149426099847,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 83,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.07109773185743241,
+        -0.11254465813012467,
+        22.274908847883907
+      ],
+      "train_anchors": 1267,
+      "gp_subset": 320,
+      "outer_test_count": 328,
+      "outer_test_raw_median_cm": 276.2555775503424,
+      "outer_test_global_median_cm": 63.01082115681158,
+      "outer_test_gp_median_cm": 32.77685768498087,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 84,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.009771594570628378,
+        -0.0986420175302105,
+        17.053590015788615
+      ],
+      "train_anchors": 1696,
+      "gp_subset": 320,
+      "outer_test_count": 416,
+      "outer_test_raw_median_cm": 218.27595029887163,
+      "outer_test_global_median_cm": 38.073100744929,
+      "outer_test_gp_median_cm": 22.393983995208266,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 85,
+      "response_coordinate": "-1",
+      "response_parameters": [
+        -1.0,
+        0.008259248609654636,
+        -0.10687968962832575,
+        17.131080541866925
+      ],
+      "train_anchors": 1479,
+      "gp_subset": 320,
+      "outer_test_count": 362,
+      "outer_test_raw_median_cm": 239.004834518596,
+      "outer_test_global_median_cm": 39.547785395381574,
+      "outer_test_gp_median_cm": 26.542499356283678,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 86,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.15669141393400968,
+        -0.11874973024007818,
+        12.593395867502407
+      ],
+      "train_anchors": 956,
+      "gp_subset": 320,
+      "outer_test_count": 227,
+      "outer_test_raw_median_cm": 211.62881049951778,
+      "outer_test_global_median_cm": 22.419000931176924,
+      "outer_test_gp_median_cm": 8.108932943975766,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    },
+    {
+      "view": 87,
+      "response_coordinate": "1",
+      "response_parameters": [
+        1.0,
+        -0.22964790581250696,
+        -0.13061645360401483,
+        11.331250983570584
+      ],
+      "train_anchors": 441,
+      "gp_subset": 320,
+      "outer_test_count": 98,
+      "outer_test_raw_median_cm": 133.82971397307875,
+      "outer_test_global_median_cm": 36.13666245831393,
+      "outer_test_gp_median_cm": 12.70342286515831,
+      "masked_RGB_anchor_count": 0,
+      "masked_raw_median_cm": null,
+      "masked_GP_median_cm": null,
+      "note": "RGB internal diagnostics only; not LiDAR errors. GP variance is model uncertainty, not a verified accuracy guarantee."
+    }
+  ]
+}

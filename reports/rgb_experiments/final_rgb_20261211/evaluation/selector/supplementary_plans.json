@@ -1,0 +1,8 @@
+{
+  "plans": {
+    "project:/experiments/final_rgb_20261211/selector_plan.json": "f0f2221a98f407e2ef7db429a2cc95aabae976854785dba1e83a1ab617ab615c",
+    "project:/experiments/final_rgb_20261211/highres_plan.json": "b2f7bde5905453793de57484d973a0e501da421b212f215ef8bb1f305b2744b0"
+  },
+  "same_scene_development": true,
+  "LiDAR_fitting": false
+}

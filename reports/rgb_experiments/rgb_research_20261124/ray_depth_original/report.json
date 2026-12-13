@@ -1,0 +1,453 @@
+{
+  "parameters": {
+    "overlap_min": 0.5,
+    "cycle_max_512px": 1.5,
+    "triangulation_angle_min_deg": 0.2,
+    "reprojection_max_native_px": 3,
+    "multi_support_min_other_views": 2,
+    "pixel_noise_assumption": 1.5
+  },
+  "views": [
+    {
+      "view": 0,
+      "name": "left/000000.png",
+      "neighbors": 4,
+      "stereo_pixels": 56261,
+      "wide_pixels": 62116,
+      "multi_pixels": 35586,
+      "multi_median_sigma_m": 0.0995869856859419,
+      "multi_RGB_reprojection_px": 0.24980994919681462
+    },
+    {
+      "view": 2,
+      "name": "left/000001.png",
+      "neighbors": 5,
+      "stereo_pixels": 55555,
+      "wide_pixels": 67630,
+      "multi_pixels": 55588,
+      "multi_median_sigma_m": 0.09305215084421307,
+      "multi_RGB_reprojection_px": 0.33862790663995723
+    },
+    {
+      "view": 4,
+      "name": "left/000002.png",
+      "neighbors": 6,
+      "stereo_pixels": 60333,
+      "wide_pixels": 75095,
+      "multi_pixels": 68958,
+      "multi_median_sigma_m": 0.0622007311410788,
+      "multi_RGB_reprojection_px": 0.2820129759163496
+    },
+    {
+      "view": 6,
+      "name": "left/000003.png",
+      "neighbors": 6,
+      "stereo_pixels": 56089,
+      "wide_pixels": 87025,
+      "multi_pixels": 63888,
+      "multi_median_sigma_m": 0.05144398138535806,
+      "multi_RGB_reprojection_px": 0.7004696445531633
+    },
+    {
+      "view": 8,
+      "name": "left/000004.png",
+      "neighbors": 7,
+      "stereo_pixels": 58900,
+      "wide_pixels": 101877,
+      "multi_pixels": 81209,
+      "multi_median_sigma_m": 0.08211597747116219,
+      "multi_RGB_reprojection_px": 0.5882454022826038
+    },
+    {
+      "view": 10,
+      "name": "left/000005.png",
+      "neighbors": 7,
+      "stereo_pixels": 67913,
+      "wide_pixels": 108587,
+      "multi_pixels": 70238,
+      "multi_median_sigma_m": 0.08707659073017443,
+      "multi_RGB_reprojection_px": 0.6943419374014728
+    },
+    {
+      "view": 12,
+      "name": "left/000006.png",
+      "neighbors": 7,
+      "stereo_pixels": 121225,
+      "wide_pixels": 126106,
+      "multi_pixels": 61767,
+      "multi_median_sigma_m": 0.14183523648659468,
+      "multi_RGB_reprojection_px": 0.5358989509120562
+    },
+    {
+      "view": 14,
+      "name": "left/000007.png",
+      "neighbors": 7,
+      "stereo_pixels": 121925,
+      "wide_pixels": 128349,
+      "multi_pixels": 70102,
+      "multi_median_sigma_m": 0.055226292613279805,
+      "multi_RGB_reprojection_px": 0.5960100933503919
+    },
+    {
+      "view": 16,
+      "name": "left/000008.png",
+      "neighbors": 7,
+      "stereo_pixels": 84240,
+      "wide_pixels": 108800,
+      "multi_pixels": 60536,
+      "multi_median_sigma_m": 0.08423915260825651,
+      "multi_RGB_reprojection_px": 0.6453515723543051
+    },
+    {
+      "view": 18,
+      "name": "left/000009.png",
+      "neighbors": 7,
+      "stereo_pixels": 65165,
+      "wide_pixels": 103812,
+      "multi_pixels": 72082,
+      "multi_median_sigma_m": 0.10211849834893467,
+      "multi_RGB_reprojection_px": 0.5608813652664706
+    },
+    {
+      "view": 20,
+      "name": "left/000010.png",
+      "neighbors": 7,
+      "stereo_pixels": 61577,
+      "wide_pixels": 116672,
+      "multi_pixels": 91589,
+      "multi_median_sigma_m": 0.14308347848260597,
+      "multi_RGB_reprojection_px": 0.7706931688043622
+    },
+    {
+      "view": 22,
+      "name": "left/000011.png",
+      "neighbors": 7,
+      "stereo_pixels": 65909,
+      "wide_pixels": 121071,
+      "multi_pixels": 97631,
+      "multi_median_sigma_m": 0.12527261656990854,
+      "multi_RGB_reprojection_px": 0.6430614592757059
+    },
+    {
+      "view": 24,
+      "name": "left/000012.png",
+      "neighbors": 7,
+      "stereo_pixels": 61195,
+      "wide_pixels": 121728,
+      "multi_pixels": 103842,
+      "multi_median_sigma_m": 0.12417944003701772,
+      "multi_RGB_reprojection_px": 0.5289290772712116
+    },
+    {
+      "view": 26,
+      "name": "left/000013.png",
+      "neighbors": 7,
+      "stereo_pixels": 59714,
+      "wide_pixels": 122028,
+      "multi_pixels": 101413,
+      "multi_median_sigma_m": 0.2105181769495076,
+      "multi_RGB_reprojection_px": 0.5167935680309765
+    },
+    {
+      "view": 28,
+      "name": "left/000014.png",
+      "neighbors": 6,
+      "stereo_pixels": 76977,
+      "wide_pixels": 133693,
+      "multi_pixels": 103606,
+      "multi_median_sigma_m": 0.21590982431094857,
+      "multi_RGB_reprojection_px": 0.46563576589857736
+    },
+    {
+      "view": 30,
+      "name": "left/000015.png",
+      "neighbors": 6,
+      "stereo_pixels": 87928,
+      "wide_pixels": 137132,
+      "multi_pixels": 113061,
+      "multi_median_sigma_m": 0.17584490628401772,
+      "multi_RGB_reprojection_px": 0.4889556257533768
+    },
+    {
+      "view": 32,
+      "name": "left/000016.png",
+      "neighbors": 6,
+      "stereo_pixels": 89673,
+      "wide_pixels": 111406,
+      "multi_pixels": 65911,
+      "multi_median_sigma_m": 0.09769237707448222,
+      "multi_RGB_reprojection_px": 0.5327361209719643
+    },
+    {
+      "view": 34,
+      "name": "left/000017.png",
+      "neighbors": 5,
+      "stereo_pixels": 79800,
+      "wide_pixels": 85651,
+      "multi_pixels": 27271,
+      "multi_median_sigma_m": 0.08632431793798186,
+      "multi_RGB_reprojection_px": 0.3157470217186813
+    },
+    {
+      "view": 36,
+      "name": "left/000020.png",
+      "neighbors": 5,
+      "stereo_pixels": 69799,
+      "wide_pixels": 101045,
+      "multi_pixels": 43170,
+      "multi_median_sigma_m": 0.1836630549823448,
+      "multi_RGB_reprojection_px": 0.3029399031977461
+    },
+    {
+      "view": 38,
+      "name": "left/000021.png",
+      "neighbors": 6,
+      "stereo_pixels": 68896,
+      "wide_pixels": 112243,
+      "multi_pixels": 83435,
+      "multi_median_sigma_m": 0.10522961633148899,
+      "multi_RGB_reprojection_px": 0.4542000441764864
+    },
+    {
+      "view": 40,
+      "name": "left/000022.png",
+      "neighbors": 6,
+      "stereo_pixels": 71995,
+      "wide_pixels": 117765,
+      "multi_pixels": 97511,
+      "multi_median_sigma_m": 0.09233044895705726,
+      "multi_RGB_reprojection_px": 0.623759512793107
+    },
+    {
+      "view": 42,
+      "name": "left/000023.png",
+      "neighbors": 6,
+      "stereo_pixels": 76139,
+      "wide_pixels": 118762,
+      "multi_pixels": 88056,
+      "multi_median_sigma_m": 0.0785724329751212,
+      "multi_RGB_reprojection_px": 0.6198026253776674
+    },
+    {
+      "view": 44,
+      "name": "left/000024.png",
+      "neighbors": 7,
+      "stereo_pixels": 75592,
+      "wide_pixels": 122440,
+      "multi_pixels": 105359,
+      "multi_median_sigma_m": 0.07559943600061861,
+      "multi_RGB_reprojection_px": 0.6231921631807749
+    },
+    {
+      "view": 46,
+      "name": "left/000025.png",
+      "neighbors": 7,
+      "stereo_pixels": 86183,
+      "wide_pixels": 122524,
+      "multi_pixels": 107304,
+      "multi_median_sigma_m": 0.06732609385188582,
+      "multi_RGB_reprojection_px": 0.6415788863682343
+    },
+    {
+      "view": 48,
+      "name": "left/000026.png",
+      "neighbors": 7,
+      "stereo_pixels": 89114,
+      "wide_pixels": 122704,
+      "multi_pixels": 100223,
+      "multi_median_sigma_m": 0.053665348712163115,
+      "multi_RGB_reprojection_px": 0.6731577041523339
+    },
+    {
+      "view": 50,
+      "name": "left/000027.png",
+      "neighbors": 7,
+      "stereo_pixels": 84090,
+      "wide_pixels": 116589,
+      "multi_pixels": 95926,
+      "multi_median_sigma_m": 0.04325160039287253,
+      "multi_RGB_reprojection_px": 0.602809579780974
+    },
+    {
+      "view": 52,
+      "name": "left/000028.png",
+      "neighbors": 7,
+      "stereo_pixels": 52287,
+      "wide_pixels": 96491,
+      "multi_pixels": 74074,
+      "multi_median_sigma_m": 0.13000324681407027,
+      "multi_RGB_reprojection_px": 0.5942709422859056
+    },
+    {
+      "view": 54,
+      "name": "left/000029.png",
+      "neighbors": 7,
+      "stereo_pixels": 51896,
+      "wide_pixels": 97258,
+      "multi_pixels": 71129,
+      "multi_median_sigma_m": 0.15531153486844868,
+      "multi_RGB_reprojection_px": 0.5864681476057798
+    },
+    {
+      "view": 56,
+      "name": "left/000030.png",
+      "neighbors": 7,
+      "stereo_pixels": 42233,
+      "wide_pixels": 97720,
+      "multi_pixels": 77613,
+      "multi_median_sigma_m": 0.20406455353150102,
+      "multi_RGB_reprojection_px": 0.5144627261426074
+    },
+    {
+      "view": 58,
+      "name": "left/000031.png",
+      "neighbors": 7,
+      "stereo_pixels": 75784,
+      "wide_pixels": 115066,
+      "multi_pixels": 87602,
+      "multi_median_sigma_m": 0.037502986252772756,
+      "multi_RGB_reprojection_px": 0.5833956448559819
+    },
+    {
+      "view": 60,
+      "name": "left/000032.png",
+      "neighbors": 7,
+      "stereo_pixels": 46222,
+      "wide_pixels": 94190,
+      "multi_pixels": 69702,
+      "multi_median_sigma_m": 0.19734757022490756,
+      "multi_RGB_reprojection_px": 0.5383074269832666
+    },
+    {
+      "view": 62,
+      "name": "left/000033.png",
+      "neighbors": 7,
+      "stereo_pixels": 46574,
+      "wide_pixels": 95492,
+      "multi_pixels": 77043,
+      "multi_median_sigma_m": 0.18944179629122812,
+      "multi_RGB_reprojection_px": 0.5406049678372081
+    },
+    {
+      "view": 64,
+      "name": "left/000034.png",
+      "neighbors": 7,
+      "stereo_pixels": 85974,
+      "wide_pixels": 118482,
+      "multi_pixels": 92657,
+      "multi_median_sigma_m": 0.06967545907926344,
+      "multi_RGB_reprojection_px": 0.576810560989824
+    },
+    {
+      "view": 66,
+      "name": "left/000035.png",
+      "neighbors": 7,
+      "stereo_pixels": 88857,
+      "wide_pixels": 131883,
+      "multi_pixels": 108479,
+      "multi_median_sigma_m": 0.058865790504800744,
+      "multi_RGB_reprojection_px": 0.5872909874088106
+    },
+    {
+      "view": 68,
+      "name": "left/000036.png",
+      "neighbors": 7,
+      "stereo_pixels": 63395,
+      "wide_pixels": 102756,
+      "multi_pixels": 70684,
+      "multi_median_sigma_m": 0.1085195092126271,
+      "multi_RGB_reprojection_px": 0.5359823838468452
+    },
+    {
+      "view": 70,
+      "name": "left/000037.png",
+      "neighbors": 7,
+      "stereo_pixels": 52284,
+      "wide_pixels": 102751,
+      "multi_pixels": 70093,
+      "multi_median_sigma_m": 0.1703035815500458,
+      "multi_RGB_reprojection_px": 0.5341033849178615
+    },
+    {
+      "view": 72,
+      "name": "left/000038.png",
+      "neighbors": 7,
+      "stereo_pixels": 53780,
+      "wide_pixels": 110787,
+      "multi_pixels": 74445,
+      "multi_median_sigma_m": 0.2729579204342169,
+      "multi_RGB_reprojection_px": 0.39639264200235624
+    },
+    {
+      "view": 74,
+      "name": "left/000039.png",
+      "neighbors": 7,
+      "stereo_pixels": 62085,
+      "wide_pixels": 122049,
+      "multi_pixels": 97176,
+      "multi_median_sigma_m": 0.23072543628748837,
+      "multi_RGB_reprojection_px": 0.4792587970753497
+    },
+    {
+      "view": 76,
+      "name": "left/000040.png",
+      "neighbors": 7,
+      "stereo_pixels": 89715,
+      "wide_pixels": 138497,
+      "multi_pixels": 116658,
+      "multi_median_sigma_m": 0.11658931763741298,
+      "multi_RGB_reprojection_px": 0.5591758081170778
+    },
+    {
+      "view": 78,
+      "name": "left/000041.png",
+      "neighbors": 7,
+      "stereo_pixels": 86641,
+      "wide_pixels": 134079,
+      "multi_pixels": 113864,
+      "multi_median_sigma_m": 0.06219122025731259,
+      "multi_RGB_reprojection_px": 0.5209064422240723
+    },
+    {
+      "view": 80,
+      "name": "left/000042.png",
+      "neighbors": 6,
+      "stereo_pixels": 45915,
+      "wide_pixels": 125380,
+      "multi_pixels": 81172,
+      "multi_median_sigma_m": 0.17866100859425108,
+      "multi_RGB_reprojection_px": 0.40620822802501033
+    },
+    {
+      "view": 82,
+      "name": "left/000043.png",
+      "neighbors": 6,
+      "stereo_pixels": 35845,
+      "wide_pixels": 122665,
+      "multi_pixels": 101991,
+      "multi_median_sigma_m": 0.16269286255384302,
+      "multi_RGB_reprojection_px": 0.45548817534879904
+    },
+    {
+      "view": 84,
+      "name": "left/000044.png",
+      "neighbors": 5,
+      "stereo_pixels": 88930,
+      "wide_pixels": 142652,
+      "multi_pixels": 128736,
+      "multi_median_sigma_m": 0.1339462223763318,
+      "multi_RGB_reprojection_px": 0.39147984550920956
+    },
+    {
+      "view": 86,
+      "name": "left/000045.png",
+      "neighbors": 4,
+      "stereo_pixels": 127999,
+      "wide_pixels": 136216,
+      "multi_pixels": 118939,
+      "multi_median_sigma_m": 0.09703867659330605,
+      "multi_RGB_reprojection_px": 0.4561776558501634
+    }
+  ],
+  "LiDAR_used": false
+}

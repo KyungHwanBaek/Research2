@@ -1,0 +1,63 @@
+[
+  {
+    "stage": "features",
+    "command": [
+      "colmap",
+      "feature_extractor",
+      "--database_path",
+      "project:/experiments/rgb_research_20261124/holdout/database.db",
+      "--image_path",
+      "project:/experiments/rgb_research_20261124/holdout/images",
+      "--FeatureExtraction.use_gpu",
+      "0",
+      "--FeatureExtraction.num_threads",
+      "2",
+      "--SiftExtraction.max_num_features",
+      "7000"
+    ],
+    "exit": 0,
+    "seconds": 25.817732095718384
+  },
+  {
+    "stage": "matches",
+    "command": [
+      "colmap",
+      "exhaustive_matcher",
+      "--database_path",
+      "project:/experiments/rgb_research_20261124/holdout/database.db",
+      "--FeatureMatching.use_gpu",
+      "0",
+      "--FeatureMatching.num_threads",
+      "2"
+    ],
+    "exit": 0,
+    "seconds": 30.204901933670044
+  },
+  {
+    "stage": "mapper",
+    "command": [
+      "colmap",
+      "mapper",
+      "--database_path",
+      "project:/experiments/rgb_research_20261124/holdout/database.db",
+      "--image_path",
+      "project:/experiments/rgb_research_20261124/holdout/images",
+      "--output_path",
+      "project:/experiments/rgb_research_20261124/holdout/sparse",
+      "--Mapper.num_threads",
+      "2",
+      "--Mapper.ba_refine_focal_length",
+      "0",
+      "--Mapper.ba_refine_principal_point",
+      "0",
+      "--Mapper.ba_refine_extra_params",
+      "0",
+      "--Mapper.init_min_tri_angle",
+      "6",
+      "--Mapper.init_min_num_inliers",
+      "50"
+    ],
+    "exit": 0,
+    "seconds": 9.427009105682373
+  }
+]

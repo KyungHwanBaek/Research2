@@ -1,0 +1,6 @@
+{
+  "method": "supported_global",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "reused_RGB_only_model": "project:/experiments/rgb_whole_20261124/models/supported_global/surface.ply",
+  "LiDAR_used": false
+}

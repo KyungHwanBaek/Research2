@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "objective": "Final attempt: connect improved RGB depths to complete surfaces; finish with a conclusion rather than another future plan.",
+  "construction": "Only RGB-derived depths, RGB cameras/known stereo scale, existing pretrained predictions.",
+  "source_camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "LiDAR": "Evaluation only, no geometry/pose/scale/learned fitting. Previously observed development scores known.",
+  "PatchMatch": false,
+  "hypotheses": [
+    "Fusion protocol mismatch may hide improved depths: new cases previously used44 left views,truncation0.24 and support trimming; previous finished pipeline used88 views and range/RGB weighted fusion. Match the finished settings with original-prior control.",
+    "Test truncation0.4,0.8,1.2m fixed in advance; a broader band may connect surfaces but may also invent incorrect connections.",
+    "Use >=2 OTHER capture timestamps for learned depth support, retain measured RGB depths.",
+    "Poisson from supported RGB depth points, with distance-to-evidence trimming, and visibility-checked grafts preserve the previous best shape while adding only supported surfaces.",
+    "Test local inverse-depth affine prediction, rather than GP residual propagation, in the same1.4m/2.8m depth-removed footprints. RGB anchor IDs20% excluded; RGB images/historical cameras retained."
+  ],
+  "fusion_grid_m": 0.06,
+  "evaluation": "Freeze complete batch before sensor read; same155754 raw returns. Uncapped valid errors, coverage,within20 and1m capped/missing score separately. No independent generalization claim.",
+  "safety": "Existing selected model preserved. A candidate with a tiny score gain is not automatically a structural or statistical improvement.",
+  "numerical_poisson_fallback": {
+    "first_attempt_depth10": "Native library failed to close extraction loop; no valid model emitted.",
+    "second_attempt_depth9": "Same extraction failure.",
+    "successful_attempt": "RGB-only voxel8cm,outlier20-neighbors2.5sigma,deterministic1e-4m coordinate jitter(seed20261211),Poisson depth9 scale1.07 linear_fitFalse. All chosen before new LiDAR evaluation.",
+    "trim_rules_m": [
+      0.2,
+      0.45
+    ],
+    "interpretation": "This is a coarser inferred completion candidate, not observed geometry.51 faces passed graft support checks."
+  },
+  "masked_local_prediction": {
+    "basis": "Local inverse-depth affine fit to32 RGB anchors, image-plane slope terms, ridge prior to original model",
+    "mask_halfwidth_m": [
+      0.7,
+      1.4
+    ],
+    "RGB_point_ID_holdout_percent": 20,
+    "source": "Original MapAnything RGB prior; same spatial masks as previous GP test, RGB images and old camera poses retained"
+  }
+}

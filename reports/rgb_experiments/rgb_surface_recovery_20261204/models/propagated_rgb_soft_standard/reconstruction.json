@@ -1,0 +1,14 @@
+{
+  "method": "propagated_rgb_soft_standard",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source": "project:/experiments/rgb_surface_recovery_20261204/depths/propagated_rgb_soft",
+  "RGB_views": 88,
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "policy": "standard",
+  "voxel_m": 0.06,
+  "truncation_m": 0.8,
+  "triangles": 12490137,
+  "standard_masks": "all1,near12+1,near6+2,RGBknown+1,RGBknown_near12+1,RGBknown_near6+1",
+  "additional_masks": "strong_rgb:RGBknown+3,RGBknown_near12+3; consensus_rgb:only>=3 temporal supports receive these extra weights"
+}

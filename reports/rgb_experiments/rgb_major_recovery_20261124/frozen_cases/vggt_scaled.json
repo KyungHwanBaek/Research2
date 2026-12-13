@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:15:19Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/vggt_scaled/surface.ply",
+  "sha256": "8a5cf9ebd2c15c4716f12347be9b9754a060e32527762e9dc787f0847a46e562",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "vggt_scaled"
+}

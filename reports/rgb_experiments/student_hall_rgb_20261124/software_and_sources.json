@@ -1,0 +1,25 @@
+{
+  "device": "Apple M4, 24GB unified memory",
+  "execution": {
+    "neural_inference": "PyTorch MPS / Metal",
+    "COLMAP_OpenMVS_fusion_evaluation": "CPU"
+  },
+  "versions": {
+    "python": "3.12.15",
+    "torch": "2.14.1",
+    "opencv": "5.0.0",
+    "numpy": "2.5.4",
+    "open3d": "0.19.0",
+    "pycolmap": "4.2.1",
+    "OpenMVS": "2.4.0",
+    "python_SfM_process": "3.13.3",
+    "h5py_evaluation": "3.16.0"
+  },
+  "models": {
+    "DA3": "DA3-LARGE",
+    "MapAnythingApache": "facebook/map-anything-apache @ 00f9c245bbcb60522d1ed7f9e9d88462c6e3f38a",
+    "MapAnythingResearch": "facebook/map-anything @ a1d87e9086706fb9974f3be5a3e3a0ca5401c5aa",
+    "RAFT": "official raftstereo-middlebury.pth",
+    "SuperPoint_LightGlue": "official cvg/LightGlue v0.1_arxiv weights"
+  }
+}

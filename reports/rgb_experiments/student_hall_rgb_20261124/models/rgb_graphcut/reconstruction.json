@@ -1,0 +1,432 @@
+{
+  "method": "Classical RGB MVS + RGB SfM-corrected neural gap points + visibility graph cut + RGB photometric refinement",
+  "original_MVS_points": 2215156,
+  "added_neural_points": 351906,
+  "minimum_other_RGB_support": 2,
+  "neural_voxel_m": 0.08,
+  "distance_from_MVS_m": [
+    0.08,
+    1.5
+  ],
+  "seconds": 342.4937369823456,
+  "triangles": 2662184,
+  "views": [
+    {
+      "view": 0,
+      "added_points": 73
+    },
+    {
+      "view": 1,
+      "added_points": 86
+    },
+    {
+      "view": 2,
+      "added_points": 152
+    },
+    {
+      "view": 3,
+      "added_points": 137
+    },
+    {
+      "view": 4,
+      "added_points": 64
+    },
+    {
+      "view": 5,
+      "added_points": 82
+    },
+    {
+      "view": 6,
+      "added_points": 2902
+    },
+    {
+      "view": 7,
+      "added_points": 2388
+    },
+    {
+      "view": 8,
+      "added_points": 2590
+    },
+    {
+      "view": 9,
+      "added_points": 2723
+    },
+    {
+      "view": 10,
+      "added_points": 5251
+    },
+    {
+      "view": 11,
+      "added_points": 4741
+    },
+    {
+      "view": 12,
+      "added_points": 4331
+    },
+    {
+      "view": 13,
+      "added_points": 3200
+    },
+    {
+      "view": 14,
+      "added_points": 2744
+    },
+    {
+      "view": 15,
+      "added_points": 2073
+    },
+    {
+      "view": 16,
+      "added_points": 1512
+    },
+    {
+      "view": 17,
+      "added_points": 1131
+    },
+    {
+      "view": 18,
+      "added_points": 2522
+    },
+    {
+      "view": 19,
+      "added_points": 2686
+    },
+    {
+      "view": 20,
+      "added_points": 4438
+    },
+    {
+      "view": 21,
+      "added_points": 4465
+    },
+    {
+      "view": 22,
+      "added_points": 4834
+    },
+    {
+      "view": 23,
+      "added_points": 4899
+    },
+    {
+      "view": 24,
+      "added_points": 5840
+    },
+    {
+      "view": 25,
+      "added_points": 4991
+    },
+    {
+      "view": 26,
+      "added_points": 6985
+    },
+    {
+      "view": 27,
+      "added_points": 5965
+    },
+    {
+      "view": 28,
+      "added_points": 7456
+    },
+    {
+      "view": 29,
+      "added_points": 6604
+    },
+    {
+      "view": 30,
+      "added_points": 7534
+    },
+    {
+      "view": 31,
+      "added_points": 6331
+    },
+    {
+      "view": 32,
+      "added_points": 2052
+    },
+    {
+      "view": 33,
+      "added_points": 1989
+    },
+    {
+      "view": 34,
+      "added_points": 53
+    },
+    {
+      "view": 35,
+      "added_points": 45
+    },
+    {
+      "view": 36,
+      "added_points": 2027
+    },
+    {
+      "view": 37,
+      "added_points": 1788
+    },
+    {
+      "view": 38,
+      "added_points": 2654
+    },
+    {
+      "view": 39,
+      "added_points": 1943
+    },
+    {
+      "view": 40,
+      "added_points": 3797
+    },
+    {
+      "view": 41,
+      "added_points": 3291
+    },
+    {
+      "view": 42,
+      "added_points": 2533
+    },
+    {
+      "view": 43,
+      "added_points": 2235
+    },
+    {
+      "view": 44,
+      "added_points": 3104
+    },
+    {
+      "view": 45,
+      "added_points": 2743
+    },
+    {
+      "view": 46,
+      "added_points": 2997
+    },
+    {
+      "view": 47,
+      "added_points": 2522
+    },
+    {
+      "view": 48,
+      "added_points": 1043
+    },
+    {
+      "view": 49,
+      "added_points": 679
+    },
+    {
+      "view": 50,
+      "added_points": 587
+    },
+    {
+      "view": 51,
+      "added_points": 811
+    },
+    {
+      "view": 52,
+      "added_points": 4366
+    },
+    {
+      "view": 53,
+      "added_points": 2847
+    },
+    {
+      "view": 54,
+      "added_points": 4125
+    },
+    {
+      "view": 55,
+      "added_points": 3230
+    },
+    {
+      "view": 56,
+      "added_points": 4989
+    },
+    {
+      "view": 57,
+      "added_points": 4456
+    },
+    {
+      "view": 58,
+      "added_points": 4049
+    },
+    {
+      "view": 59,
+      "added_points": 3379
+    },
+    {
+      "view": 60,
+      "added_points": 5493
+    },
+    {
+      "view": 61,
+      "added_points": 4680
+    },
+    {
+      "view": 62,
+      "added_points": 5192
+    },
+    {
+      "view": 63,
+      "added_points": 3961
+    },
+    {
+      "view": 64,
+      "added_points": 3434
+    },
+    {
+      "view": 65,
+      "added_points": 2730
+    },
+    {
+      "view": 66,
+      "added_points": 2541
+    },
+    {
+      "view": 67,
+      "added_points": 2214
+    },
+    {
+      "view": 68,
+      "added_points": 3172
+    },
+    {
+      "view": 69,
+      "added_points": 2268
+    },
+    {
+      "view": 70,
+      "added_points": 2453
+    },
+    {
+      "view": 71,
+      "added_points": 2639
+    },
+    {
+      "view": 72,
+      "added_points": 4772
+    },
+    {
+      "view": 73,
+      "added_points": 5076
+    },
+    {
+      "view": 74,
+      "added_points": 7773
+    },
+    {
+      "view": 75,
+      "added_points": 7710
+    },
+    {
+      "view": 76,
+      "added_points": 9207
+    },
+    {
+      "view": 77,
+      "added_points": 9280
+    },
+    {
+      "view": 78,
+      "added_points": 8967
+    },
+    {
+      "view": 79,
+      "added_points": 7794
+    },
+    {
+      "view": 80,
+      "added_points": 10642
+    },
+    {
+      "view": 81,
+      "added_points": 8895
+    },
+    {
+      "view": 82,
+      "added_points": 10509
+    },
+    {
+      "view": 83,
+      "added_points": 10323
+    },
+    {
+      "view": 84,
+      "added_points": 10460
+    },
+    {
+      "view": 85,
+      "added_points": 9045
+    },
+    {
+      "view": 86,
+      "added_points": 4883
+    },
+    {
+      "view": 87,
+      "added_points": 3729
+    }
+  ],
+  "stages": [
+    {
+      "stage": "mesh",
+      "exit_code": 0,
+      "seconds": 147.01986503601074,
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/student_hall_imageonly_20261106/mvs_full88/scene_dense.mvs",
+        "-p",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut/combined.ply",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut/mesh.mvs",
+        "-w",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut",
+        "--max-threads",
+        "3",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ]
+    },
+    {
+      "stage": "refine",
+      "exit_code": 0,
+      "seconds": 184.6729006767273,
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/student_hall_imageonly_20261106/mvs_full88/scene_dense.mvs",
+        "--mesh-file",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut/mesh.ply",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut/refined.mvs",
+        "-w",
+        "project:/experiments/student_hall_rgb_20261124/rgb_graphcut",
+        "--max-threads",
+        "3",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ]
+    }
+  ],
+  "LiDAR_used": false
+}

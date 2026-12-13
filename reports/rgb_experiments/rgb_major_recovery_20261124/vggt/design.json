@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-24T07:07:27Z",
+  "model": "Official facebook/VGGT-1B original public noncommercial checkpoint. Different from gated VGGT Omega.",
+  "source": "https://github.com/facebookresearch/vggt",
+  "images": "All88 registered original undistorted RGB photos;8-image windows,4-image stride,21windows;336x252 inference on MPS.",
+  "metric": "Predicted camera orientation aligned to RGB SfM orientations;scale from RGB camera centers only. Each depth placed at original RGB camera pose and known K.",
+  "variants": "Camera-scale-only depth vs robust inverse-depth correction from RGB SfM tracks;train80percent by pointID,20percent diagnostic.",
+  "fusion": "Confidence>=35th percentile,other-view depth support1,10cm+3percent tolerance;6cm TSDF,trunc18cm. No LiDAR input/fitting.",
+  "limits": "Exploratory development scene. Low-resolution windows are a hardware adaptation; not an official benchmark reproduction."
+}

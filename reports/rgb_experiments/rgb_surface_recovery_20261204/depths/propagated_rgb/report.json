@@ -1,0 +1,1768 @@
+{
+  "method": "propagated_rgb",
+  "source_RGB_views": 88,
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "rows": [
+    {
+      "view": 0,
+      "original_measured": 26611,
+      "added_RGB_supported_pixels": 1666,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 1,
+      "original_measured": 26605,
+      "added_RGB_supported_pixels": 1801,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 2,
+      "original_measured": 44650,
+      "added_RGB_supported_pixels": 1017,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        2,
+        4,
+        0,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 3,
+      "original_measured": 44681,
+      "added_RGB_supported_pixels": 1072,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        2,
+        4,
+        0,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 4,
+      "original_measured": 56624,
+      "added_RGB_supported_pixels": 994,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        4,
+        2,
+        0,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 5,
+      "original_measured": 56549,
+      "added_RGB_supported_pixels": 928,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        4,
+        2,
+        0,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 6,
+      "original_measured": 39559,
+      "added_RGB_supported_pixels": 3073,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        6,
+        8,
+        4,
+        10,
+        2,
+        0,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 7,
+      "original_measured": 39493,
+      "added_RGB_supported_pixels": 2911,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        6,
+        8,
+        4,
+        10,
+        2,
+        0,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 8,
+      "original_measured": 24628,
+      "added_RGB_supported_pixels": 1647,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        8,
+        6,
+        10,
+        12,
+        4,
+        2,
+        0,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 9,
+      "original_measured": 24713,
+      "added_RGB_supported_pixels": 1602,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        8,
+        6,
+        10,
+        12,
+        4,
+        2,
+        0,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 10,
+      "original_measured": 29360,
+      "added_RGB_supported_pixels": 401,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        10,
+        8,
+        12,
+        6,
+        14,
+        16,
+        4,
+        2,
+        0,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 11,
+      "original_measured": 29189,
+      "added_RGB_supported_pixels": 356,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        10,
+        8,
+        12,
+        6,
+        14,
+        16,
+        4,
+        2,
+        0,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "view": 12,
+      "original_measured": 16587,
+      "added_RGB_supported_pixels": 138,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        12,
+        10,
+        14,
+        8,
+        16,
+        6,
+        18,
+        20,
+        22,
+        4,
+        2,
+        24
+      ]
+    },
+    {
+      "view": 13,
+      "original_measured": 16582,
+      "added_RGB_supported_pixels": 112,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        12,
+        10,
+        14,
+        8,
+        16,
+        6,
+        18,
+        20,
+        22,
+        4,
+        2,
+        24
+      ]
+    },
+    {
+      "view": 14,
+      "original_measured": 28981,
+      "added_RGB_supported_pixels": 22,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        14,
+        16,
+        12,
+        18,
+        20,
+        10,
+        22,
+        24,
+        8,
+        6,
+        26,
+        28
+      ]
+    },
+    {
+      "view": 15,
+      "original_measured": 28985,
+      "added_RGB_supported_pixels": 31,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        14,
+        16,
+        12,
+        18,
+        20,
+        10,
+        22,
+        24,
+        8,
+        6,
+        26,
+        28
+      ]
+    },
+    {
+      "view": 16,
+      "original_measured": 7161,
+      "added_RGB_supported_pixels": 2545,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        16,
+        14,
+        18,
+        20,
+        12,
+        22,
+        24,
+        10,
+        26,
+        8,
+        28,
+        6
+      ]
+    },
+    {
+      "view": 17,
+      "original_measured": 7028,
+      "added_RGB_supported_pixels": 2418,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        16,
+        14,
+        18,
+        20,
+        12,
+        22,
+        24,
+        10,
+        26,
+        8,
+        28,
+        6
+      ]
+    },
+    {
+      "view": 18,
+      "original_measured": 20356,
+      "added_RGB_supported_pixels": 5647,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        18,
+        16,
+        20,
+        22,
+        14,
+        24,
+        26,
+        12,
+        28,
+        10,
+        30,
+        8
+      ]
+    },
+    {
+      "view": 19,
+      "original_measured": 20722,
+      "added_RGB_supported_pixels": 5843,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        18,
+        16,
+        20,
+        22,
+        14,
+        24,
+        26,
+        12,
+        28,
+        10,
+        30,
+        8
+      ]
+    },
+    {
+      "view": 20,
+      "original_measured": 59358,
+      "added_RGB_supported_pixels": 6487,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        20,
+        22,
+        24,
+        18,
+        26,
+        16,
+        14,
+        28,
+        30,
+        12,
+        10,
+        32
+      ]
+    },
+    {
+      "view": 21,
+      "original_measured": 59096,
+      "added_RGB_supported_pixels": 6758,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        20,
+        22,
+        24,
+        18,
+        26,
+        16,
+        14,
+        28,
+        30,
+        12,
+        10,
+        32
+      ]
+    },
+    {
+      "view": 22,
+      "original_measured": 71051,
+      "added_RGB_supported_pixels": 7625,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        22,
+        24,
+        20,
+        26,
+        18,
+        28,
+        16,
+        30,
+        14,
+        12,
+        32,
+        34
+      ]
+    },
+    {
+      "view": 23,
+      "original_measured": 70715,
+      "added_RGB_supported_pixels": 7806,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        22,
+        24,
+        20,
+        26,
+        18,
+        28,
+        16,
+        30,
+        14,
+        12,
+        32,
+        34
+      ]
+    },
+    {
+      "view": 24,
+      "original_measured": 69686,
+      "added_RGB_supported_pixels": 8201,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        24,
+        22,
+        26,
+        20,
+        28,
+        18,
+        30,
+        16,
+        14,
+        32,
+        34,
+        12
+      ]
+    },
+    {
+      "view": 25,
+      "original_measured": 69195,
+      "added_RGB_supported_pixels": 8148,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        24,
+        22,
+        26,
+        20,
+        28,
+        18,
+        30,
+        16,
+        14,
+        32,
+        34,
+        12
+      ]
+    },
+    {
+      "view": 26,
+      "original_measured": 77590,
+      "added_RGB_supported_pixels": 7465,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        26,
+        28,
+        24,
+        22,
+        30,
+        20,
+        18,
+        32,
+        34,
+        16,
+        14,
+        12
+      ]
+    },
+    {
+      "view": 27,
+      "original_measured": 77348,
+      "added_RGB_supported_pixels": 7536,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        26,
+        28,
+        24,
+        22,
+        30,
+        20,
+        18,
+        32,
+        34,
+        16,
+        14,
+        12
+      ]
+    },
+    {
+      "view": 28,
+      "original_measured": 75967,
+      "added_RGB_supported_pixels": 6394,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        28,
+        26,
+        30,
+        24,
+        22,
+        32,
+        34,
+        20,
+        18,
+        16,
+        14,
+        36
+      ]
+    },
+    {
+      "view": 29,
+      "original_measured": 75868,
+      "added_RGB_supported_pixels": 6401,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        28,
+        26,
+        30,
+        24,
+        22,
+        32,
+        34,
+        20,
+        18,
+        16,
+        14,
+        36
+      ]
+    },
+    {
+      "view": 30,
+      "original_measured": 72947,
+      "added_RGB_supported_pixels": 4469,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        30,
+        28,
+        32,
+        26,
+        34,
+        24,
+        22,
+        20,
+        18,
+        16,
+        36,
+        38
+      ]
+    },
+    {
+      "view": 31,
+      "original_measured": 72921,
+      "added_RGB_supported_pixels": 4407,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        30,
+        28,
+        32,
+        26,
+        34,
+        24,
+        22,
+        20,
+        18,
+        16,
+        36,
+        38
+      ]
+    },
+    {
+      "view": 32,
+      "original_measured": 37249,
+      "added_RGB_supported_pixels": 1383,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        32,
+        34,
+        30,
+        28,
+        26,
+        24,
+        22,
+        36,
+        20,
+        38,
+        18,
+        40
+      ]
+    },
+    {
+      "view": 33,
+      "original_measured": 37466,
+      "added_RGB_supported_pixels": 1521,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        32,
+        34,
+        30,
+        28,
+        26,
+        24,
+        22,
+        36,
+        20,
+        38,
+        18,
+        40
+      ]
+    },
+    {
+      "view": 34,
+      "original_measured": 1459,
+      "added_RGB_supported_pixels": 292,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        34,
+        32,
+        30,
+        28,
+        26,
+        36,
+        24,
+        38,
+        22,
+        20,
+        40,
+        42
+      ]
+    },
+    {
+      "view": 35,
+      "original_measured": 1495,
+      "added_RGB_supported_pixels": 102,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        34,
+        32,
+        30,
+        28,
+        26,
+        36,
+        24,
+        38,
+        22,
+        20,
+        40,
+        42
+      ]
+    },
+    {
+      "view": 36,
+      "original_measured": 5989,
+      "added_RGB_supported_pixels": 6615,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        34,
+        32,
+        46,
+        30,
+        28,
+        48,
+        26
+      ]
+    },
+    {
+      "view": 37,
+      "original_measured": 5989,
+      "added_RGB_supported_pixels": 6494,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        34,
+        32,
+        46,
+        30,
+        28,
+        48,
+        26
+      ]
+    },
+    {
+      "view": 38,
+      "original_measured": 17564,
+      "added_RGB_supported_pixels": 4319,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        38,
+        36,
+        40,
+        42,
+        44,
+        46,
+        34,
+        32,
+        48,
+        30,
+        50,
+        28
+      ]
+    },
+    {
+      "view": 39,
+      "original_measured": 17566,
+      "added_RGB_supported_pixels": 4264,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        38,
+        36,
+        40,
+        42,
+        44,
+        46,
+        34,
+        32,
+        48,
+        30,
+        50,
+        28
+      ]
+    },
+    {
+      "view": 40,
+      "original_measured": 58043,
+      "added_RGB_supported_pixels": 5951,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        40,
+        42,
+        38,
+        44,
+        36,
+        46,
+        48,
+        50,
+        34,
+        52,
+        32,
+        54
+      ]
+    },
+    {
+      "view": 41,
+      "original_measured": 57937,
+      "added_RGB_supported_pixels": 5948,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        40,
+        42,
+        38,
+        44,
+        36,
+        46,
+        48,
+        50,
+        34,
+        52,
+        32,
+        54
+      ]
+    },
+    {
+      "view": 42,
+      "original_measured": 24498,
+      "added_RGB_supported_pixels": 9520,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        42,
+        44,
+        40,
+        46,
+        38,
+        48,
+        36,
+        50,
+        52,
+        54,
+        56,
+        34
+      ]
+    },
+    {
+      "view": 43,
+      "original_measured": 24468,
+      "added_RGB_supported_pixels": 9372,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        42,
+        44,
+        40,
+        46,
+        38,
+        48,
+        36,
+        50,
+        52,
+        54,
+        56,
+        34
+      ]
+    },
+    {
+      "view": 44,
+      "original_measured": 65597,
+      "added_RGB_supported_pixels": 5357,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        44,
+        42,
+        46,
+        40,
+        48,
+        50,
+        38,
+        52,
+        36,
+        54,
+        56,
+        58
+      ]
+    },
+    {
+      "view": 45,
+      "original_measured": 65479,
+      "added_RGB_supported_pixels": 5200,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        44,
+        42,
+        46,
+        40,
+        48,
+        50,
+        38,
+        52,
+        36,
+        54,
+        56,
+        58
+      ]
+    },
+    {
+      "view": 46,
+      "original_measured": 69376,
+      "added_RGB_supported_pixels": 4998,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        46,
+        48,
+        44,
+        50,
+        42,
+        52,
+        40,
+        54,
+        56,
+        38,
+        58,
+        36
+      ]
+    },
+    {
+      "view": 47,
+      "original_measured": 69357,
+      "added_RGB_supported_pixels": 5057,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        46,
+        48,
+        44,
+        50,
+        42,
+        52,
+        40,
+        54,
+        56,
+        38,
+        58,
+        36
+      ]
+    },
+    {
+      "view": 48,
+      "original_measured": 65100,
+      "added_RGB_supported_pixels": 5121,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        48,
+        46,
+        50,
+        52,
+        44,
+        54,
+        42,
+        56,
+        58,
+        40,
+        60,
+        62
+      ]
+    },
+    {
+      "view": 49,
+      "original_measured": 64875,
+      "added_RGB_supported_pixels": 4926,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        48,
+        46,
+        50,
+        52,
+        44,
+        54,
+        42,
+        56,
+        58,
+        40,
+        60,
+        62
+      ]
+    },
+    {
+      "view": 50,
+      "original_measured": 54523,
+      "added_RGB_supported_pixels": 5689,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        50,
+        52,
+        48,
+        54,
+        46,
+        56,
+        58,
+        44,
+        60,
+        42,
+        62,
+        40
+      ]
+    },
+    {
+      "view": 51,
+      "original_measured": 54216,
+      "added_RGB_supported_pixels": 6059,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        50,
+        52,
+        48,
+        54,
+        46,
+        56,
+        58,
+        44,
+        60,
+        42,
+        62,
+        40
+      ]
+    },
+    {
+      "view": 52,
+      "original_measured": 50201,
+      "added_RGB_supported_pixels": 5854,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        52,
+        54,
+        50,
+        56,
+        48,
+        58,
+        60,
+        46,
+        62,
+        44,
+        64,
+        42
+      ]
+    },
+    {
+      "view": 53,
+      "original_measured": 49903,
+      "added_RGB_supported_pixels": 5533,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        52,
+        54,
+        50,
+        56,
+        48,
+        58,
+        60,
+        46,
+        62,
+        44,
+        64,
+        42
+      ]
+    },
+    {
+      "view": 54,
+      "original_measured": 40974,
+      "added_RGB_supported_pixels": 6156,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        54,
+        52,
+        56,
+        50,
+        58,
+        48,
+        60,
+        62,
+        46,
+        64,
+        44,
+        66
+      ]
+    },
+    {
+      "view": 55,
+      "original_measured": 40818,
+      "added_RGB_supported_pixels": 5873,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        54,
+        52,
+        56,
+        50,
+        58,
+        48,
+        60,
+        62,
+        46,
+        64,
+        44,
+        66
+      ]
+    },
+    {
+      "view": 56,
+      "original_measured": 48698,
+      "added_RGB_supported_pixels": 7815,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        56,
+        58,
+        54,
+        52,
+        60,
+        62,
+        50,
+        64,
+        48,
+        66,
+        46,
+        68
+      ]
+    },
+    {
+      "view": 57,
+      "original_measured": 47053,
+      "added_RGB_supported_pixels": 7343,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        56,
+        58,
+        54,
+        52,
+        60,
+        62,
+        50,
+        64,
+        48,
+        66,
+        46,
+        68
+      ]
+    },
+    {
+      "view": 58,
+      "original_measured": 51595,
+      "added_RGB_supported_pixels": 5113,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        58,
+        60,
+        56,
+        62,
+        54,
+        52,
+        64,
+        50,
+        66,
+        48,
+        68,
+        46
+      ]
+    },
+    {
+      "view": 59,
+      "original_measured": 51548,
+      "added_RGB_supported_pixels": 5603,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        58,
+        60,
+        56,
+        62,
+        54,
+        52,
+        64,
+        50,
+        66,
+        48,
+        68,
+        46
+      ]
+    },
+    {
+      "view": 60,
+      "original_measured": 44881,
+      "added_RGB_supported_pixels": 5894,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        60,
+        62,
+        58,
+        56,
+        64,
+        66,
+        54,
+        52,
+        68,
+        50,
+        70,
+        48
+      ]
+    },
+    {
+      "view": 61,
+      "original_measured": 45240,
+      "added_RGB_supported_pixels": 6366,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        60,
+        62,
+        58,
+        56,
+        64,
+        66,
+        54,
+        52,
+        68,
+        50,
+        70,
+        48
+      ]
+    },
+    {
+      "view": 62,
+      "original_measured": 45205,
+      "added_RGB_supported_pixels": 6286,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        62,
+        60,
+        64,
+        58,
+        66,
+        56,
+        54,
+        68,
+        52,
+        70,
+        50,
+        48
+      ]
+    },
+    {
+      "view": 63,
+      "original_measured": 45243,
+      "added_RGB_supported_pixels": 6284,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        62,
+        60,
+        64,
+        58,
+        66,
+        56,
+        54,
+        68,
+        52,
+        70,
+        50,
+        48
+      ]
+    },
+    {
+      "view": 64,
+      "original_measured": 59028,
+      "added_RGB_supported_pixels": 4226,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        64,
+        66,
+        62,
+        60,
+        68,
+        58,
+        70,
+        56,
+        54,
+        52,
+        72,
+        50
+      ]
+    },
+    {
+      "view": 65,
+      "original_measured": 59296,
+      "added_RGB_supported_pixels": 4384,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        64,
+        66,
+        62,
+        60,
+        68,
+        58,
+        70,
+        56,
+        54,
+        52,
+        72,
+        50
+      ]
+    },
+    {
+      "view": 66,
+      "original_measured": 60623,
+      "added_RGB_supported_pixels": 3439,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        66,
+        64,
+        68,
+        62,
+        70,
+        60,
+        58,
+        56,
+        72,
+        74,
+        54,
+        52
+      ]
+    },
+    {
+      "view": 67,
+      "original_measured": 60682,
+      "added_RGB_supported_pixels": 3534,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        66,
+        64,
+        68,
+        62,
+        70,
+        60,
+        58,
+        56,
+        72,
+        74,
+        54,
+        52
+      ]
+    },
+    {
+      "view": 68,
+      "original_measured": 35405,
+      "added_RGB_supported_pixels": 2289,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        68,
+        70,
+        66,
+        64,
+        72,
+        62,
+        74,
+        60,
+        76,
+        58,
+        56,
+        78
+      ]
+    },
+    {
+      "view": 69,
+      "original_measured": 35189,
+      "added_RGB_supported_pixels": 2336,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        68,
+        70,
+        66,
+        64,
+        72,
+        62,
+        74,
+        60,
+        76,
+        58,
+        56,
+        78
+      ]
+    },
+    {
+      "view": 70,
+      "original_measured": 32370,
+      "added_RGB_supported_pixels": 3133,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        70,
+        68,
+        72,
+        66,
+        74,
+        64,
+        76,
+        62,
+        78,
+        60,
+        58,
+        56
+      ]
+    },
+    {
+      "view": 71,
+      "original_measured": 32371,
+      "added_RGB_supported_pixels": 2750,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        70,
+        68,
+        72,
+        66,
+        74,
+        64,
+        76,
+        62,
+        78,
+        60,
+        58,
+        56
+      ]
+    },
+    {
+      "view": 72,
+      "original_measured": 29995,
+      "added_RGB_supported_pixels": 3769,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        72,
+        74,
+        76,
+        70,
+        78,
+        68,
+        66,
+        80,
+        64,
+        82,
+        62,
+        84
+      ]
+    },
+    {
+      "view": 73,
+      "original_measured": 29976,
+      "added_RGB_supported_pixels": 4022,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        72,
+        74,
+        76,
+        70,
+        78,
+        68,
+        66,
+        80,
+        64,
+        82,
+        62,
+        84
+      ]
+    },
+    {
+      "view": 74,
+      "original_measured": 51567,
+      "added_RGB_supported_pixels": 3021,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        74,
+        72,
+        76,
+        78,
+        70,
+        68,
+        80,
+        66,
+        82,
+        64,
+        84,
+        62
+      ]
+    },
+    {
+      "view": 75,
+      "original_measured": 51185,
+      "added_RGB_supported_pixels": 2946,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        74,
+        72,
+        76,
+        78,
+        70,
+        68,
+        80,
+        66,
+        82,
+        64,
+        84,
+        62
+      ]
+    },
+    {
+      "view": 76,
+      "original_measured": 81194,
+      "added_RGB_supported_pixels": 5641,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        76,
+        74,
+        78,
+        72,
+        80,
+        70,
+        82,
+        68,
+        84,
+        66,
+        86,
+        64
+      ]
+    },
+    {
+      "view": 77,
+      "original_measured": 81129,
+      "added_RGB_supported_pixels": 5376,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        76,
+        74,
+        78,
+        72,
+        80,
+        70,
+        82,
+        68,
+        84,
+        66,
+        86,
+        64
+      ]
+    },
+    {
+      "view": 78,
+      "original_measured": 85344,
+      "added_RGB_supported_pixels": 9653,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        78,
+        76,
+        74,
+        72,
+        80,
+        82,
+        84,
+        70,
+        86,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 79,
+      "original_measured": 85647,
+      "added_RGB_supported_pixels": 10250,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        78,
+        76,
+        74,
+        72,
+        80,
+        82,
+        84,
+        70,
+        86,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 80,
+      "original_measured": 62904,
+      "added_RGB_supported_pixels": 8715,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        80,
+        82,
+        84,
+        78,
+        86,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 81,
+      "original_measured": 63025,
+      "added_RGB_supported_pixels": 8298,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        80,
+        82,
+        84,
+        78,
+        86,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 82,
+      "original_measured": 79307,
+      "added_RGB_supported_pixels": 5931,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        82,
+        84,
+        80,
+        86,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 83,
+      "original_measured": 79479,
+      "added_RGB_supported_pixels": 6414,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        82,
+        84,
+        80,
+        86,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 84,
+      "original_measured": 100484,
+      "added_RGB_supported_pixels": 4126,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        84,
+        86,
+        82,
+        80,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 85,
+      "original_measured": 100710,
+      "added_RGB_supported_pixels": 3889,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        84,
+        86,
+        82,
+        80,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 86,
+      "original_measured": 49430,
+      "added_RGB_supported_pixels": 3013,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        86,
+        84,
+        82,
+        80,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    },
+    {
+      "view": 87,
+      "original_measured": 49324,
+      "added_RGB_supported_pixels": 3418,
+      "different_timestamps_required": 3,
+      "neighbors": [
+        86,
+        84,
+        82,
+        80,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ]
+    }
+  ]
+}

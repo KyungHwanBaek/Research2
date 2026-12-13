@@ -1,0 +1,66 @@
+{
+  "date_KST": "2026-12-07",
+  "construction_input": "88 RGB photographs, RGB SfM poses/metric scale from calibrated stereo, RGB-derived sparse/dense depth, existing public MapAnything weights. No LiDAR.",
+  "source_camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "hypotheses": [
+    "Condition the pretrained MapAnything network with RGB metric depths at its INPUT, unlike previous output-only calibration.",
+    "Adapt depth response to RGB metric anchors, then propagate residuals with a Gaussian-process model and quantify uncertainty.",
+    "Remove contiguous blocks of RGB-derived geometry, predict from surrounding information and report accuracy/abstention instead of assuming every hole can be filled."
+  ],
+  "network_variants": [
+    "map_sparse: reliable SfM depths; global point-ID80/20 split, no dilation to invent extra inputs",
+    "map_dense: only directly triangulated measured=True RGB pixels, never learned prior depths as measurements"
+  ],
+  "residual_variants": [
+    "response_global",
+    "response_gp",
+    "response_gp_confident"
+  ],
+  "evaluation": "Freeze all batch geometries before evaluation-only raw LiDAR; report uncapped errors, coverage and legacy1m cap/missing score separately. Development scene, no independent generalization claim.",
+  "internal_validation": "SfM point-ID holdout is RGB-internal. Initial SfM cameras historically saw these tracks. Dense conditioning may also use related image measurements. No claim of ground-truth independence.",
+  "references": [
+    {
+      "url": "https://github.com/facebookresearch/map-anything",
+      "use": "Documented calibrated depth_z conditioning; public network, not our new architecture"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36168",
+      "use": "Inspiration for adaptive metric response; our robust fit and GP residual are an adaptation, not a faithful reproduction or its reported benchmark"
+    }
+  ],
+  "exclusions": [
+    "LiDAR supervision, geometry, scale/pose fitting",
+    "PatchMatch/DensifyPointCloud",
+    "New Word document",
+    "Replacing unknown geometry with an unverified stair template"
+  ],
+  "fixed_surface_parameters": {
+    "left_depth_views": 44,
+    "TSDF_voxel_m": 0.06,
+    "truncation_m": 0.24,
+    "max_face_distance_from_RGB_depth_points_m": 0.12
+  },
+  "GP_parameters": {
+    "kernel": "Matern3/2",
+    "max_training_points_per_view": 320,
+    "spatial_length_fraction": 0.2,
+    "log_depth_length": 0.35,
+    "RGB_color_length": 0.6,
+    "observation_noise_log_std": 0.04,
+    "posterior_evaluation_grid_step_px": 4,
+    "max_log_residual": 0.35,
+    "confidence_gate": "two-sigma posterior-mean depth <=0.5m, NOT a guaranteed calibrated interval"
+  },
+  "optional_topology_preserving_controls": [
+    "best_mesh_response_gp",
+    "best_mesh_map_dense"
+  ],
+  "topology_preserving_control_rule": ">=3 of6 nearest RGB timestamps support normal displacement within8cm; derivative>.25, displacement<30cm, half-strength,2 supported triangle smoothing passes, prevent new inversions/collapses; does not fill holes",
+  "simulated_hole_design": "Three RGB-derived1.4m XZ footprints, ALL depths within them omitted from GP anchor input across all images, RGB images and historical SfM camera poses retained. Not independent scene reconstruction.",
+  "additional_simulated_mask_scale": "response_gp_masked_large excludes2.8m-wide footprints; these can overlap, testing a larger missing band. Chosen before new sensor evaluation, no depth inputs from these regions.",
+  "ablation_controls": [
+    "map_original_hard: overwrite only RGB-measured pixels in original Map prior",
+    "map_dense_hard: identical measured-pixel overwrite in conditioned Map output"
+  ],
+  "ablation_question": "Does input conditioning improve depths at pixels without copied measurements? Score same noninjected sensor pixel subset AFTER output freeze."
+}

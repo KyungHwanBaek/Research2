@@ -1,0 +1,72 @@
+{
+  "LiDAR_used": false,
+  "method": "Single scale per batch from known stereo baseline; scales both depth and all relative translations; no per-camera pose replacement. Fixed before LiDAR evaluation.",
+  "batches": [
+    {
+      "batch": "batch_000.npz",
+      "scale": 0.8592205842534828,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.15378264518198057
+    },
+    {
+      "batch": "batch_001.npz",
+      "scale": 0.4476412396779137,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.2951765890389807
+    },
+    {
+      "batch": "batch_002.npz",
+      "scale": 0.7626919486140071,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.17324584910254381
+    },
+    {
+      "batch": "batch_003.npz",
+      "scale": 0.6485376722855893,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.20374022957778365
+    },
+    {
+      "batch": "batch_004.npz",
+      "scale": 0.6322101185587866,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.2090020554282237
+    },
+    {
+      "batch": "batch_005.npz",
+      "scale": 0.8066166455445513,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.16381166316262114
+    },
+    {
+      "batch": "batch_006.npz",
+      "scale": 0.5751329511743988,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.22974377310758595
+    },
+    {
+      "batch": "batch_007.npz",
+      "scale": 0.726188797559405,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.1819543549630403
+    },
+    {
+      "batch": "batch_008.npz",
+      "scale": 0.684169953933915,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.19312922685591996
+    },
+    {
+      "batch": "batch_009.npz",
+      "scale": 0.5598819372434316,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.2360019237124577
+    },
+    {
+      "batch": "batch_010.npz",
+      "scale": 0.42451550828138085,
+      "physical_baseline_m": 0.1321332142413074,
+      "predicted_median_baseline": 0.3112565069206512
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T11:49:16Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/dense_native_joint/surface.ply",
+  "sha256": "c0b2754f9fb0bd7e46cf1436bdf3858d785790b26772ba69a03146936e52b95d",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "dense_native_joint"
+}

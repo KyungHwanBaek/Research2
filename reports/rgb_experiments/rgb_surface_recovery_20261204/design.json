@@ -1,0 +1,50 @@
+{
+  "date_KST": "2026-12-04",
+  "construction_input": "Only RGB geometry, RGB colors, pretrained RGB prior. No target LiDAR.",
+  "exclusions": [
+    "PatchMatch",
+    "DensifyPointCloud",
+    "Word creation",
+    "LiDAR-derived camera fitting, shape, scale or surface selection"
+  ],
+  "hypotheses": [
+    "Propagate directly triangulated RGB geometry between timestamps before fusion; do not rely only on same-time sparse pixels. Require visibility/color checks and robust temporal depth consensus.",
+    "Constrain the finished surface to locally planar high-support RGB measured points, with smooth deformation and edge-normal checks. No stair template.",
+    "Separate confidence of directly triangulated pixels from neural prior during integration.",
+    "MapAnything context24 instead of12 photos, overlapping 24-view windows; exposure-enhanced input as controlled second branch. Original colors retained.",
+    "RGB-only model ensemble selected by cross-timestamp patch photo-consistency; fixed finite hypotheses, no PatchMatch search.",
+    "Fix reference-ray inconsistency in old 3D midpoint/ray-LS triangulation: optimize1D depth on exact source pixel ray with robust reprojection residuals. Cameras remain fixed.",
+    "Condition MapAnything on RGB-derived measured sparse depth inside the network instead of only correcting outputs afterward. Same12-view baseline context for control. No sensor depth supplied.",
+    "Increase fusion noise tolerance beyond prior0.8m at8cm voxel resolution; prior0.48->0.8 comparison had not reached an interior optimum. Test1.2 and1.6m before selecting any winner.",
+    "Factory optical K and stereo R/T locked, compare only3D-point refit with full RGB pose/point bundle adjustment. Same known13.2cm stereo scale; no sensor alignment.",
+    "RoMa v2 precise800/1280 in hall temporal pairs, float32 saved matches; compare RGB triangulation384 and512 grids and support thresholds3/4. All other RGB match pairs retained."
+  ],
+  "evaluation": "Freeze each batch, same155754 sensor returns and1m cap/missing penalty. Repeated development scene; not independent generalization.",
+  "previous_best_cm": 36.75614110189453,
+  "synthetic_geometry_check": {
+    "source_depth_start_m": 11.8,
+    "known_depth_m": 12.0,
+    "recovered_m": 12.0,
+    "tolerance_m": 1e-06,
+    "uses_real_scene_GT": false
+  },
+  "image_calibration_audit": {
+    "frames": [
+      0,
+      20,
+      26,
+      34,
+      45
+    ],
+    "factory_undistort_vs_actual_SfM_RGB_mean_absolute_pixel_difference": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "estimated_focal_left": 1730.0748,
+    "factory_fx_left": 1794.6042,
+    "note": "This identifies a calibration hypothesis, not proof that either calibration yields a more accurate surface."
+  }
+}

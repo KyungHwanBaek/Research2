@@ -1,0 +1,11 @@
+{
+  "method": "raft_ncc_local_t48",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "views": 44,
+  "depth_source": "raft_ncc_local",
+  "voxel_m": 0.06,
+  "truncation_m": 0.48,
+  "triangles": 7886376,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

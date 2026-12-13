@@ -1,0 +1,12 @@
+{
+  "basis": "First-batch development LiDAR results already inspected. Sparse conditioning improved noninjected-pixel median43.23 to31.89cm; original-prior GP improved overall per-view median39.59 to28.01cm. Not a blind study.",
+  "hypothesis": "Combine same sparse-depth-conditioned prediction with same RGB-only adaptive response and GP residual. Test with/without exact dense RGB observations.",
+  "geometry_hypothesis": "Nearest physical cameras may look away from a vertex. Check all44 RGB camera frusta instead, retain same>=3-timestamp normal-displacement consensus.",
+  "cases": [
+    "map_sparse_gp",
+    "map_sparse_gp_hard",
+    "best_mesh_map_sparse_gp_allviews"
+  ],
+  "LiDAR_fitting": false,
+  "thresholds": "All GP/camera consistency thresholds retained; no new sensor-fitted parameters."
+}

@@ -1,0 +1,14 @@
+{
+  "method": "screened",
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "patch_triangles": 10016,
+  "patch_vertices": 10690,
+  "predicted_chart_area_m2": 252.81000000000006,
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "cross_method_max_disagreement_m": 0.5,
+  "RGB_check": "At least2 left capture viewpoints unoccluded; reject>=2 direct-RGB depth free-space conflicts. Guarded variant also needs>=2 cameras where old mesh was missing or behind the new patch. This is an inference, not measured truth.",
+  "uncertainty_note": "Agreement among three smoothers is not calibrated posterior accuracy."
+}

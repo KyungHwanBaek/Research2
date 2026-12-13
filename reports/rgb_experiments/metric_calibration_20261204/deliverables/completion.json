@@ -1,0 +1,26 @@
+{
+  "completed_date_KST": "2026-12-04",
+  "new_candidates": 9,
+  "registered_RGB": 88,
+  "RAFT_pairs": 44,
+  "Map_windows": 11,
+  "common_LiDAR_returns": 155754,
+  "PatchMatch_modified_or_executed": false,
+  "LiDAR_used_for_reconstruction_or_calibration": false,
+  "new_training": false,
+  "best_previous_clipped_error_cm": 40.81953714258106,
+  "best_current_clipped_error_cm": 61.05802666198541,
+  "new_methods_beat_previous": false,
+  "docx_pages_verified": 5,
+  "viewer_models_verified": 10,
+  "files": {
+    "RAFT_MapAnything_실험정리.docx": {
+      "bytes": 1234843,
+      "sha256": "551940c87d3e1abb9c6738e01a98e8b684805085af43c94e36c0ca36bcb2e5a9"
+    },
+    "RGB_3D_비교.html": {
+      "bytes": 65383813,
+      "sha256": "cceba4fec6d8271e09a2f3c3eabe01796126b5849a035099153416a5b30f0524"
+    }
+  }
+}

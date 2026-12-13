@@ -1,0 +1,11 @@
+{
+  "total": 61685,
+  "regions": {
+    "1": 23643,
+    "2": 24036,
+    "3": 7042,
+    "4": 6964,
+    "5": 0
+  },
+  "definition": "Same all-direction raw returns for each model. No points added to reconstruction."
+}

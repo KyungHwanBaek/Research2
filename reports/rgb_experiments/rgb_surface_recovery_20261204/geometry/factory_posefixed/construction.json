@@ -1,0 +1,11 @@
+{
+  "tag": "factory_posefixed",
+  "camera": "project:/experiments/rgb_surface_recovery_20261204/cameras/factory_posefixed/cameras.npz",
+  "matches": "project:/experiments/rgb_research_20261124/dense_matches",
+  "fixed_ray_reprojection": false,
+  "triangulation_grid": 384,
+  "RGB_support_min": 3,
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "prior": "Same12-view RGB prior, crop intrinsics and camera poses updated consistently, depth reconditioned on newly triangulated RGB points."
+}

@@ -1,0 +1,19 @@
+{
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "records": [
+    {
+      "case": "loop15",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/loop15/patch.ply",
+      "sha256": "f72c79979cd57096e0f4ebe8f31a26ec9ed6bf027047146b3ad77a49bef7f527"
+    },
+    {
+      "case": "loop30",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/loop30/patch.ply",
+      "sha256": "eb5b6b137860a391baa567fe7b42e1829b19ccc8eb0a1663c9d81e21918f2d59"
+    }
+  ],
+  "reference_sha256": "e81195e9c962507e0d1c8660ffa91c3f1bb924255b3cea0d1b43307d281f8d0f",
+  "note": "Additional diagnostic after the first FoV development scores were known. Shapes unchanged; no sensor-based surface tuning. ROI is still the original RGB-derived void mask."
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:08:54Z",
+  "source": "Fresh dense960 and dense_native RGB MVS, same RGB dense BA coordinate system.",
+  "graft": "Preserve baseline. New native mesh triangles only if7samples<=20cm from its fused RGB points,maxedge80cm,center>12cm away from old surface.",
+  "joint": "Union old multi-ray points with fresh MVS depth points supported by2 other depth maps including another timestamp. 6cm voxel,10 nearest cameras,depth agreement10cm+3percent,visibility graph cut andRGB refinement.",
+  "LiDAR_used": false,
+  "status": "Exploratory scene. No sensor-derived per-point filtering or fitting."
+}

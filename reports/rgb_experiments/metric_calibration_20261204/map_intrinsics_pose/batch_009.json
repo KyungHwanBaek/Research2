@@ -1,0 +1,23 @@
+{
+  "batch": 9,
+  "ids": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "seconds": 12.333558082580566,
+  "predicted_stereo_baselines_m": [
+    0.21938762068748474,
+    0.21161232888698578,
+    0.19439804553985596,
+    0.20607852935791016
+  ],
+  "K_output_max_abs_difference_px": 30.6435546875,
+  "pose_translation_median_difference_m": 0.1680932891124038,
+  "no_scale_rescaling": true
+}

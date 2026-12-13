@@ -1,0 +1,8 @@
+{
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "stair_template": false,
+  "source": "High-resolution RGB correspondence result",
+  "edge_target": "Existing photo-only graph-cut surface, only near dense high-curvature RGB point neighborhoods. Original RGB point coordinates/camera scale unchanged.",
+  "compact_triangles": 3000000
+}

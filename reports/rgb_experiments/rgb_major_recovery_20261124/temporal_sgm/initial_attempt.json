@@ -1,0 +1,8 @@
+{
+  "method": "Standard OpenCV stereoRectify alpha1 on RGB temporal pairs",
+  "candidate_pairs": 170,
+  "physical_pose_gate_rejected": 14,
+  "all156_remaining_rectified_focals_invalid": true,
+  "interpretation": "Mostly forward motion makes full-frame rectification degenerate; test virtual-camera partial rectification rather than claim successful SGM depths.",
+  "implementation_note": "Initial OpenCV5 flat-T API error was fixed to3x1 before this diagnostic; code error is not an algorithm comparison."
+}

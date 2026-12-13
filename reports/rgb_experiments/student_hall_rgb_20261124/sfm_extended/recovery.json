@@ -1,0 +1,117 @@
+{
+  "method": "CLAHE SIFT at RGB SfM track locations \u2192 FLANN 2D-3D matches \u2192 PnP RANSAC \u2192 RGB reprojection checks",
+  "recovered_RGB_images": 0,
+  "rows": [
+    {
+      "name": "left/000018.png",
+      "RGB_correspondences": 79,
+      "neighbors": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000018.png",
+      "RGB_correspondences": 81,
+      "neighbors": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000019.png",
+      "RGB_correspondences": 83,
+      "neighbors": [
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000019.png",
+      "RGB_correspondences": 106,
+      "neighbors": [
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000046.png",
+      "RGB_correspondences": 48,
+      "neighbors": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000046.png",
+      "RGB_correspondences": 29,
+      "neighbors": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "accepted": false
+    },
+    {
+      "name": "left/000047.png",
+      "RGB_correspondences": 24,
+      "neighbors": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "accepted": false
+    },
+    {
+      "name": "right/000047.png",
+      "RGB_correspondences": 17,
+      "neighbors": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "accepted": false
+    }
+  ],
+  "LiDAR_used": false
+}

@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "checkpoint": "middlebury",
+      "files": {
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/000.npz": "287ebb3f2df03e9ad4cac5df73e59445f0218e4b2220e84dd6af006e7fd15939",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/003.npz": "18ea086e050a8a9ae4b71caaa683aa218aef60e706f24d98eb1081c94313c669",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/006.npz": "03ff07065bcccfa6751bce0d5b07a16b007185b115c6fbbeb679f35717f115c8",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/009.npz": "c963b265f99b05d66a1e22aac7b76a6092e9b6d17ad3f25656e9f416d2be3107",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/012.npz": "e2e6c5ca7f561ee6b13a3e6772459c4da2dc1468f7e82828de2b5ad156780c26",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_middlebury/015.npz": "68fcd329f784bc32cbe8624ac5693aaa7b16682bed75b9d82d8b5585410a1485"
+      }
+    },
+    {
+      "checkpoint": "eth3d",
+      "files": {
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/000.npz": "f21bc124be1a6cfe594a65b55b41b2f1ce139a4b8229fd00e4ef39ea84c032e7",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/003.npz": "96e525fa4ce863d421bea76dd5f33af3bed483a0b291d6e0e2dcfde54f460d8a",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/006.npz": "53b9d107d54e4c96292401723c2c184d3e3235119b317eef9417f2231cb7221b",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/009.npz": "e8f7a0eac548c06a1baf0ab54e5e2b6254bc8d911559c9223819c1cb467a7720",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/012.npz": "30cfcf5f38399ab6d5a1e001f0a8dc208a35c58c3f322fc89c0e8ec30c2e7727",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_eth3d/015.npz": "5813918f0f7bdc5464f7f1631b0d9ca680d374319c3f5563a48d61eaee111a9f"
+      }
+    },
+    {
+      "checkpoint": "sceneflow",
+      "files": {
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/000.npz": "3213aaf1f079c856647ec9ca02b796734a25501fc04d365dfb281e96042cdf5f",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/003.npz": "39355899c81d181cac9fe3832de5e57c2b9a47cab59b0261ac837c8009a66527",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/006.npz": "e86afa881fd7959fe4a8acd3cb802917bf22732b1ee1e0194c648baf9094c3ac",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/009.npz": "3059d46cd47aa3c00ed3caaa0a6d499489efd6d2f4a34d1a87b13c9996cff635",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/012.npz": "da924cf2a93783239048ea1019faa34465055780e454c1c34d5e66959e3ba686",
+        "project:/experiments/mentor_metric_followup_20261207/separate_sequence/01-26-15-36-18/raft_sceneflow/015.npz": "c0ca9c75abe855fb8b0b333b14b5d79a44e284d1732fe14fc714b73a807d1973"
+      }
+    }
+  ],
+  "LiDAR_fitting": false
+}

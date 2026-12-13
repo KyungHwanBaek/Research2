@@ -1,0 +1,27 @@
+[
+  {
+    "args": [
+      "fuse",
+      "--method",
+      "da3"
+    ],
+    "exit_code": 0,
+    "seconds": 17.564794301986694
+  },
+  {
+    "args": [
+      "fuse",
+      "--method",
+      "da3_sfm"
+    ],
+    "exit_code": 0,
+    "seconds": 17.37991976737976
+  },
+  {
+    "args": [
+      "complement"
+    ],
+    "exit_code": 0,
+    "seconds": 32.917532205581665
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-24T07:31:22Z",
+  "hypothesis": "Replacing predicted camera geometry with SfM cameras may break internally coherent VGGT depths. Preserve predicted K and relative poses, align each whole window to RGB camera centers and orientations, without LiDAR.",
+  "input": "All88 RGB in21 overlapping8-photo windows,518x392. OfficialVGGT1B.",
+  "fusion": "Confidence>=35percentile;1other internal depth-map support,10cm+3percent tolerance,6cm TSDF,trunc18cm.",
+  "evaluation_camera": "The same original RGB master trajectory, as independent-of-LiDAR coordinate reference. Window pose misalignment is part of reconstruction error; do not fit geometry against sensor."
+}

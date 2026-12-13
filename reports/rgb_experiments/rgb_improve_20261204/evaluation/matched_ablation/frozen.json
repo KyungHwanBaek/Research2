@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T02:01:30Z",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "design_sha256": "1e79148e6e77a84adb56509824ac0ccc837e17a3eba16f9cda7ba7f851bf7c66",
+  "records": [
+    {
+      "method": "new12_local_t48",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/new12_local_t48/surface.ply",
+      "mesh_sha256": "3e315ab86799da9d2255af08aed2056552f8ca87bc09c7ce29596cf25126acbe",
+      "record_sha256": "03ad2eb177cbc456fe375041df248f3b617ad0992e1bd5623f29203d1ad3143f"
+    },
+    {
+      "method": "rgb_measured_plus_map_t80",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/rgb_measured_plus_map_t80/surface.ply",
+      "mesh_sha256": "e1dd8f2f5d7dbb636db9419670bf101a06bb6254480f7ef5167febe7ce26cb60",
+      "record_sha256": "2a4d371202cb7ea71c9bd2aedbfdc827e7834e0f758c3f508ce7951f84eb80fe"
+    },
+    {
+      "method": "rgb_measured_plus_map_t48_left44",
+      "mesh": "project:/experiments/rgb_improve_20261204/models/rgb_measured_plus_map_t48_left44/surface.ply",
+      "mesh_sha256": "adededf96f623826b0432e7b574b4f8d63ce5ba008ebb18d72c7a4f122184ba0",
+      "record_sha256": "cd2841cff3c7666d4332d16a5dc61629a38abc86eb81986c358a3fa8a91fedc5"
+    },
+    {
+      "method": "previous_RGB_mesh",
+      "mesh": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+      "mesh_sha256": "af7a9989aa5318ab92940604a10ef34a5d8a515bfe8aa8da11d39f271c91e043"
+    }
+  ],
+  "LiDAR_fitting": false,
+  "same_development_scene": true
+}

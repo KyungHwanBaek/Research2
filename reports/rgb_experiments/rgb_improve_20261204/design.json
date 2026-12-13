@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "objective": "Improve actual RGB geometry, not just run alternative pretrained tools.",
+  "LiDAR_in_reconstruction": false,
+  "PatchMatch": false,
+  "old_results_known": true,
+  "hypotheses": [
+    "Use measured image observations for anchors and camera K consistent with RGB SfM instead of projecting through a different focal length.",
+    "Spatially varying depth residual correction can address local bias missed by global inverse-depth affine fitting.",
+    "Overlapping 12-view windows and all88 depth maps can reduce window discontinuity and recover observation coverage.",
+    "Multi-view support and broader TSDF integration can reduce fragmented surfaces; compare to graph-cut surface construction without running depth estimation or PatchMatch."
+  ],
+  "fixed_RGB_selection": "Point reprojection <=1.5px, >=4 observations. Point-ID held-out split 80/20 for internal depth calibration. Grid 10x8, regularization selected only by held-out RGB anchor residual, not LiDAR.",
+  "surface_conditions": [
+    "TSDF truncation 0.24,0.48,0.8m, voxel0.06m",
+    "RGB multi-view supported cloud + graph cut; original best RGB scaffold retained in additional controlled hybrid"
+  ],
+  "evaluation": "Freeze each complete batch before sensor evaluation; same155754 raw returns and1m missing/clipping metric as previous run. Development scene, not blind test."
+}

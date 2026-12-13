@@ -1,0 +1,9 @@
+{
+  "method": "dense_native_graft",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "source": "dense_native",
+  "triangles": 1124740,
+  "added_triangles": 446609,
+  "support": "All7 triangle samples<=20cm from fresh RGB MVS fused points;maxedge80cm;centroid>12cm from baseline. Unmodified original mesh elsewhere.",
+  "LiDAR_used": false
+}

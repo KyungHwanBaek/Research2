@@ -1,0 +1,335 @@
+{
+  "model": "DA3-LARGE",
+  "input_views": 88,
+  "resolution": [
+    504,
+    378
+  ],
+  "batches": [
+    {
+      "batch": 0,
+      "views": [
+        "left/000000.png",
+        "right/000000.png",
+        "left/000001.png",
+        "right/000001.png",
+        "left/000002.png",
+        "right/000002.png",
+        "left/000003.png",
+        "right/000003.png"
+      ],
+      "seconds": 5.922260999679565,
+      "depth_scale_from_RGB_poses": 25.195035880016004
+    },
+    {
+      "batch": 1,
+      "views": [
+        "left/000002.png",
+        "right/000002.png",
+        "left/000003.png",
+        "right/000003.png",
+        "left/000004.png",
+        "right/000004.png",
+        "left/000005.png",
+        "right/000005.png"
+      ],
+      "seconds": 6.14228892326355,
+      "depth_scale_from_RGB_poses": 31.86290746117351
+    },
+    {
+      "batch": 2,
+      "views": [
+        "left/000004.png",
+        "right/000004.png",
+        "left/000005.png",
+        "right/000005.png",
+        "left/000006.png",
+        "right/000006.png",
+        "left/000007.png",
+        "right/000007.png"
+      ],
+      "seconds": 6.176269769668579,
+      "depth_scale_from_RGB_poses": 26.591807719036677
+    },
+    {
+      "batch": 3,
+      "views": [
+        "left/000006.png",
+        "right/000006.png",
+        "left/000007.png",
+        "right/000007.png",
+        "left/000008.png",
+        "right/000008.png",
+        "left/000009.png",
+        "right/000009.png"
+      ],
+      "seconds": 5.978701114654541,
+      "depth_scale_from_RGB_poses": 21.835479437046864
+    },
+    {
+      "batch": 4,
+      "views": [
+        "left/000008.png",
+        "right/000008.png",
+        "left/000009.png",
+        "right/000009.png",
+        "left/000010.png",
+        "right/000010.png",
+        "left/000011.png",
+        "right/000011.png"
+      ],
+      "seconds": 5.686506986618042,
+      "depth_scale_from_RGB_poses": 25.60792951438075
+    },
+    {
+      "batch": 5,
+      "views": [
+        "left/000010.png",
+        "right/000010.png",
+        "left/000011.png",
+        "right/000011.png",
+        "left/000012.png",
+        "right/000012.png",
+        "left/000013.png",
+        "right/000013.png"
+      ],
+      "seconds": 5.667740821838379,
+      "depth_scale_from_RGB_poses": 26.24101715167382
+    },
+    {
+      "batch": 6,
+      "views": [
+        "left/000012.png",
+        "right/000012.png",
+        "left/000013.png",
+        "right/000013.png",
+        "left/000014.png",
+        "right/000014.png",
+        "left/000015.png",
+        "right/000015.png"
+      ],
+      "seconds": 5.736217021942139,
+      "depth_scale_from_RGB_poses": 27.991017415009342
+    },
+    {
+      "batch": 7,
+      "views": [
+        "left/000014.png",
+        "right/000014.png",
+        "left/000015.png",
+        "right/000015.png",
+        "left/000016.png",
+        "right/000016.png",
+        "left/000017.png",
+        "right/000017.png"
+      ],
+      "seconds": 5.739689826965332,
+      "depth_scale_from_RGB_poses": 24.264912006077125
+    },
+    {
+      "batch": 8,
+      "views": [
+        "left/000016.png",
+        "right/000016.png",
+        "left/000017.png",
+        "right/000017.png",
+        "left/000020.png",
+        "right/000020.png",
+        "left/000021.png",
+        "right/000021.png"
+      ],
+      "seconds": 5.696873188018799,
+      "depth_scale_from_RGB_poses": 30.20379574796281
+    },
+    {
+      "batch": 9,
+      "views": [
+        "left/000020.png",
+        "right/000020.png",
+        "left/000021.png",
+        "right/000021.png",
+        "left/000022.png",
+        "right/000022.png",
+        "left/000023.png",
+        "right/000023.png"
+      ],
+      "seconds": 5.623049974441528,
+      "depth_scale_from_RGB_poses": 27.120059202341505
+    },
+    {
+      "batch": 10,
+      "views": [
+        "left/000022.png",
+        "right/000022.png",
+        "left/000023.png",
+        "right/000023.png",
+        "left/000024.png",
+        "right/000024.png",
+        "left/000025.png",
+        "right/000025.png"
+      ],
+      "seconds": 5.732732772827148,
+      "depth_scale_from_RGB_poses": 24.755816644092857
+    },
+    {
+      "batch": 11,
+      "views": [
+        "left/000024.png",
+        "right/000024.png",
+        "left/000025.png",
+        "right/000025.png",
+        "left/000026.png",
+        "right/000026.png",
+        "left/000027.png",
+        "right/000027.png"
+      ],
+      "seconds": 5.68016791343689,
+      "depth_scale_from_RGB_poses": 21.94533145847211
+    },
+    {
+      "batch": 12,
+      "views": [
+        "left/000026.png",
+        "right/000026.png",
+        "left/000027.png",
+        "right/000027.png",
+        "left/000028.png",
+        "right/000028.png",
+        "left/000029.png",
+        "right/000029.png"
+      ],
+      "seconds": 6.141145944595337,
+      "depth_scale_from_RGB_poses": 29.049813757527662
+    },
+    {
+      "batch": 13,
+      "views": [
+        "left/000028.png",
+        "right/000028.png",
+        "left/000029.png",
+        "right/000029.png",
+        "left/000030.png",
+        "right/000030.png",
+        "left/000031.png",
+        "right/000031.png"
+      ],
+      "seconds": 6.035890102386475,
+      "depth_scale_from_RGB_poses": 33.50501704920391
+    },
+    {
+      "batch": 14,
+      "views": [
+        "left/000030.png",
+        "right/000030.png",
+        "left/000031.png",
+        "right/000031.png",
+        "left/000032.png",
+        "right/000032.png",
+        "left/000033.png",
+        "right/000033.png"
+      ],
+      "seconds": 5.8719658851623535,
+      "depth_scale_from_RGB_poses": 37.78126497720964
+    },
+    {
+      "batch": 15,
+      "views": [
+        "left/000032.png",
+        "right/000032.png",
+        "left/000033.png",
+        "right/000033.png",
+        "left/000034.png",
+        "right/000034.png",
+        "left/000035.png",
+        "right/000035.png"
+      ],
+      "seconds": 5.782657861709595,
+      "depth_scale_from_RGB_poses": 35.26629436420407
+    },
+    {
+      "batch": 16,
+      "views": [
+        "left/000034.png",
+        "right/000034.png",
+        "left/000035.png",
+        "right/000035.png",
+        "left/000036.png",
+        "right/000036.png",
+        "left/000037.png",
+        "right/000037.png"
+      ],
+      "seconds": 5.6984899044036865,
+      "depth_scale_from_RGB_poses": 30.512026136108943
+    },
+    {
+      "batch": 17,
+      "views": [
+        "left/000036.png",
+        "right/000036.png",
+        "left/000037.png",
+        "right/000037.png",
+        "left/000038.png",
+        "right/000038.png",
+        "left/000039.png",
+        "right/000039.png"
+      ],
+      "seconds": 5.647623300552368,
+      "depth_scale_from_RGB_poses": 44.35695504998542
+    },
+    {
+      "batch": 18,
+      "views": [
+        "left/000038.png",
+        "right/000038.png",
+        "left/000039.png",
+        "right/000039.png",
+        "left/000040.png",
+        "right/000040.png",
+        "left/000041.png",
+        "right/000041.png"
+      ],
+      "seconds": 5.667849063873291,
+      "depth_scale_from_RGB_poses": 32.444277333705
+    },
+    {
+      "batch": 19,
+      "views": [
+        "left/000040.png",
+        "right/000040.png",
+        "left/000041.png",
+        "right/000041.png",
+        "left/000042.png",
+        "right/000042.png",
+        "left/000043.png",
+        "right/000043.png"
+      ],
+      "seconds": 6.0954718589782715,
+      "depth_scale_from_RGB_poses": 32.84548700109921
+    },
+    {
+      "batch": 20,
+      "views": [
+        "left/000042.png",
+        "right/000042.png",
+        "left/000043.png",
+        "right/000043.png",
+        "left/000044.png",
+        "right/000044.png",
+        "left/000045.png",
+        "right/000045.png"
+      ],
+      "seconds": 5.82941198348999,
+      "depth_scale_from_RGB_poses": 29.05607910514573
+    }
+  ],
+  "pose_source": "RGB-only cameras_rig.npz",
+  "window_size": 8,
+  "missing_weights": [
+    "head.scratch.output_conv2_aux.1.2.weight",
+    "head.scratch.output_conv2_aux.1.2.bias",
+    "head.scratch.output_conv2_aux.2.2.weight",
+    "head.scratch.output_conv2_aux.2.2.bias",
+    "head.scratch.output_conv2_aux.3.2.weight",
+    "head.scratch.output_conv2_aux.3.2.bias"
+  ]
+}

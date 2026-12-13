@@ -1,0 +1,26 @@
+{
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "records": [
+    {
+      "case": "loop15",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/loop15/patch.ply",
+      "patch_sha256": "f72c79979cd57096e0f4ebe8f31a26ec9ed6bf027047146b3ad77a49bef7f527",
+      "construction_sha256": "59624bad7a8fd091141d6c88fb18136ce4201db0c6378a3c7915cdedc66201ba"
+    },
+    {
+      "case": "loop30",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/loop30/patch.ply",
+      "patch_sha256": "eb5b6b137860a391baa567fe7b42e1829b19ccc8eb0a1663c9d81e21918f2d59",
+      "construction_sha256": "3c9e55cd7fb920696ff151f86be1969d34418cbba32481d83a964851e2bbfa72"
+    }
+  ],
+  "protocol_sha256": "1f5fcf1b9a74efa39974c72c7c4bd2f2d58059cd713c27c3940f78cbbe10d49d",
+  "chart_audit_sha256": "f58c94ab974cf4f77babd46636d30d65882a6bd7409350105012c4dd68f92f89",
+  "prediction_sha256": "a2a872bc4fe0a52f7c0ddf586aad1f591b1a9cb5c5dbacaf998a6f67dedb9e12",
+  "RGB_internal_validation_sha256": "76c479ff72fe8cba28724af79b64accc05f68cb4a3e539e8367a5cefed76f2e4",
+  "sensor_read_after_geometry_freeze": true,
+  "all_earlier_development_scores_known": true,
+  "PatchMatch_executed": false
+}

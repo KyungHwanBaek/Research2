@@ -1,0 +1,7 @@
+{
+  "known_lambda": 0.7,
+  "recovered_lambda": 0.700000004492845,
+  "median_metric_error_m": 2.816218369616763e-10,
+  "small_lambda_limit_checked": true,
+  "meaning": "Numerical correctness only, not real scene accuracy."
+}

@@ -1,0 +1,11 @@
+{
+  "method": "new12_local_t24",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "views": 88,
+  "depth_source": "new12_local",
+  "voxel_m": 0.06,
+  "truncation_m": 0.24,
+  "triangles": 7300508,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

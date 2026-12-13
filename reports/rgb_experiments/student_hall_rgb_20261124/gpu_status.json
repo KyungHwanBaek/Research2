@@ -1,0 +1,17 @@
+[
+  {
+    "method": "da3",
+    "exit_code": 0,
+    "seconds": 123.85404109954834
+  },
+  {
+    "method": "map",
+    "exit_code": 0,
+    "seconds": 261.36411905288696
+  },
+  {
+    "method": "raft",
+    "exit_code": 0,
+    "seconds": 215.75405097007751
+  }
+]

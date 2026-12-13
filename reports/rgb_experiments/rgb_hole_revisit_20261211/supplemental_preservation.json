@@ -1,0 +1,5 @@
+{
+  "context": "After initial same-scene development evaluation, strengthen RGB-only visibility preservation. No claim of blind model selection.",
+  "rule": "Test7 samples per triangle in all44 left RGB cameras. Reject any triangle that comes>3cm in front of an existing first mesh intersection. Require triangle center to be a no-hit pixel in>=2 cameras. Existing occluded points are not contradictions.",
+  "LiDAR_fitting": false
+}

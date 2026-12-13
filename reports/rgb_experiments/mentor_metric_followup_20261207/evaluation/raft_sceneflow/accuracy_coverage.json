@@ -1,0 +1,60 @@
+{
+  "raft_sceneflow_standard": [
+    {
+      "LR_threshold_px": 0.25,
+      "returns": 155754,
+      "valid_returns": 131489,
+      "coverage_percent": 84.42094585050785,
+      "MAE_valid_uncapped_cm": 140.29265607408686,
+      "RMSE_valid_uncapped_cm": 299.91586230838857,
+      "median_valid_uncapped_cm": 44.537446053930374,
+      "signed_median_bias_cm": -21.45745012113931,
+      "median_predicted_over_measured": 0.9609408044324808,
+      "within20_all_percent": 20.258869756153935,
+      "within20_valid_percent": 23.997444653164905,
+      "clipped1m_missing1m_cm": 60.870600283184274
+    },
+    {
+      "LR_threshold_px": 0.5,
+      "returns": 155754,
+      "valid_returns": 139117,
+      "coverage_percent": 89.31841236822167,
+      "MAE_valid_uncapped_cm": 150.15202348012073,
+      "RMSE_valid_uncapped_cm": 317.4521064142062,
+      "median_valid_uncapped_cm": 46.79977034855387,
+      "signed_median_bias_cm": -20.92663184004744,
+      "median_predicted_over_measured": 0.9620195194308223,
+      "within20_all_percent": 20.74874481554246,
+      "within20_valid_percent": 23.230086905266788,
+      "clipped1m_missing1m_cm": 59.84659029631286
+    },
+    {
+      "LR_threshold_px": 1.0,
+      "returns": 155754,
+      "valid_returns": 143244,
+      "coverage_percent": 91.96810354790246,
+      "MAE_valid_uncapped_cm": 157.39047392428571,
+      "RMSE_valid_uncapped_cm": 333.20188908949723,
+      "median_valid_uncapped_cm": 48.20623565723032,
+      "signed_median_bias_cm": -20.630960385206908,
+      "median_predicted_over_measured": 0.9625930276699286,
+      "within20_all_percent": 20.94328235550933,
+      "within20_valid_percent": 22.77233252352629,
+      "clipped1m_missing1m_cm": 59.36480534207427
+    },
+    {
+      "LR_threshold_px": 1.5,
+      "returns": 155754,
+      "valid_returns": 144842,
+      "coverage_percent": 92.99408040884985,
+      "MAE_valid_uncapped_cm": 160.23942019599437,
+      "RMSE_valid_uncapped_cm": 339.0744789276689,
+      "median_valid_uncapped_cm": 48.73136201036638,
+      "signed_median_bias_cm": -20.49224493719737,
+      "median_predicted_over_measured": 0.9628768316492572,
+      "within20_all_percent": 21.025463230478834,
+      "within20_valid_percent": 22.609464105715194,
+      "clipped1m_missing1m_cm": 59.17941008839686
+    }
+  ]
+}

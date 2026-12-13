@@ -1,0 +1,61 @@
+{
+  "synthetic_noise_free_triangulation_max_error_m": 1.272054768486353e-12,
+  "models": [
+    {
+      "method": "roma_multi_denseBA",
+      "triangles": 4762753,
+      "finite": true
+    },
+    {
+      "method": "selfcal_focal",
+      "triangles": 610750,
+      "finite": true
+    },
+    {
+      "method": "previous_best",
+      "triangles": 2662184,
+      "finite": true
+    },
+    {
+      "method": "mvs_baseline",
+      "triangles": 2679009,
+      "finite": true
+    },
+    {
+      "method": "roma_wide",
+      "triangles": 5939942,
+      "finite": true
+    },
+    {
+      "method": "roma_multi_selfcal",
+      "triangles": 4851778,
+      "finite": true
+    },
+    {
+      "method": "stair_structural",
+      "triangles": 2626906,
+      "finite": true
+    },
+    {
+      "method": "roma_denseBA_graphcut",
+      "triangles": 590877,
+      "finite": true
+    },
+    {
+      "method": "roma_stereo",
+      "triangles": 1933326,
+      "finite": true
+    },
+    {
+      "method": "roma_multi",
+      "triangles": 4139234,
+      "finite": true
+    },
+    {
+      "method": "stair_prior",
+      "triangles": 2626906,
+      "finite": true
+    }
+  ],
+  "resize_convention_limit": "Direct K scaling approximates half-pixel resize convention; under 0.4 output pixel, not a calibrated uncertainty bound."
+}

@@ -1,0 +1,12 @@
+{
+  "method": "loop15",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "patch_triangles": 288372,
+  "patch_vertices": 231340,
+  "hole_radius_m": 1.5,
+  "RGB_check": "At least2 left camera views; fewer than2 direct-RGB free-space contradictions. New surfaces are hypotheses, not measured ground truth.",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

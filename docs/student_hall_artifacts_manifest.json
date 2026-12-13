@@ -1,0 +1,78 @@
+{
+  "tag": "rgb-handoff-20261213",
+  "artifact_name": "student_hall_rgb_artifacts_20261213.zip",
+  "archive_layout": "Extract under repository root; preserve relative experiments paths.",
+  "original_RGB_or_LiDAR_included": false,
+  "files": [
+    {
+      "path": "experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+      "bytes": 557440150,
+      "sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19"
+    },
+    {
+      "path": "experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/reconstruction.json",
+      "bytes": 990,
+      "sha256": "3f848ba73115aca6c91f7dd2893af92b4ba62828d2a668c90b5e41dc69bfce25"
+    },
+    {
+      "path": "experiments/rgb_surface_recovery_20261204/deliverables/RGB_reconstruction_balanced.glb",
+      "bytes": 279866168,
+      "sha256": "7557b04a96b1ab6f3ae8a0eb521d02a6f18c1e5b3094036314afebd34966cb19"
+    },
+    {
+      "path": "experiments/rgb_surface_recovery_20261204/deliverables/model_manifest.json",
+      "bytes": 833,
+      "sha256": "4691dcfddcf553b9effab3015caa2a74536b3eeeb2613a0a0b55104f8c8de2c1"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+      "bytes": 25666577,
+      "sha256": "af7a9989aa5318ab92940604a10ef34a5d8a515bfe8aa8da11d39f271c91e043"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/reconstruction.json",
+      "bytes": 2753,
+      "sha256": "51b93dfe60c1ccbd07d64edcf006f931a22bcf6ec541ec08892bb8edd1a982c9"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/isotropic_geometry/points_s1_v0.06.ply",
+      "bytes": 38180653,
+      "sha256": "0d7031551ea98f631efe1b7421959b501a4c77195c3ea9b07461ed59f943a1bd"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "bytes": 24222,
+      "sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/report.json",
+      "bytes": 647,
+      "sha256": "8911ea6972f093d8b1825e8482b90ffe582f87a1aa86e5adcbe3ec1d7861c8bf"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/sparse/cameras.bin",
+      "bytes": 216,
+      "sha256": "1ad52214dbea9d5106bc06f644c74dfc8ed38a940b30bc7e0453b51f1502bc35"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/sparse/frames.bin",
+      "bytes": 4408,
+      "sha256": "567511575cf523300edfb6a33868ae68f42ce46d4189c4b649d569605600c5f7"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/sparse/images.bin",
+      "bytes": 25906172,
+      "sha256": "6123bf35ed54c640bd254f1f5837ed183d47ce6958f848ef86a178ac98174f36"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/sparse/points3D.bin",
+      "bytes": 5675678,
+      "sha256": "0a1686c2bdbbb8a8487f58e3b70e8662d4096d0b83c98827d623cf8a3abf1ba9"
+    },
+    {
+      "path": "experiments/rgb_major_recovery_20261124/multitrack/isotropic/sparse/rigs.bin",
+      "bytes": 89,
+      "sha256": "5727b0d29a6c3e2df94b8f4c53e4891910423fe4d500524aa6dbe302747b8dde"
+    }
+  ]
+}

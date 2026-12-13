@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T06:54:21Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/sweep_relaxed/surface.ply",
+  "sha256": "c94bc24830291fe99aa95f9c05c6a1648fb5c520f301d42ed97d8b7e6d59fd4a",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "sweep_relaxed"
+}

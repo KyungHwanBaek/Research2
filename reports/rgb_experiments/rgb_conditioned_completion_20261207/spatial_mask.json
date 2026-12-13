@@ -1,0 +1,40 @@
+{
+  "definition": "Three1.4m by1.4m RGB-local XZ footprints, all heights. Centers chosen from frame26 RGB anchors before new LiDAR evaluation. Remove RGB-depth anchors in these footprints in ALL images, but keep original RGB pixels and historical RGB camera trajectory. This is a simulated missing-depth experiment, not a scene never seen by SfM.",
+  "axes": [
+    [
+      0.9999820162534258,
+      -0.0006474162715270157,
+      0.005962216190722455
+    ],
+    [
+      -0.0017540862493214456,
+      -0.9822562979835688,
+      0.1875352986854593
+    ],
+    [
+      -0.00573501099942209,
+      0.18754238433960962,
+      0.9822397689592143
+    ]
+  ],
+  "origin": [
+    -3.2360746948514305,
+    3.2384023833214393,
+    12.245838075087613
+  ],
+  "centers_xz": [
+    [
+      -1.853647084445543,
+      11.481640229872056
+    ],
+    [
+      0.24628177735996673,
+      11.595239973431163
+    ],
+    [
+      2.326333480487149,
+      11.489251402910309
+    ]
+  ],
+  "halfwidth_m": 0.7
+}

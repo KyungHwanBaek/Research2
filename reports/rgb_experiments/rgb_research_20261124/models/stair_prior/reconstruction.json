@@ -1,0 +1,6 @@
+{
+  "method": "RGB scaffold + tread/riser prior, without projected-edge optimization",
+  "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+  "triangles": 2626906,
+  "LiDAR_used": false
+}

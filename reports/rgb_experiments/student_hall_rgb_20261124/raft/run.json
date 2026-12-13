@@ -1,0 +1,231 @@
+{
+  "model": "RAFT-Stereo Middlebury",
+  "RGB_stereo_pairs": 44,
+  "resolution": [
+    960,
+    720
+  ],
+  "rows": [
+    {
+      "name": "left/000000.png",
+      "seconds": 5.204493999481201,
+      "valid_fraction": 0.4727560763888889
+    },
+    {
+      "name": "left/000001.png",
+      "seconds": 4.99148416519165,
+      "valid_fraction": 0.4718721064814815
+    },
+    {
+      "name": "left/000002.png",
+      "seconds": 4.872500896453857,
+      "valid_fraction": 0.4943185763888889
+    },
+    {
+      "name": "left/000003.png",
+      "seconds": 4.823768138885498,
+      "valid_fraction": 0.5846961805555555
+    },
+    {
+      "name": "left/000004.png",
+      "seconds": 4.760017156600952,
+      "valid_fraction": 0.642416087962963
+    },
+    {
+      "name": "left/000005.png",
+      "seconds": 4.764485120773315,
+      "valid_fraction": 0.7779586226851852
+    },
+    {
+      "name": "left/000006.png",
+      "seconds": 4.797979116439819,
+      "valid_fraction": 0.9173046875
+    },
+    {
+      "name": "left/000007.png",
+      "seconds": 5.04725193977356,
+      "valid_fraction": 0.8781987847222222
+    },
+    {
+      "name": "left/000008.png",
+      "seconds": 5.254241943359375,
+      "valid_fraction": 0.9041869212962963
+    },
+    {
+      "name": "left/000009.png",
+      "seconds": 4.73453688621521,
+      "valid_fraction": 0.6686270254629629
+    },
+    {
+      "name": "left/000010.png",
+      "seconds": 4.751683950424194,
+      "valid_fraction": 0.5967578125
+    },
+    {
+      "name": "left/000011.png",
+      "seconds": 4.749324798583984,
+      "valid_fraction": 0.7943113425925926
+    },
+    {
+      "name": "left/000012.png",
+      "seconds": 4.736546754837036,
+      "valid_fraction": 0.4812601273148148
+    },
+    {
+      "name": "left/000013.png",
+      "seconds": 4.793917894363403,
+      "valid_fraction": 0.8755512152777778
+    },
+    {
+      "name": "left/000014.png",
+      "seconds": 4.756722927093506,
+      "valid_fraction": 0.8257884837962963
+    },
+    {
+      "name": "left/000015.png",
+      "seconds": 4.8081748485565186,
+      "valid_fraction": 0.8920659722222222
+    },
+    {
+      "name": "left/000016.png",
+      "seconds": 4.812205076217651,
+      "valid_fraction": 0.9044574652777778
+    },
+    {
+      "name": "left/000017.png",
+      "seconds": 4.823479652404785,
+      "valid_fraction": 0.7581423611111111
+    },
+    {
+      "name": "left/000020.png",
+      "seconds": 4.745977163314819,
+      "valid_fraction": 0.6864091435185186
+    },
+    {
+      "name": "left/000021.png",
+      "seconds": 4.7376439571380615,
+      "valid_fraction": 0.7821889467592592
+    },
+    {
+      "name": "left/000022.png",
+      "seconds": 4.766788005828857,
+      "valid_fraction": 0.6984722222222223
+    },
+    {
+      "name": "left/000023.png",
+      "seconds": 4.8259429931640625,
+      "valid_fraction": 0.959966724537037
+    },
+    {
+      "name": "left/000024.png",
+      "seconds": 4.782642126083374,
+      "valid_fraction": 0.7881322337962963
+    },
+    {
+      "name": "left/000025.png",
+      "seconds": 4.733354091644287,
+      "valid_fraction": 0.8055396412037037
+    },
+    {
+      "name": "left/000026.png",
+      "seconds": 4.750473976135254,
+      "valid_fraction": 0.8049580439814815
+    },
+    {
+      "name": "left/000027.png",
+      "seconds": 4.777977228164673,
+      "valid_fraction": 0.8514597800925926
+    },
+    {
+      "name": "left/000028.png",
+      "seconds": 4.769376039505005,
+      "valid_fraction": 0.5976765046296296
+    },
+    {
+      "name": "left/000029.png",
+      "seconds": 4.816844940185547,
+      "valid_fraction": 0.5802662037037037
+    },
+    {
+      "name": "left/000030.png",
+      "seconds": 4.912703037261963,
+      "valid_fraction": 0.5949363425925925
+    },
+    {
+      "name": "left/000031.png",
+      "seconds": 4.8368401527404785,
+      "valid_fraction": 0.8252560763888889
+    },
+    {
+      "name": "left/000032.png",
+      "seconds": 4.804518938064575,
+      "valid_fraction": 0.7777141203703704
+    },
+    {
+      "name": "left/000033.png",
+      "seconds": 4.741316795349121,
+      "valid_fraction": 0.7336559606481482
+    },
+    {
+      "name": "left/000034.png",
+      "seconds": 4.745496988296509,
+      "valid_fraction": 0.7703052662037037
+    },
+    {
+      "name": "left/000035.png",
+      "seconds": 4.722808837890625,
+      "valid_fraction": 0.6951316550925926
+    },
+    {
+      "name": "left/000036.png",
+      "seconds": 4.717556953430176,
+      "valid_fraction": 0.48073784722222224
+    },
+    {
+      "name": "left/000037.png",
+      "seconds": 4.708343029022217,
+      "valid_fraction": 0.5165031828703703
+    },
+    {
+      "name": "left/000038.png",
+      "seconds": 4.684262037277222,
+      "valid_fraction": 0.5507595486111111
+    },
+    {
+      "name": "left/000039.png",
+      "seconds": 4.73310112953186,
+      "valid_fraction": 0.6351200810185185
+    },
+    {
+      "name": "left/000040.png",
+      "seconds": 4.748780727386475,
+      "valid_fraction": 0.7926085069444444
+    },
+    {
+      "name": "left/000041.png",
+      "seconds": 4.753344774246216,
+      "valid_fraction": 0.8739756944444445
+    },
+    {
+      "name": "left/000042.png",
+      "seconds": 4.728441953659058,
+      "valid_fraction": 0.6828515625
+    },
+    {
+      "name": "left/000043.png",
+      "seconds": 4.743929862976074,
+      "valid_fraction": 0.8026533564814815
+    },
+    {
+      "name": "left/000044.png",
+      "seconds": 4.754309892654419,
+      "valid_fraction": 0.9000462962962963
+    },
+    {
+      "name": "left/000045.png",
+      "seconds": 4.755845069885254,
+      "valid_fraction": 0.9394791666666666
+    }
+  ],
+  "scale": "Physical camera baseline only"
+}

@@ -1,0 +1,38 @@
+{
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "records": [
+    {
+      "case": "harmonic",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/harmonic/patch.ply",
+      "patch_sha256": "578ab84a0c611e860804ba5ac8637eb70fcfc6d5afec2dd0a3cdeefbaa5a16f9",
+      "construction_sha256": "cbea6d774a805e408922573b627cc6a1a5329303efe9825c16f016fe6a348c92"
+    },
+    {
+      "case": "biharmonic",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/biharmonic/patch.ply",
+      "patch_sha256": "66461f4eb5847508bf1c2066ead3b07f8cad29f6a1cfdf95565d86023f22f0bc",
+      "construction_sha256": "a7732657e569e4ac0def5d2c74663af709a5ea0eeb0bed53bd8d4ec9f3f8e54d"
+    },
+    {
+      "case": "screened",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/screened/patch.ply",
+      "patch_sha256": "ce50390d75d8d000b47caddae185f9928b63202046be714f70c01bac3b677921",
+      "construction_sha256": "8b15fe8bf520ef7ac6511d69891003eae590bea87d36d59d78f1abec35d8c203"
+    },
+    {
+      "case": "rgb_guarded",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/rgb_guarded/patch.ply",
+      "patch_sha256": "27ce2cf3a2f423db9d113a0722cc5f9a936e38fa89ce1fef551cb98cc50347eb",
+      "construction_sha256": "1ac74bc927024cca2cb86f0a4f7c1a6000705b7bd07b1bb6e7448b71b1d569c5"
+    }
+  ],
+  "protocol_sha256": "1f5fcf1b9a74efa39974c72c7c4bd2f2d58059cd713c27c3940f78cbbe10d49d",
+  "chart_audit_sha256": "f58c94ab974cf4f77babd46636d30d65882a6bd7409350105012c4dd68f92f89",
+  "prediction_sha256": "a2a872bc4fe0a52f7c0ddf586aad1f591b1a9cb5c5dbacaf998a6f67dedb9e12",
+  "RGB_internal_validation_sha256": "76c479ff72fe8cba28724af79b64accc05f68cb4a3e539e8367a5cefed76f2e4",
+  "sensor_read_after_geometry_freeze": true,
+  "all_earlier_development_scores_known": true,
+  "PatchMatch_executed": false
+}

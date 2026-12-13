@@ -1,0 +1,8 @@
+{
+  "method": "roma_multi_denseBA",
+  "triangles": 4762753,
+  "voxel_m": 0.05,
+  "RGB_depth_folder": "project:/experiments/rgb_research_20261124/ray_depth_dense/multi",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "LiDAR_used": false
+}

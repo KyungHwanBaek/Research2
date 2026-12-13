@@ -1,0 +1,8 @@
+{
+  "method": "roma_wide",
+  "triangles": 5939942,
+  "voxel_m": 0.05,
+  "RGB_depth_folder": "project:/experiments/rgb_research_20261124/ray_depth_original/wide",
+  "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+  "LiDAR_used": false
+}

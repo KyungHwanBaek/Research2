@@ -1,0 +1,449 @@
+{
+  "method": "virtual temporal SGM",
+  "candidate_pairs": 86,
+  "processed_hemispheres": 159,
+  "views_with_depth": 88,
+  "views": [
+    {
+      "view": 0,
+      "pixels": 13393,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 2,
+      "pixels": 25446,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 4,
+      "pixels": 23433,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 6,
+      "pixels": 15756,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 8,
+      "pixels": 19789,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 10,
+      "pixels": 9864,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 12,
+      "pixels": 4350,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 14,
+      "pixels": 1556,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 16,
+      "pixels": 3642,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 18,
+      "pixels": 21957,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 20,
+      "pixels": 25223,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 22,
+      "pixels": 12811,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 24,
+      "pixels": 26265,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 26,
+      "pixels": 33155,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 28,
+      "pixels": 32078,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 30,
+      "pixels": 22040,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 32,
+      "pixels": 2177,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 34,
+      "pixels": 1381,
+      "pair_hemispheres": 1
+    },
+    {
+      "view": 36,
+      "pixels": 13683,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 38,
+      "pixels": 21689,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 40,
+      "pixels": 16009,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 42,
+      "pixels": 18505,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 44,
+      "pixels": 21706,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 46,
+      "pixels": 20648,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 48,
+      "pixels": 22071,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 50,
+      "pixels": 17081,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 52,
+      "pixels": 26255,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 54,
+      "pixels": 38011,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 56,
+      "pixels": 21960,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 58,
+      "pixels": 8774,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 60,
+      "pixels": 20941,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 62,
+      "pixels": 22587,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 64,
+      "pixels": 21796,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 66,
+      "pixels": 24758,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 68,
+      "pixels": 17115,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 70,
+      "pixels": 18026,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 72,
+      "pixels": 22812,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 74,
+      "pixels": 27098,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 76,
+      "pixels": 20425,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 78,
+      "pixels": 18211,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 80,
+      "pixels": 29537,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 82,
+      "pixels": 47906,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 84,
+      "pixels": 45950,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 86,
+      "pixels": 24645,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 1,
+      "pixels": 13205,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 3,
+      "pixels": 24175,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 5,
+      "pixels": 21308,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 7,
+      "pixels": 15336,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 9,
+      "pixels": 19189,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 11,
+      "pixels": 8843,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 13,
+      "pixels": 4299,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 15,
+      "pixels": 3093,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 17,
+      "pixels": 5788,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 19,
+      "pixels": 22817,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 21,
+      "pixels": 29554,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 23,
+      "pixels": 17774,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 25,
+      "pixels": 24980,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 27,
+      "pixels": 32991,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 29,
+      "pixels": 33853,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 31,
+      "pixels": 23114,
+      "pair_hemispheres": 3
+    },
+    {
+      "view": 33,
+      "pixels": 1799,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 35,
+      "pixels": 899,
+      "pair_hemispheres": 1
+    },
+    {
+      "view": 37,
+      "pixels": 13492,
+      "pair_hemispheres": 2
+    },
+    {
+      "view": 39,
+      "pixels": 23688,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 41,
+      "pixels": 18295,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 43,
+      "pixels": 16080,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 45,
+      "pixels": 21497,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 47,
+      "pixels": 25001,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 49,
+      "pixels": 22306,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 51,
+      "pixels": 17031,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 53,
+      "pixels": 24281,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 55,
+      "pixels": 32985,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 57,
+      "pixels": 22789,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 59,
+      "pixels": 16086,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 61,
+      "pixels": 27659,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 63,
+      "pixels": 29117,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 65,
+      "pixels": 25427,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 67,
+      "pixels": 24090,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 69,
+      "pixels": 16670,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 71,
+      "pixels": 17308,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 73,
+      "pixels": 23203,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 75,
+      "pixels": 33310,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 77,
+      "pixels": 30786,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 79,
+      "pixels": 20869,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 81,
+      "pixels": 32332,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 83,
+      "pixels": 46670,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 85,
+      "pixels": 44654,
+      "pair_hemispheres": 4
+    },
+    {
+      "view": 87,
+      "pixels": 17904,
+      "pair_hemispheres": 2
+    }
+  ],
+  "LiDAR_used": false
+}

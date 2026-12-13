@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-24T01:14:38Z",
+  "models": [
+    {
+      "method": "mvs_baseline",
+      "mesh": "project:/experiments/rgb_research_20261124/models/mvs_baseline/surface.ply",
+      "sha256": "b9ab153a768a874f7e6adf23c038ea14946fbd31d43dd1afe8de59637fb69b11",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "previous_best",
+      "mesh": "project:/experiments/rgb_research_20261124/models/previous_best/surface.ply",
+      "sha256": "b57f0f839f892213e88af1e9742a8ce2c401cc12963be6542f3c504b1632508f",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "roma_denseBA_graphcut",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_denseBA_graphcut/surface.ply",
+      "sha256": "467c6ad39df033db6df7395ac5e94ce9d1b7163241a76654df189f61033cd270",
+      "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+      "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f"
+    },
+    {
+      "method": "roma_multi",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_multi/surface.ply",
+      "sha256": "7256445f61d478784154095362044caf77c6ceb07cc70d6eca5b043752c3d4fc",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "roma_multi_denseBA",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_multi_denseBA/surface.ply",
+      "sha256": "23a225b1eeecbc6824e06c3dccf0b7bc493cfe230b298393fad0bd723268e1b1",
+      "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+      "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f"
+    },
+    {
+      "method": "roma_multi_selfcal",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_multi_selfcal/surface.ply",
+      "sha256": "84e8ef18b171f5dc7443a70102ab0296425efa5925962173a996476c38b7f962",
+      "camera": "project:/experiments/rgb_research_20261124/selfcal_focal/cameras.npz",
+      "camera_sha256": "6c305c0b8e1661bdbce467fce159a42b7ff96e80d7c4e89e42b35fc656e6d0e6"
+    },
+    {
+      "method": "roma_stereo",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_stereo/surface.ply",
+      "sha256": "fba0b5e0e1300e945cc38422281ce726790572eeb6533f545a21312a76ab8671",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "roma_wide",
+      "mesh": "project:/experiments/rgb_research_20261124/models/roma_wide/surface.ply",
+      "sha256": "0fc3e6a12a34dbba014026e35572ea259deb8f0ef291350a86039733ff6ec0c8",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "selfcal_focal",
+      "mesh": "project:/experiments/rgb_research_20261124/models/selfcal_focal/surface.ply",
+      "sha256": "ea6ab287280276962f93fe43ca8875189f40c8e79b237235269f5e233b6393a7",
+      "camera": "project:/experiments/rgb_research_20261124/selfcal_focal/cameras.npz",
+      "camera_sha256": "6c305c0b8e1661bdbce467fce159a42b7ff96e80d7c4e89e42b35fc656e6d0e6"
+    },
+    {
+      "method": "stair_prior",
+      "mesh": "project:/experiments/rgb_research_20261124/models/stair_prior/surface.ply",
+      "sha256": "42205a1d0791e4deca94bbed8b4106d2e62d42b52b7ce61d564a6e6dec8e965e",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    },
+    {
+      "method": "stair_structural",
+      "mesh": "project:/experiments/rgb_research_20261124/models/stair_structural/surface.ply",
+      "sha256": "11af20335ec8334980dbdb3ea9d4ad72fc3bad69d72ecf2f7b1998237647bd8e",
+      "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz",
+      "camera_sha256": "732f0906fae6ca88411d54ce1babe97dd4d1b10bd51d76d3bd3eca180f052e86"
+    }
+  ],
+  "protocol_sha256": "f28e1ba797755197ad0aac88b8e5188c48f8d383a8e592381524c763bfc87e4b"
+}

@@ -1,0 +1,10 @@
+{
+  "hypothesis": "Known stereo baseline can improve metric geometry even when RGB reprojection error increases. Compare fixed rig and free poses with identical registered photos, intrinsics, MVS parameters.",
+  "registered_photos": 90,
+  "photo_sets_identical": true,
+  "fixed_rig_reprojection_px": 1.4510401209014752,
+  "free_reprojection_px": 1.2149910775168624,
+  "LiDAR_accessed": false,
+  "free_pose_outcome": "Rejected before LiDAR access: physically inconsistent stereo rotation and baseline. Dense reconstruction stopped.",
+  "controlled_surface_comparison_completed": false
+}

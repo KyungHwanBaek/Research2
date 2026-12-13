@@ -1,0 +1,11 @@
+{
+  "method": "rgb_measured_plus_map_t48_left44",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "views": 44,
+  "depth_source": "rgb_measured_plus_map",
+  "voxel_m": 0.06,
+  "truncation_m": 0.48,
+  "triangles": 8606537,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:50:43Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/recovered90/surface.ply",
+  "sha256": "2651a1266bbac928863cacee7ecf22a5adce6d162ca3eae4fa334bf035f7a53d",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/pose_recovery/cameras.npz",
+  "camera_sha256": "7c5366b425436509252135837cea5cecf9111a93d28d41f359247786d7f19b34",
+  "method": "recovered90"
+}

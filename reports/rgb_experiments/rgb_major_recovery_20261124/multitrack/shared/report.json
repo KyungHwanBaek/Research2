@@ -1,0 +1,22 @@
+{
+  "mode": "shared",
+  "removed_independent2view_points": 34886,
+  "added_multiview_points": 9886,
+  "median_track_length": 4.0,
+  "metric_rescale_from_RGB_stereo": 0.9992051165896618,
+  "RGB_track_diagnostic_before": {
+    "tracks": 2635,
+    "median_px": 1.374028798753212,
+    "p90_px": 3.8641335686479135,
+    "mean_clipped20_px": 2.101083604025038,
+    "fraction_below2px": 0.6637571157495256
+  },
+  "RGB_track_diagnostic_after": {
+    "tracks": 2634,
+    "median_px": 1.3872569638523298,
+    "p90_px": 3.958329980791928,
+    "mean_clipped20_px": 2.1081213681183595,
+    "fraction_below2px": 0.6602126044039484
+  },
+  "LiDAR_used": false
+}

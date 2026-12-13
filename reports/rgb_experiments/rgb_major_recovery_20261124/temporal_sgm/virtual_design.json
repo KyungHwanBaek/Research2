@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T10:43:35Z",
+  "inputs": "All88RGB considered. Adjacent same-eye temporal pairs,86candidates;RGB denseBA camera poses and calibration-derived metric scale.",
+  "rectification": "stereoRectify rotations only;rotate vertical baseline tohorizontal. Two180deg baseline-axis orientations cover both image hemispheres. Common finite normalized-ray5..95percentile bounds plus10percent margin.",
+  "SGM": "960px,CLAHE1.5,block5,256or512disparities,LR1.5px. Disparity padding prevents artificial left-image exclusion by maximumdisparity.",
+  "triangulation": "Explicit Z=-fx*Tx/disparity;invertrectification intoRGB world. Positive1..60m depth inboth cameras,min1deg ray angle.",
+  "fusion": "Per-view384pixel zbuffer,median acrosspairs,support1and2 graphcut6cm. NoLiDAR input."
+}

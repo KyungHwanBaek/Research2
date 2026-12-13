@@ -1,0 +1,10 @@
+{
+  "measured": {
+    "observations": 473790,
+    "cells_with_2_timestamps": 27371
+  },
+  "prior": {
+    "observations": 879074,
+    "cells_with_2_timestamps": 80203
+  }
+}

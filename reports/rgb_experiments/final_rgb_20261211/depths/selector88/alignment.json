@@ -1,0 +1,448 @@
+{
+  "method": "selector88",
+  "RGB_views": 88,
+  "LiDAR_used": false,
+  "criterion": "Use new prediction only where>=6 nearby held-out SfM anchors show median advantage>10cm and baseline error>20cm. Compare un-injected pointID20% using sparse-conditioned GP; known historical cameras still shared. This is development selection, not a blind test.",
+  "rows": [
+    {
+      "view": 0,
+      "selected_new_pixels": 2810,
+      "RGB_holdout_comparison_anchors": 582
+    },
+    {
+      "view": 1,
+      "selected_new_pixels": 344,
+      "RGB_holdout_comparison_anchors": 457
+    },
+    {
+      "view": 2,
+      "selected_new_pixels": 3690,
+      "RGB_holdout_comparison_anchors": 759
+    },
+    {
+      "view": 3,
+      "selected_new_pixels": 758,
+      "RGB_holdout_comparison_anchors": 632
+    },
+    {
+      "view": 4,
+      "selected_new_pixels": 4784,
+      "RGB_holdout_comparison_anchors": 651
+    },
+    {
+      "view": 5,
+      "selected_new_pixels": 2074,
+      "RGB_holdout_comparison_anchors": 597
+    },
+    {
+      "view": 6,
+      "selected_new_pixels": 1725,
+      "RGB_holdout_comparison_anchors": 204
+    },
+    {
+      "view": 7,
+      "selected_new_pixels": 251,
+      "RGB_holdout_comparison_anchors": 186
+    },
+    {
+      "view": 8,
+      "selected_new_pixels": 1158,
+      "RGB_holdout_comparison_anchors": 167
+    },
+    {
+      "view": 9,
+      "selected_new_pixels": 610,
+      "RGB_holdout_comparison_anchors": 161
+    },
+    {
+      "view": 10,
+      "selected_new_pixels": 5817,
+      "RGB_holdout_comparison_anchors": 79
+    },
+    {
+      "view": 11,
+      "selected_new_pixels": 8605,
+      "RGB_holdout_comparison_anchors": 62
+    },
+    {
+      "view": 12,
+      "selected_new_pixels": 1456,
+      "RGB_holdout_comparison_anchors": 50
+    },
+    {
+      "view": 13,
+      "selected_new_pixels": 2407,
+      "RGB_holdout_comparison_anchors": 34
+    },
+    {
+      "view": 14,
+      "selected_new_pixels": 0,
+      "RGB_holdout_comparison_anchors": 50
+    },
+    {
+      "view": 15,
+      "selected_new_pixels": 0,
+      "RGB_holdout_comparison_anchors": 46
+    },
+    {
+      "view": 16,
+      "selected_new_pixels": 6978,
+      "RGB_holdout_comparison_anchors": 118
+    },
+    {
+      "view": 17,
+      "selected_new_pixels": 10448,
+      "RGB_holdout_comparison_anchors": 77
+    },
+    {
+      "view": 18,
+      "selected_new_pixels": 6778,
+      "RGB_holdout_comparison_anchors": 338
+    },
+    {
+      "view": 19,
+      "selected_new_pixels": 10396,
+      "RGB_holdout_comparison_anchors": 176
+    },
+    {
+      "view": 20,
+      "selected_new_pixels": 9078,
+      "RGB_holdout_comparison_anchors": 596
+    },
+    {
+      "view": 21,
+      "selected_new_pixels": 6763,
+      "RGB_holdout_comparison_anchors": 379
+    },
+    {
+      "view": 22,
+      "selected_new_pixels": 9430,
+      "RGB_holdout_comparison_anchors": 686
+    },
+    {
+      "view": 23,
+      "selected_new_pixels": 8378,
+      "RGB_holdout_comparison_anchors": 573
+    },
+    {
+      "view": 24,
+      "selected_new_pixels": 2163,
+      "RGB_holdout_comparison_anchors": 648
+    },
+    {
+      "view": 25,
+      "selected_new_pixels": 10163,
+      "RGB_holdout_comparison_anchors": 380
+    },
+    {
+      "view": 26,
+      "selected_new_pixels": 4475,
+      "RGB_holdout_comparison_anchors": 529
+    },
+    {
+      "view": 27,
+      "selected_new_pixels": 3903,
+      "RGB_holdout_comparison_anchors": 462
+    },
+    {
+      "view": 28,
+      "selected_new_pixels": 9026,
+      "RGB_holdout_comparison_anchors": 421
+    },
+    {
+      "view": 29,
+      "selected_new_pixels": 9033,
+      "RGB_holdout_comparison_anchors": 266
+    },
+    {
+      "view": 30,
+      "selected_new_pixels": 17904,
+      "RGB_holdout_comparison_anchors": 332
+    },
+    {
+      "view": 31,
+      "selected_new_pixels": 18582,
+      "RGB_holdout_comparison_anchors": 204
+    },
+    {
+      "view": 32,
+      "selected_new_pixels": 3972,
+      "RGB_holdout_comparison_anchors": 175
+    },
+    {
+      "view": 33,
+      "selected_new_pixels": 2848,
+      "RGB_holdout_comparison_anchors": 177
+    },
+    {
+      "view": 34,
+      "selected_new_pixels": 1711,
+      "RGB_holdout_comparison_anchors": 80
+    },
+    {
+      "view": 35,
+      "selected_new_pixels": 1213,
+      "RGB_holdout_comparison_anchors": 77
+    },
+    {
+      "view": 36,
+      "selected_new_pixels": 1799,
+      "RGB_holdout_comparison_anchors": 330
+    },
+    {
+      "view": 37,
+      "selected_new_pixels": 993,
+      "RGB_holdout_comparison_anchors": 227
+    },
+    {
+      "view": 38,
+      "selected_new_pixels": 2359,
+      "RGB_holdout_comparison_anchors": 346
+    },
+    {
+      "view": 39,
+      "selected_new_pixels": 1773,
+      "RGB_holdout_comparison_anchors": 295
+    },
+    {
+      "view": 40,
+      "selected_new_pixels": 1301,
+      "RGB_holdout_comparison_anchors": 322
+    },
+    {
+      "view": 41,
+      "selected_new_pixels": 2912,
+      "RGB_holdout_comparison_anchors": 167
+    },
+    {
+      "view": 42,
+      "selected_new_pixels": 687,
+      "RGB_holdout_comparison_anchors": 261
+    },
+    {
+      "view": 43,
+      "selected_new_pixels": 474,
+      "RGB_holdout_comparison_anchors": 167
+    },
+    {
+      "view": 44,
+      "selected_new_pixels": 4577,
+      "RGB_holdout_comparison_anchors": 473
+    },
+    {
+      "view": 45,
+      "selected_new_pixels": 1041,
+      "RGB_holdout_comparison_anchors": 307
+    },
+    {
+      "view": 46,
+      "selected_new_pixels": 2021,
+      "RGB_holdout_comparison_anchors": 528
+    },
+    {
+      "view": 47,
+      "selected_new_pixels": 918,
+      "RGB_holdout_comparison_anchors": 334
+    },
+    {
+      "view": 48,
+      "selected_new_pixels": 855,
+      "RGB_holdout_comparison_anchors": 507
+    },
+    {
+      "view": 49,
+      "selected_new_pixels": 587,
+      "RGB_holdout_comparison_anchors": 374
+    },
+    {
+      "view": 50,
+      "selected_new_pixels": 1278,
+      "RGB_holdout_comparison_anchors": 328
+    },
+    {
+      "view": 51,
+      "selected_new_pixels": 1390,
+      "RGB_holdout_comparison_anchors": 274
+    },
+    {
+      "view": 52,
+      "selected_new_pixels": 132,
+      "RGB_holdout_comparison_anchors": 359
+    },
+    {
+      "view": 53,
+      "selected_new_pixels": 345,
+      "RGB_holdout_comparison_anchors": 219
+    },
+    {
+      "view": 54,
+      "selected_new_pixels": 2343,
+      "RGB_holdout_comparison_anchors": 380
+    },
+    {
+      "view": 55,
+      "selected_new_pixels": 1091,
+      "RGB_holdout_comparison_anchors": 225
+    },
+    {
+      "view": 56,
+      "selected_new_pixels": 4481,
+      "RGB_holdout_comparison_anchors": 413
+    },
+    {
+      "view": 57,
+      "selected_new_pixels": 1579,
+      "RGB_holdout_comparison_anchors": 264
+    },
+    {
+      "view": 58,
+      "selected_new_pixels": 5550,
+      "RGB_holdout_comparison_anchors": 281
+    },
+    {
+      "view": 59,
+      "selected_new_pixels": 3889,
+      "RGB_holdout_comparison_anchors": 209
+    },
+    {
+      "view": 60,
+      "selected_new_pixels": 4196,
+      "RGB_holdout_comparison_anchors": 286
+    },
+    {
+      "view": 61,
+      "selected_new_pixels": 2846,
+      "RGB_holdout_comparison_anchors": 192
+    },
+    {
+      "view": 62,
+      "selected_new_pixels": 4414,
+      "RGB_holdout_comparison_anchors": 312
+    },
+    {
+      "view": 63,
+      "selected_new_pixels": 3351,
+      "RGB_holdout_comparison_anchors": 236
+    },
+    {
+      "view": 64,
+      "selected_new_pixels": 2360,
+      "RGB_holdout_comparison_anchors": 259
+    },
+    {
+      "view": 65,
+      "selected_new_pixels": 1420,
+      "RGB_holdout_comparison_anchors": 201
+    },
+    {
+      "view": 66,
+      "selected_new_pixels": 6080,
+      "RGB_holdout_comparison_anchors": 214
+    },
+    {
+      "view": 67,
+      "selected_new_pixels": 5234,
+      "RGB_holdout_comparison_anchors": 177
+    },
+    {
+      "view": 68,
+      "selected_new_pixels": 7361,
+      "RGB_holdout_comparison_anchors": 89
+    },
+    {
+      "view": 69,
+      "selected_new_pixels": 7727,
+      "RGB_holdout_comparison_anchors": 67
+    },
+    {
+      "view": 70,
+      "selected_new_pixels": 2227,
+      "RGB_holdout_comparison_anchors": 117
+    },
+    {
+      "view": 71,
+      "selected_new_pixels": 1051,
+      "RGB_holdout_comparison_anchors": 76
+    },
+    {
+      "view": 72,
+      "selected_new_pixels": 7506,
+      "RGB_holdout_comparison_anchors": 289
+    },
+    {
+      "view": 73,
+      "selected_new_pixels": 6502,
+      "RGB_holdout_comparison_anchors": 159
+    },
+    {
+      "view": 74,
+      "selected_new_pixels": 6940,
+      "RGB_holdout_comparison_anchors": 484
+    },
+    {
+      "view": 75,
+      "selected_new_pixels": 6980,
+      "RGB_holdout_comparison_anchors": 238
+    },
+    {
+      "view": 76,
+      "selected_new_pixels": 4119,
+      "RGB_holdout_comparison_anchors": 618
+    },
+    {
+      "view": 77,
+      "selected_new_pixels": 6575,
+      "RGB_holdout_comparison_anchors": 383
+    },
+    {
+      "view": 78,
+      "selected_new_pixels": 6072,
+      "RGB_holdout_comparison_anchors": 396
+    },
+    {
+      "view": 79,
+      "selected_new_pixels": 8896,
+      "RGB_holdout_comparison_anchors": 272
+    },
+    {
+      "view": 80,
+      "selected_new_pixels": 11989,
+      "RGB_holdout_comparison_anchors": 563
+    },
+    {
+      "view": 81,
+      "selected_new_pixels": 5777,
+      "RGB_holdout_comparison_anchors": 242
+    },
+    {
+      "view": 82,
+      "selected_new_pixels": 15242,
+      "RGB_holdout_comparison_anchors": 523
+    },
+    {
+      "view": 83,
+      "selected_new_pixels": 11654,
+      "RGB_holdout_comparison_anchors": 331
+    },
+    {
+      "view": 84,
+      "selected_new_pixels": 20244,
+      "RGB_holdout_comparison_anchors": 413
+    },
+    {
+      "view": 85,
+      "selected_new_pixels": 24884,
+      "RGB_holdout_comparison_anchors": 364
+    },
+    {
+      "view": 86,
+      "selected_new_pixels": 15479,
+      "RGB_holdout_comparison_anchors": 227
+    },
+    {
+      "view": 87,
+      "selected_new_pixels": 5151,
+      "RGB_holdout_comparison_anchors": 104
+    }
+  ]
+}

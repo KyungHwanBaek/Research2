@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T06:36:41Z",
+  "hypothesis": "Texture-poor but planar missing floor may be recovered with boundary-RGB plane hypothesis and multi-view NCC, without arbitrary hole capping.",
+  "geometry_inputs": "RGB-only points and cameras; no LiDAR.",
+  "ROI": "Projected internal mesh voids >0.5m2 in local hall x[-16,12],z[0,80]. Floors constrained to local height[-6,6], normal within~26deg of up.",
+  "plane": "RANSAC0.12m,at least30 inliers within1.5m boundary context; grid20cm.",
+  "photo": "5x5 plane-aware patch spans16cm; existing mesh occlusion tolerance25cm. Strict NCC>.7 in3 views and std>4; relaxed NCC>.55 in2 views and std>2. NCC is internal photo evidence not ground-truth accuracy."
+}

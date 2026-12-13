@@ -1,0 +1,131 @@
+{
+  "method": "Learned SfM with fixed physical stereo rig \u2192 OpenMVS 960px",
+  "RGB_images_considered": 96,
+  "registered_RGB_images": 90,
+  "triangles": 384458,
+  "native_scale": 1.0,
+  "stages": [
+    {
+      "stage": "prepare",
+      "exit_code": 0,
+      "seconds": 0.37599802017211914,
+      "command": [
+        "project:/.venv/bin/python",
+        "project:/scripts/rgb_quality_rig_mvs.py",
+        "prepare"
+      ]
+    },
+    {
+      "stage": "import",
+      "exit_code": 0,
+      "seconds": 0.10802102088928223,
+      "command": [
+        "project:/third_party/openmvs/InterfaceCOLMAP",
+        "-i",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/colmap",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene.mvs",
+        "--image-folder",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/colmap/images",
+        "--max-threads",
+        "3"
+      ]
+    },
+    {
+      "stage": "dense",
+      "exit_code": 0,
+      "seconds": 1268.916132926941,
+      "command": [
+        "project:/third_party/openmvs/DensifyPointCloud",
+        "-i",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene.mvs",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_dense.mvs",
+        "-w",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs",
+        "--resolution-level",
+        "0",
+        "--max-resolution",
+        "960",
+        "--min-resolution",
+        "640",
+        "--number-views",
+        "8",
+        "--number-views-fuse",
+        "2",
+        "--iters",
+        "4",
+        "--geometric-iters",
+        "2",
+        "--max-threads",
+        "3",
+        "--estimate-roi",
+        "0",
+        "--crop-to-roi",
+        "0",
+        "--tower-mode",
+        "0"
+      ]
+    },
+    {
+      "stage": "mesh",
+      "exit_code": 0,
+      "seconds": 12.73002290725708,
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_dense.mvs",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_mesh.mvs",
+        "-w",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs",
+        "--max-threads",
+        "3",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ]
+    },
+    {
+      "stage": "refine",
+      "exit_code": 0,
+      "seconds": 66.88184094429016,
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_dense.mvs",
+        "--mesh-file",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_mesh.ply",
+        "-o",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs/scene_refined.mvs",
+        "-w",
+        "project:/experiments/student_hall_rgb_20261124/learned_rig_mvs",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "20.04",
+        "--max-threads",
+        "3",
+        "--archive-type",
+        "2"
+      ]
+    }
+  ]
+}

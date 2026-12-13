@@ -1,0 +1,258 @@
+{
+  "map": [
+    {
+      "batch": "batch_000",
+      "scale_from_RGB_cameras": 0.9942422476193976,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.049769064334616454,
+      "median_predicted_to_supplied_focal_ratio": 0.6379965673189918
+    },
+    {
+      "batch": "batch_001",
+      "scale_from_RGB_cameras": 0.995205951372235,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.04637740926488443,
+      "median_predicted_to_supplied_focal_ratio": 0.7769925259418761
+    },
+    {
+      "batch": "batch_002",
+      "scale_from_RGB_cameras": 1.0082462989306409,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.05870749057846128,
+      "median_predicted_to_supplied_focal_ratio": 0.8568010679161309
+    },
+    {
+      "batch": "batch_003",
+      "scale_from_RGB_cameras": 0.9821741633224658,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.10181948399153391,
+      "median_predicted_to_supplied_focal_ratio": 0.8734194175114238
+    },
+    {
+      "batch": "batch_004",
+      "scale_from_RGB_cameras": 1.0024700258841452,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.0425049324037428,
+      "median_predicted_to_supplied_focal_ratio": 0.8191832077275361
+    },
+    {
+      "batch": "batch_005",
+      "scale_from_RGB_cameras": 0.9922270645485297,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03654166323552155,
+      "median_predicted_to_supplied_focal_ratio": 0.8472990064236212
+    },
+    {
+      "batch": "batch_006",
+      "scale_from_RGB_cameras": 0.9911190130549704,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.02343200123903372,
+      "median_predicted_to_supplied_focal_ratio": 0.8146943027319486
+    },
+    {
+      "batch": "batch_007",
+      "scale_from_RGB_cameras": 0.9907034258639349,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.14560037013051025,
+      "median_predicted_to_supplied_focal_ratio": 0.8214642899165556
+    },
+    {
+      "batch": "batch_008",
+      "scale_from_RGB_cameras": 1.018215525387513,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.07095885246968171,
+      "median_predicted_to_supplied_focal_ratio": 0.7375316368954544
+    },
+    {
+      "batch": "batch_009",
+      "scale_from_RGB_cameras": 1.0015356375656066,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.044532277334798115,
+      "median_predicted_to_supplied_focal_ratio": 0.6934278278271016
+    },
+    {
+      "batch": "batch_010",
+      "scale_from_RGB_cameras": 1.002977715334004,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.038584756529266837,
+      "median_predicted_to_supplied_focal_ratio": 0.7443419688123313
+    },
+    {
+      "batch": "batch_011",
+      "scale_from_RGB_cameras": 0.9990190862539718,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.01989473098038881,
+      "median_predicted_to_supplied_focal_ratio": 0.70598201736089
+    },
+    {
+      "batch": "batch_012",
+      "scale_from_RGB_cameras": 0.9941989281988528,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.032149063956800686,
+      "median_predicted_to_supplied_focal_ratio": 0.7583663715430989
+    },
+    {
+      "batch": "batch_013",
+      "scale_from_RGB_cameras": 0.9928625636052512,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.02516900763532534,
+      "median_predicted_to_supplied_focal_ratio": 0.8842833503572574
+    },
+    {
+      "batch": "batch_014",
+      "scale_from_RGB_cameras": 1.0102154401578238,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.027552655651454795,
+      "median_predicted_to_supplied_focal_ratio": 0.9381163718481862
+    },
+    {
+      "batch": "batch_015",
+      "scale_from_RGB_cameras": 0.9844744162208554,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.020074582668900255,
+      "median_predicted_to_supplied_focal_ratio": 0.8974675620254707
+    },
+    {
+      "batch": "batch_016",
+      "scale_from_RGB_cameras": 0.9924988574938495,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.044463442895668795,
+      "median_predicted_to_supplied_focal_ratio": 0.7826173140477289
+    },
+    {
+      "batch": "batch_017",
+      "scale_from_RGB_cameras": 1.0022656459107784,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.032555477340632646,
+      "median_predicted_to_supplied_focal_ratio": 0.939018624644886
+    },
+    {
+      "batch": "batch_018",
+      "scale_from_RGB_cameras": 0.9845985361299644,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03838527582220794,
+      "median_predicted_to_supplied_focal_ratio": 0.8880044572483015
+    },
+    {
+      "batch": "batch_019",
+      "scale_from_RGB_cameras": 1.0053026852797418,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.06685709685510577,
+      "median_predicted_to_supplied_focal_ratio": 0.6738269552485127
+    },
+    {
+      "batch": "batch_020",
+      "scale_from_RGB_cameras": 0.9949579215577321,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.04580683666384678,
+      "median_predicted_to_supplied_focal_ratio": 0.8072638277485457
+    }
+  ],
+  "map_research": [
+    {
+      "batch": "batch_000",
+      "scale_from_RGB_cameras": 0.9679294362121894,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03153587753369167,
+      "median_predicted_to_supplied_focal_ratio": 1.10228962939897
+    },
+    {
+      "batch": "batch_001",
+      "scale_from_RGB_cameras": 0.9791662199723828,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.04694926041493696,
+      "median_predicted_to_supplied_focal_ratio": 1.1077836602299156
+    },
+    {
+      "batch": "batch_002",
+      "scale_from_RGB_cameras": 1.0028842357805583,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.07273591685185342,
+      "median_predicted_to_supplied_focal_ratio": 1.1146956551541907
+    },
+    {
+      "batch": "batch_003",
+      "scale_from_RGB_cameras": 0.9947526090912744,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.029388214234355496,
+      "median_predicted_to_supplied_focal_ratio": 1.1064624158776573
+    },
+    {
+      "batch": "batch_004",
+      "scale_from_RGB_cameras": 0.986381303626397,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.04325429582232031,
+      "median_predicted_to_supplied_focal_ratio": 1.1112270908553503
+    },
+    {
+      "batch": "batch_005",
+      "scale_from_RGB_cameras": 0.9674094735934567,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.0606054833809111,
+      "median_predicted_to_supplied_focal_ratio": 1.104257523529911
+    },
+    {
+      "batch": "batch_006",
+      "scale_from_RGB_cameras": 0.9954885286322467,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.053891628931847305,
+      "median_predicted_to_supplied_focal_ratio": 1.1057186049625587
+    },
+    {
+      "batch": "batch_007",
+      "scale_from_RGB_cameras": 1.010184821361784,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.048803175534629435,
+      "median_predicted_to_supplied_focal_ratio": 1.1032606309662336
+    },
+    {
+      "batch": "batch_008",
+      "scale_from_RGB_cameras": 1.000503321815855,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03746648535553448,
+      "median_predicted_to_supplied_focal_ratio": 1.1052204097976845
+    },
+    {
+      "batch": "batch_009",
+      "scale_from_RGB_cameras": 0.999040397034874,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.043071092649187515,
+      "median_predicted_to_supplied_focal_ratio": 1.1035378593476473
+    },
+    {
+      "batch": "batch_010",
+      "scale_from_RGB_cameras": 0.9924682561379232,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.036100747621812826,
+      "median_predicted_to_supplied_focal_ratio": 1.1015182463180548
+    },
+    {
+      "batch": "batch_011",
+      "scale_from_RGB_cameras": 0.9754962891907186,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03502800908404682,
+      "median_predicted_to_supplied_focal_ratio": 1.105924517002444
+    },
+    {
+      "batch": "batch_012",
+      "scale_from_RGB_cameras": 0.96204722328859,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.038064937806056784,
+      "median_predicted_to_supplied_focal_ratio": 1.1165377481634575
+    },
+    {
+      "batch": "batch_013",
+      "scale_from_RGB_cameras": 0.9303292003494024,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03823942358116296,
+      "median_predicted_to_supplied_focal_ratio": 1.1213607218705286
+    },
+    {
+      "batch": "batch_014",
+      "scale_from_RGB_cameras": 0.9373592118044521,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.05243884456658973,
+      "median_predicted_to_supplied_focal_ratio": 1.1193088980445016
+    },
+    {
+      "batch": "batch_015",
+      "scale_from_RGB_cameras": 0.9552112868376733,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.03930543945388707,
+      "median_predicted_to_supplied_focal_ratio": 1.1176123539841316
+    },
+    {
+      "batch": "batch_016",
+      "scale_from_RGB_cameras": 0.9714576153668661,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.040789802425667564,
+      "median_predicted_to_supplied_focal_ratio": 1.1152391612379466
+    },
+    {
+      "batch": "batch_017",
+      "scale_from_RGB_cameras": 0.9581370426794424,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.07891330760202377,
+      "median_predicted_to_supplied_focal_ratio": 1.1185889553834898
+    },
+    {
+      "batch": "batch_018",
+      "scale_from_RGB_cameras": 0.9469666556844427,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.0545993762919134,
+      "median_predicted_to_supplied_focal_ratio": 1.115703452887171
+    },
+    {
+      "batch": "batch_019",
+      "scale_from_RGB_cameras": 0.982697561518896,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.06550641222840592,
+      "median_predicted_to_supplied_focal_ratio": 1.1111991626646178
+    },
+    {
+      "batch": "batch_020",
+      "scale_from_RGB_cameras": 0.9533960626161027,
+      "median_camera_center_deviation_after_gauge_alignment_m": 0.07960907071095408,
+      "median_predicted_to_supplied_focal_ratio": 1.1226823936527097
+    }
+  ]
+}

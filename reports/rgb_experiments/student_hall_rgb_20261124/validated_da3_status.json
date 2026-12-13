@@ -1,0 +1,40 @@
+[
+  {
+    "stage": [
+      "scripts/rgb_quality_inference.py",
+      "da3"
+    ],
+    "exit_code": 0,
+    "seconds": 138.1368589401245
+  },
+  {
+    "stage": [
+      "scripts/rgb_quality_geometry.py",
+      "aggregate",
+      "--method",
+      "da3_learned_rig"
+    ],
+    "exit_code": 0,
+    "seconds": 9.958938121795654
+  },
+  {
+    "stage": [
+      "scripts/rgb_quality_geometry.py",
+      "fuse",
+      "--method",
+      "da3_learned_rig"
+    ],
+    "exit_code": 0,
+    "seconds": 15.089873790740967
+  },
+  {
+    "stage": [
+      "scripts/rgb_quality_deliver.py",
+      "preview",
+      "--method",
+      "da3_learned_rig"
+    ],
+    "exit_code": 0,
+    "seconds": 28.735336303710938
+  }
+]

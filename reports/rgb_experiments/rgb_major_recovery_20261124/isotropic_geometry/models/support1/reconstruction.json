@@ -1,0 +1,79 @@
+{
+  "method": "support1",
+  "config": {
+    "support": 1,
+    "voxel": 0.06,
+    "free": 1,
+    "holes": 10,
+    "refine": true,
+    "label": "다른 view 지지 조건 완화"
+  },
+  "camera": "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/dense_bundle/cameras.npz",
+  "RGB_points": 561654,
+  "triangles": 666228,
+  "commands": [
+    {
+      "stage": "mesh",
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/dense_graphcut/scene.mvs",
+        "-p",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/points_s1_v0.06.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/support1/mesh.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/support1",
+        "--max-threads",
+        "3",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ],
+      "exit": 0,
+      "seconds": 65.96752595901489
+    },
+    {
+      "stage": "refine",
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/dense_graphcut/scene.mvs",
+        "--mesh-file",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/support1/mesh.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/support1/refined.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/isotropic_geometry/support1",
+        "--max-threads",
+        "3",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ],
+      "exit": 0,
+      "seconds": 137.9552149772644
+    }
+  ],
+  "LiDAR_used": false
+}

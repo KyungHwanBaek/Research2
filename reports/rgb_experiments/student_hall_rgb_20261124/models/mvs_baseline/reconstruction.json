@@ -1,0 +1,5 @@
+{
+  "method": "mvs_baseline",
+  "input_RGB_images": 88,
+  "source": "Existing independent RGB-only OpenMVS full88; already metric from stereo baseline."
+}

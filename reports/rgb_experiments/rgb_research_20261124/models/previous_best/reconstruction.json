@@ -1,0 +1,1 @@
+{"method": "previous_best", "camera": "project:/experiments/student_hall_rgb_20261124/cameras.npz", "source": "project:/experiments/student_hall_rgb_20261124/models/rgb_graphcut", "LiDAR_used": false}

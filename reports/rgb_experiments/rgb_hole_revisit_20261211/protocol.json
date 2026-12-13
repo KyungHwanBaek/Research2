@@ -1,0 +1,17 @@
+{
+  "date_KST": "2026-12-11",
+  "objective": "Revisit large actual voids, distinguish photo coverage from geometry failure; try boundary-constrained height-field completion and additional RGB views.",
+  "inputs": "RGB-only metric camera, RGB triangulated measured points, selected RGB mesh, pretrained RGB depth prior.",
+  "novel_relative_to_previous_trials": "Not independent plane insertion or TSDF parameter sweep: infer curved height patches from closed hole boundaries using harmonic/biharmonic surface interpolation, optionally screened by RGB neural prior; spatial RGB-only hide-and-recover validation.",
+  "controls": [
+    "harmonic",
+    "biharmonic",
+    "screened_biharmonic"
+  ],
+  "known_limit": "Height field cannot represent arbitrary vertical/multilayer structure. Completed hidden surface is an inference, not a direct observation.",
+  "evaluation": "All earlier development scene scores known. Freeze full new patches before reading sensor references. Report local hole effects and whole-scene effects separately.",
+  "LiDAR_for_construction_or_tuning": false,
+  "PatchMatch_or_DensifyPointCloud": false,
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19"
+}

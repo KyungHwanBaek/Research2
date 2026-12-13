@@ -1,0 +1,251 @@
+{
+  "method": "dense_native_joint",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "source": "dense_native",
+  "points": 1605844,
+  "added_points": 1049648,
+  "triangles": 1280235,
+  "LiDAR_used": false,
+  "per_view": [
+    {
+      "view": 0,
+      "added": 1777
+    },
+    {
+      "view": 2,
+      "added": 1613
+    },
+    {
+      "view": 4,
+      "added": 1187
+    },
+    {
+      "view": 6,
+      "added": 21757
+    },
+    {
+      "view": 8,
+      "added": 22856
+    },
+    {
+      "view": 10,
+      "added": 49391
+    },
+    {
+      "view": 12,
+      "added": 22873
+    },
+    {
+      "view": 14,
+      "added": 14979
+    },
+    {
+      "view": 16,
+      "added": 23030
+    },
+    {
+      "view": 18,
+      "added": 27936
+    },
+    {
+      "view": 20,
+      "added": 27855
+    },
+    {
+      "view": 22,
+      "added": 25697
+    },
+    {
+      "view": 24,
+      "added": 38910
+    },
+    {
+      "view": 26,
+      "added": 39069
+    },
+    {
+      "view": 28,
+      "added": 30084
+    },
+    {
+      "view": 30,
+      "added": 31582
+    },
+    {
+      "view": 32,
+      "added": 22195
+    },
+    {
+      "view": 34,
+      "added": 13620
+    },
+    {
+      "view": 36,
+      "added": 7176
+    },
+    {
+      "view": 38,
+      "added": 8372
+    },
+    {
+      "view": 40,
+      "added": 14438
+    },
+    {
+      "view": 42,
+      "added": 13470
+    },
+    {
+      "view": 44,
+      "added": 19523
+    },
+    {
+      "view": 46,
+      "added": 22613
+    },
+    {
+      "view": 48,
+      "added": 22608
+    },
+    {
+      "view": 50,
+      "added": 22681
+    },
+    {
+      "view": 52,
+      "added": 25061
+    },
+    {
+      "view": 54,
+      "added": 23144
+    },
+    {
+      "view": 56,
+      "added": 25063
+    },
+    {
+      "view": 58,
+      "added": 17965
+    },
+    {
+      "view": 60,
+      "added": 19413
+    },
+    {
+      "view": 62,
+      "added": 21503
+    },
+    {
+      "view": 64,
+      "added": 20447
+    },
+    {
+      "view": 66,
+      "added": 19707
+    },
+    {
+      "view": 68,
+      "added": 28327
+    },
+    {
+      "view": 70,
+      "added": 31852
+    },
+    {
+      "view": 72,
+      "added": 42774
+    },
+    {
+      "view": 74,
+      "added": 42492
+    },
+    {
+      "view": 76,
+      "added": 33949
+    },
+    {
+      "view": 78,
+      "added": 29852
+    },
+    {
+      "view": 80,
+      "added": 41790
+    },
+    {
+      "view": 82,
+      "added": 35407
+    },
+    {
+      "view": 84,
+      "added": 26537
+    },
+    {
+      "view": 86,
+      "added": 17073
+    }
+  ],
+  "stages": [
+    {
+      "stage": "mesh",
+      "exit": 0,
+      "seconds": 102.5167167186737,
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native/scene.mvs",
+        "-p",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint/points.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint/mesh.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint",
+        "--max-threads",
+        "2",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ]
+    },
+    {
+      "stage": "refine",
+      "exit": 0,
+      "seconds": 107.09345006942749,
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native/scene.mvs",
+        "--mesh-file",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint/mesh.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint/refined.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/dense_native_joint",
+        "--max-threads",
+        "2",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-24T07:22:53Z",
+  "hypothesis": "Self-calibration reduces RGB pixel residual but may change metric depths because stereo rotation and focal are ill-conditioned with short13cm baseline. Restore physically measured RGB factory K and stereoR/T, fixed during multitrack BA.",
+  "branches": [
+    "same960MVS as dense960/track_fixed/shared",
+    "unchanged RoMa correspondences re-triangulated with factory cameras then support1 visibility graphcut"
+  ],
+  "gauge": "Known13.213cm RGB stereo baseline. No targetLiDAR fit,point gating,scale fitting or poseICP.",
+  "limitations": "Exploratory development; camera/track combinations differ from historical baseline. No claim of isolated factorycalibration effect in graphcut branch."
+}

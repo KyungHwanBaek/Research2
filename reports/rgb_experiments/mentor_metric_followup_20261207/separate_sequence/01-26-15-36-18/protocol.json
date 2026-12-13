@@ -1,0 +1,15 @@
+{
+  "sequence": "01-26-15-36-18",
+  "frames": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "selection": "Uniform endpoints/interior chosen before sensor evaluation, no fitting to this sequence",
+  "scope": "Per-capture metric stereo depth only. Same collection and adjacent area; not an independently verified global3D reconstruction.",
+  "global_trajectory_provided": false,
+  "LiDAR_used_in_inference": false
+}

@@ -1,0 +1,451 @@
+{
+  "method": "RGB_cue_free",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "posthoc_depth_scale_fit": false,
+  "network_depth_input": "RGB multi-ray measured pixels only",
+  "measured_RGB_depth_fixed": false,
+  "measured_mask_semantics": "Only fallback pixels retain measured status; all valid neural outputs kept",
+  "rows": [
+    {
+      "view": 0,
+      "fallback_pixels": 82350,
+      "softened_measured_pixels": 16273
+    },
+    {
+      "view": 1,
+      "fallback_pixels": 86991,
+      "softened_measured_pixels": 14894
+    },
+    {
+      "view": 2,
+      "fallback_pixels": 70878,
+      "softened_measured_pixels": 23524
+    },
+    {
+      "view": 3,
+      "fallback_pixels": 75059,
+      "softened_measured_pixels": 18795
+    },
+    {
+      "view": 4,
+      "fallback_pixels": 57569,
+      "softened_measured_pixels": 29709
+    },
+    {
+      "view": 5,
+      "fallback_pixels": 61387,
+      "softened_measured_pixels": 18291
+    },
+    {
+      "view": 6,
+      "fallback_pixels": 33951,
+      "softened_measured_pixels": 20810
+    },
+    {
+      "view": 7,
+      "fallback_pixels": 37584,
+      "softened_measured_pixels": 14109
+    },
+    {
+      "view": 8,
+      "fallback_pixels": 40733,
+      "softened_measured_pixels": 17632
+    },
+    {
+      "view": 9,
+      "fallback_pixels": 44877,
+      "softened_measured_pixels": 16739
+    },
+    {
+      "view": 10,
+      "fallback_pixels": 1530,
+      "softened_measured_pixels": 27388
+    },
+    {
+      "view": 11,
+      "fallback_pixels": 2994,
+      "softened_measured_pixels": 16323
+    },
+    {
+      "view": 12,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 14342
+    },
+    {
+      "view": 13,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 12659
+    },
+    {
+      "view": 14,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 27850
+    },
+    {
+      "view": 15,
+      "fallback_pixels": 206,
+      "softened_measured_pixels": 27742
+    },
+    {
+      "view": 16,
+      "fallback_pixels": 36526,
+      "softened_measured_pixels": 4687
+    },
+    {
+      "view": 17,
+      "fallback_pixels": 39656,
+      "softened_measured_pixels": 4363
+    },
+    {
+      "view": 18,
+      "fallback_pixels": 46186,
+      "softened_measured_pixels": 13088
+    },
+    {
+      "view": 19,
+      "fallback_pixels": 53993,
+      "softened_measured_pixels": 10588
+    },
+    {
+      "view": 20,
+      "fallback_pixels": 24720,
+      "softened_measured_pixels": 31091
+    },
+    {
+      "view": 21,
+      "fallback_pixels": 30845,
+      "softened_measured_pixels": 25184
+    },
+    {
+      "view": 22,
+      "fallback_pixels": 15157,
+      "softened_measured_pixels": 33782
+    },
+    {
+      "view": 23,
+      "fallback_pixels": 19651,
+      "softened_measured_pixels": 30126
+    },
+    {
+      "view": 24,
+      "fallback_pixels": 13509,
+      "softened_measured_pixels": 31998
+    },
+    {
+      "view": 25,
+      "fallback_pixels": 14552,
+      "softened_measured_pixels": 27027
+    },
+    {
+      "view": 26,
+      "fallback_pixels": 5003,
+      "softened_measured_pixels": 41185
+    },
+    {
+      "view": 27,
+      "fallback_pixels": 6493,
+      "softened_measured_pixels": 35727
+    },
+    {
+      "view": 28,
+      "fallback_pixels": 96,
+      "softened_measured_pixels": 49167
+    },
+    {
+      "view": 29,
+      "fallback_pixels": 66,
+      "softened_measured_pixels": 37013
+    },
+    {
+      "view": 30,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 40200
+    },
+    {
+      "view": 31,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 36232
+    },
+    {
+      "view": 32,
+      "fallback_pixels": 2174,
+      "softened_measured_pixels": 34324
+    },
+    {
+      "view": 33,
+      "fallback_pixels": 3018,
+      "softened_measured_pixels": 30542
+    },
+    {
+      "view": 34,
+      "fallback_pixels": 1816,
+      "softened_measured_pixels": 1367
+    },
+    {
+      "view": 35,
+      "fallback_pixels": 2091,
+      "softened_measured_pixels": 1351
+    },
+    {
+      "view": 36,
+      "fallback_pixels": 46742,
+      "softened_measured_pixels": 3749
+    },
+    {
+      "view": 37,
+      "fallback_pixels": 50172,
+      "softened_measured_pixels": 2718
+    },
+    {
+      "view": 38,
+      "fallback_pixels": 41456,
+      "softened_measured_pixels": 8738
+    },
+    {
+      "view": 39,
+      "fallback_pixels": 45886,
+      "softened_measured_pixels": 8878
+    },
+    {
+      "view": 40,
+      "fallback_pixels": 35707,
+      "softened_measured_pixels": 24449
+    },
+    {
+      "view": 41,
+      "fallback_pixels": 39609,
+      "softened_measured_pixels": 23188
+    },
+    {
+      "view": 42,
+      "fallback_pixels": 37063,
+      "softened_measured_pixels": 14750
+    },
+    {
+      "view": 43,
+      "fallback_pixels": 39733,
+      "softened_measured_pixels": 15314
+    },
+    {
+      "view": 44,
+      "fallback_pixels": 33726,
+      "softened_measured_pixels": 33564
+    },
+    {
+      "view": 45,
+      "fallback_pixels": 38048,
+      "softened_measured_pixels": 35119
+    },
+    {
+      "view": 46,
+      "fallback_pixels": 26576,
+      "softened_measured_pixels": 31986
+    },
+    {
+      "view": 47,
+      "fallback_pixels": 30378,
+      "softened_measured_pixels": 36366
+    },
+    {
+      "view": 48,
+      "fallback_pixels": 28833,
+      "softened_measured_pixels": 28503
+    },
+    {
+      "view": 49,
+      "fallback_pixels": 29960,
+      "softened_measured_pixels": 32601
+    },
+    {
+      "view": 50,
+      "fallback_pixels": 29869,
+      "softened_measured_pixels": 25634
+    },
+    {
+      "view": 51,
+      "fallback_pixels": 31892,
+      "softened_measured_pixels": 25057
+    },
+    {
+      "view": 52,
+      "fallback_pixels": 45267,
+      "softened_measured_pixels": 21795
+    },
+    {
+      "view": 53,
+      "fallback_pixels": 50523,
+      "softened_measured_pixels": 23564
+    },
+    {
+      "view": 54,
+      "fallback_pixels": 55534,
+      "softened_measured_pixels": 24168
+    },
+    {
+      "view": 55,
+      "fallback_pixels": 58749,
+      "softened_measured_pixels": 24279
+    },
+    {
+      "view": 56,
+      "fallback_pixels": 59419,
+      "softened_measured_pixels": 27233
+    },
+    {
+      "view": 57,
+      "fallback_pixels": 62083,
+      "softened_measured_pixels": 28857
+    },
+    {
+      "view": 58,
+      "fallback_pixels": 29734,
+      "softened_measured_pixels": 24778
+    },
+    {
+      "view": 59,
+      "fallback_pixels": 32740,
+      "softened_measured_pixels": 25511
+    },
+    {
+      "view": 60,
+      "fallback_pixels": 58292,
+      "softened_measured_pixels": 35534
+    },
+    {
+      "view": 61,
+      "fallback_pixels": 61601,
+      "softened_measured_pixels": 36423
+    },
+    {
+      "view": 62,
+      "fallback_pixels": 61528,
+      "softened_measured_pixels": 33656
+    },
+    {
+      "view": 63,
+      "fallback_pixels": 63881,
+      "softened_measured_pixels": 35372
+    },
+    {
+      "view": 64,
+      "fallback_pixels": 34156,
+      "softened_measured_pixels": 35778
+    },
+    {
+      "view": 65,
+      "fallback_pixels": 37685,
+      "softened_measured_pixels": 39611
+    },
+    {
+      "view": 66,
+      "fallback_pixels": 30645,
+      "softened_measured_pixels": 25965
+    },
+    {
+      "view": 67,
+      "fallback_pixels": 32453,
+      "softened_measured_pixels": 33700
+    },
+    {
+      "view": 68,
+      "fallback_pixels": 64318,
+      "softened_measured_pixels": 20985
+    },
+    {
+      "view": 69,
+      "fallback_pixels": 66990,
+      "softened_measured_pixels": 17522
+    },
+    {
+      "view": 70,
+      "fallback_pixels": 69214,
+      "softened_measured_pixels": 16977
+    },
+    {
+      "view": 71,
+      "fallback_pixels": 73916,
+      "softened_measured_pixels": 17534
+    },
+    {
+      "view": 72,
+      "fallback_pixels": 58741,
+      "softened_measured_pixels": 22932
+    },
+    {
+      "view": 73,
+      "fallback_pixels": 63681,
+      "softened_measured_pixels": 22210
+    },
+    {
+      "view": 74,
+      "fallback_pixels": 46697,
+      "softened_measured_pixels": 35354
+    },
+    {
+      "view": 75,
+      "fallback_pixels": 54681,
+      "softened_measured_pixels": 36803
+    },
+    {
+      "view": 76,
+      "fallback_pixels": 688,
+      "softened_measured_pixels": 43731
+    },
+    {
+      "view": 77,
+      "fallback_pixels": 3450,
+      "softened_measured_pixels": 44033
+    },
+    {
+      "view": 78,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 43786
+    },
+    {
+      "view": 79,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 41143
+    },
+    {
+      "view": 80,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 55749
+    },
+    {
+      "view": 81,
+      "fallback_pixels": 1947,
+      "softened_measured_pixels": 55628
+    },
+    {
+      "view": 82,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 73709
+    },
+    {
+      "view": 83,
+      "fallback_pixels": 3,
+      "softened_measured_pixels": 73110
+    },
+    {
+      "view": 84,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 90451
+    },
+    {
+      "view": 85,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 87946
+    },
+    {
+      "view": 86,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 47051
+    },
+    {
+      "view": 87,
+      "fallback_pixels": 0,
+      "softened_measured_pixels": 43312
+    }
+  ]
+}

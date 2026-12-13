@@ -1,0 +1,251 @@
+{
+  "method": "dense960_joint",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "source": "dense960",
+  "points": 1653366,
+  "added_points": 1097170,
+  "triangles": 1260038,
+  "LiDAR_used": false,
+  "per_view": [
+    {
+      "view": 0,
+      "added": 1821
+    },
+    {
+      "view": 2,
+      "added": 2034
+    },
+    {
+      "view": 4,
+      "added": 1519
+    },
+    {
+      "view": 6,
+      "added": 22576
+    },
+    {
+      "view": 8,
+      "added": 22744
+    },
+    {
+      "view": 10,
+      "added": 47073
+    },
+    {
+      "view": 12,
+      "added": 22864
+    },
+    {
+      "view": 14,
+      "added": 11995
+    },
+    {
+      "view": 16,
+      "added": 19149
+    },
+    {
+      "view": 18,
+      "added": 26654
+    },
+    {
+      "view": 20,
+      "added": 28353
+    },
+    {
+      "view": 22,
+      "added": 28162
+    },
+    {
+      "view": 24,
+      "added": 41830
+    },
+    {
+      "view": 26,
+      "added": 44480
+    },
+    {
+      "view": 28,
+      "added": 36017
+    },
+    {
+      "view": 30,
+      "added": 33743
+    },
+    {
+      "view": 32,
+      "added": 21587
+    },
+    {
+      "view": 34,
+      "added": 14070
+    },
+    {
+      "view": 36,
+      "added": 8325
+    },
+    {
+      "view": 38,
+      "added": 9547
+    },
+    {
+      "view": 40,
+      "added": 16384
+    },
+    {
+      "view": 42,
+      "added": 15836
+    },
+    {
+      "view": 44,
+      "added": 23343
+    },
+    {
+      "view": 46,
+      "added": 27423
+    },
+    {
+      "view": 48,
+      "added": 27236
+    },
+    {
+      "view": 50,
+      "added": 26539
+    },
+    {
+      "view": 52,
+      "added": 29545
+    },
+    {
+      "view": 54,
+      "added": 27344
+    },
+    {
+      "view": 56,
+      "added": 28136
+    },
+    {
+      "view": 58,
+      "added": 21116
+    },
+    {
+      "view": 60,
+      "added": 23235
+    },
+    {
+      "view": 62,
+      "added": 23588
+    },
+    {
+      "view": 64,
+      "added": 22915
+    },
+    {
+      "view": 66,
+      "added": 21834
+    },
+    {
+      "view": 68,
+      "added": 27819
+    },
+    {
+      "view": 70,
+      "added": 30725
+    },
+    {
+      "view": 72,
+      "added": 43520
+    },
+    {
+      "view": 74,
+      "added": 44273
+    },
+    {
+      "view": 76,
+      "added": 32196
+    },
+    {
+      "view": 78,
+      "added": 28582
+    },
+    {
+      "view": 80,
+      "added": 38465
+    },
+    {
+      "view": 82,
+      "added": 31416
+    },
+    {
+      "view": 84,
+      "added": 27452
+    },
+    {
+      "view": 86,
+      "added": 13705
+    }
+  ],
+  "stages": [
+    {
+      "stage": "mesh",
+      "exit": 0,
+      "seconds": 297.840683221817,
+      "command": [
+        "project:/third_party/openmvs/ReconstructMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/dense960/scene.mvs",
+        "-p",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint/points.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint/mesh.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint",
+        "--max-threads",
+        "2",
+        "--close-holes",
+        "10",
+        "--smooth",
+        "1",
+        "--free-space-support",
+        "1",
+        "--crop-to-roi",
+        "0"
+      ]
+    },
+    {
+      "stage": "refine",
+      "exit": 0,
+      "seconds": 280.4400131702423,
+      "command": [
+        "project:/third_party/openmvs/RefineMesh",
+        "-i",
+        "project:/experiments/rgb_major_recovery_20261124/dense960/scene.mvs",
+        "--mesh-file",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint/mesh.ply",
+        "-o",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint/refined.mvs",
+        "-w",
+        "project:/experiments/rgb_major_recovery_20261124/dense960_joint",
+        "--max-threads",
+        "2",
+        "--resolution-level",
+        "1",
+        "--min-resolution",
+        "640",
+        "--max-views",
+        "8",
+        "--decimate",
+        "1",
+        "--close-holes",
+        "10",
+        "--ensure-edge-size",
+        "0",
+        "--scales",
+        "2",
+        "--gradient-step",
+        "10.02",
+        "--archive-type",
+        "2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "method": "RGB multi-ray geometry anchors, RGB-guided local log-depth residual, trusted measured pixels override neural prior only where present.",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "rows": [
+    {
+      "view": 0,
+      "dense_RGB_pixels": 26611,
+      "prior_pixels": 101773,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8871
+    },
+    {
+      "view": 1,
+      "dense_RGB_pixels": 26605,
+      "prior_pixels": 95961,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8869
+    },
+    {
+      "view": 2,
+      "dense_RGB_pixels": 44650,
+      "prior_pixels": 101690,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 14884
+    },
+    {
+      "view": 3,
+      "dense_RGB_pixels": 44681,
+      "prior_pixels": 96655,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 14893
+    },
+    {
+      "view": 4,
+      "dense_RGB_pixels": 56624,
+      "prior_pixels": 109821,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 18874
+    },
+    {
+      "view": 5,
+      "dense_RGB_pixels": 56549,
+      "prior_pixels": 104938,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 18850
+    },
+    {
+      "view": 6,
+      "dense_RGB_pixels": 39559,
+      "prior_pixels": 132816,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 13128
+    },
+    {
+      "view": 7,
+      "dense_RGB_pixels": 39493,
+      "prior_pixels": 130205,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 13117
+    },
+    {
+      "view": 8,
+      "dense_RGB_pixels": 24628,
+      "prior_pixels": 135644,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8104
+    },
+    {
+      "view": 9,
+      "dense_RGB_pixels": 24713,
+      "prior_pixels": 132568,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8104
+    },
+    {
+      "view": 10,
+      "dense_RGB_pixels": 29360,
+      "prior_pixels": 189256,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9777
+    },
+    {
+      "view": 11,
+      "dense_RGB_pixels": 29189,
+      "prior_pixels": 186609,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9718
+    },
+    {
+      "view": 12,
+      "dense_RGB_pixels": 16587,
+      "prior_pixels": 203016,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 5529
+    },
+    {
+      "view": 13,
+      "dense_RGB_pixels": 16582,
+      "prior_pixels": 203017,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 5528
+    },
+    {
+      "view": 14,
+      "dense_RGB_pixels": 28981,
+      "prior_pixels": 197849,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9645
+    },
+    {
+      "view": 15,
+      "dense_RGB_pixels": 28985,
+      "prior_pixels": 195574,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9649
+    },
+    {
+      "view": 16,
+      "dense_RGB_pixels": 7161,
+      "prior_pixels": 158004,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 2368
+    },
+    {
+      "view": 17,
+      "dense_RGB_pixels": 7028,
+      "prior_pixels": 153078,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 2330
+    },
+    {
+      "view": 18,
+      "dense_RGB_pixels": 20356,
+      "prior_pixels": 152278,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 6762
+    },
+    {
+      "view": 19,
+      "dense_RGB_pixels": 20722,
+      "prior_pixels": 146493,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 6894
+    },
+    {
+      "view": 20,
+      "dense_RGB_pixels": 59358,
+      "prior_pixels": 160146,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19764
+    },
+    {
+      "view": 21,
+      "dense_RGB_pixels": 59096,
+      "prior_pixels": 153380,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19665
+    },
+    {
+      "view": 22,
+      "dense_RGB_pixels": 71051,
+      "prior_pixels": 176067,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 23672
+    },
+    {
+      "view": 23,
+      "dense_RGB_pixels": 70715,
+      "prior_pixels": 169638,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 23560
+    },
+    {
+      "view": 24,
+      "dense_RGB_pixels": 69686,
+      "prior_pixels": 181319,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 23206
+    },
+    {
+      "view": 25,
+      "dense_RGB_pixels": 69195,
+      "prior_pixels": 176805,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 23029
+    },
+    {
+      "view": 26,
+      "dense_RGB_pixels": 77590,
+      "prior_pixels": 192359,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 25811
+    },
+    {
+      "view": 27,
+      "dense_RGB_pixels": 77348,
+      "prior_pixels": 191519,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 25744
+    },
+    {
+      "view": 28,
+      "dense_RGB_pixels": 75967,
+      "prior_pixels": 202675,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 25323
+    },
+    {
+      "view": 29,
+      "dense_RGB_pixels": 75868,
+      "prior_pixels": 202841,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 25290
+    },
+    {
+      "view": 30,
+      "dense_RGB_pixels": 72947,
+      "prior_pixels": 202480,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 24297
+    },
+    {
+      "view": 31,
+      "dense_RGB_pixels": 72921,
+      "prior_pixels": 202565,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 24296
+    },
+    {
+      "view": 32,
+      "dense_RGB_pixels": 37249,
+      "prior_pixels": 196350,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 12370
+    },
+    {
+      "view": 33,
+      "dense_RGB_pixels": 37466,
+      "prior_pixels": 194282,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 12474
+    },
+    {
+      "view": 34,
+      "dense_RGB_pixels": 1459,
+      "prior_pixels": 188285,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 487
+    },
+    {
+      "view": 35,
+      "dense_RGB_pixels": 1495,
+      "prior_pixels": 185218,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 499
+    },
+    {
+      "view": 36,
+      "dense_RGB_pixels": 5989,
+      "prior_pixels": 156312,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 1986
+    },
+    {
+      "view": 37,
+      "dense_RGB_pixels": 5989,
+      "prior_pixels": 149530,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 1995
+    },
+    {
+      "view": 38,
+      "dense_RGB_pixels": 17564,
+      "prior_pixels": 161517,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 5765
+    },
+    {
+      "view": 39,
+      "dense_RGB_pixels": 17566,
+      "prior_pixels": 158611,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 5756
+    },
+    {
+      "view": 40,
+      "dense_RGB_pixels": 58043,
+      "prior_pixels": 160497,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19343
+    },
+    {
+      "view": 41,
+      "dense_RGB_pixels": 57937,
+      "prior_pixels": 157629,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19307
+    },
+    {
+      "view": 42,
+      "dense_RGB_pixels": 24498,
+      "prior_pixels": 164499,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8162
+    },
+    {
+      "view": 43,
+      "dense_RGB_pixels": 24468,
+      "prior_pixels": 159933,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 8134
+    },
+    {
+      "view": 44,
+      "dense_RGB_pixels": 65597,
+      "prior_pixels": 161061,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 21854
+    },
+    {
+      "view": 45,
+      "dense_RGB_pixels": 65479,
+      "prior_pixels": 158902,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 21794
+    },
+    {
+      "view": 46,
+      "dense_RGB_pixels": 69376,
+      "prior_pixels": 166107,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 22972
+    },
+    {
+      "view": 47,
+      "dense_RGB_pixels": 69357,
+      "prior_pixels": 163762,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 23000
+    },
+    {
+      "view": 48,
+      "dense_RGB_pixels": 65100,
+      "prior_pixels": 168013,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 21673
+    },
+    {
+      "view": 49,
+      "dense_RGB_pixels": 64875,
+      "prior_pixels": 166757,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 21593
+    },
+    {
+      "view": 50,
+      "dense_RGB_pixels": 54523,
+      "prior_pixels": 166163,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 18113
+    },
+    {
+      "view": 51,
+      "dense_RGB_pixels": 54216,
+      "prior_pixels": 165237,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 18043
+    },
+    {
+      "view": 52,
+      "dense_RGB_pixels": 50201,
+      "prior_pixels": 150079,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16614
+    },
+    {
+      "view": 53,
+      "dense_RGB_pixels": 49903,
+      "prior_pixels": 145299,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16478
+    },
+    {
+      "view": 54,
+      "dense_RGB_pixels": 40974,
+      "prior_pixels": 143031,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 13328
+    },
+    {
+      "view": 55,
+      "dense_RGB_pixels": 40818,
+      "prior_pixels": 137147,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 13151
+    },
+    {
+      "view": 56,
+      "dense_RGB_pixels": 48698,
+      "prior_pixels": 137790,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16083
+    },
+    {
+      "view": 57,
+      "dense_RGB_pixels": 47053,
+      "prior_pixels": 134247,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 15578
+    },
+    {
+      "view": 58,
+      "dense_RGB_pixels": 51595,
+      "prior_pixels": 168905,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 17194
+    },
+    {
+      "view": 59,
+      "dense_RGB_pixels": 51548,
+      "prior_pixels": 166864,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 17168
+    },
+    {
+      "view": 60,
+      "dense_RGB_pixels": 44881,
+      "prior_pixels": 142512,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 14938
+    },
+    {
+      "view": 61,
+      "dense_RGB_pixels": 45240,
+      "prior_pixels": 139571,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 14926
+    },
+    {
+      "view": 62,
+      "dense_RGB_pixels": 45205,
+      "prior_pixels": 138525,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 14956
+    },
+    {
+      "view": 63,
+      "dense_RGB_pixels": 45243,
+      "prior_pixels": 136166,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 15023
+    },
+    {
+      "view": 64,
+      "dense_RGB_pixels": 59028,
+      "prior_pixels": 165750,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19542
+    },
+    {
+      "view": 65,
+      "dense_RGB_pixels": 59296,
+      "prior_pixels": 162525,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 19642
+    },
+    {
+      "view": 66,
+      "dense_RGB_pixels": 60623,
+      "prior_pixels": 170152,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 20158
+    },
+    {
+      "view": 67,
+      "dense_RGB_pixels": 60682,
+      "prior_pixels": 167076,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 20157
+    },
+    {
+      "view": 68,
+      "dense_RGB_pixels": 35405,
+      "prior_pixels": 137244,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 11802
+    },
+    {
+      "view": 69,
+      "dense_RGB_pixels": 35189,
+      "prior_pixels": 133877,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 11716
+    },
+    {
+      "view": 70,
+      "dense_RGB_pixels": 32370,
+      "prior_pixels": 130960,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 10769
+    },
+    {
+      "view": 71,
+      "dense_RGB_pixels": 32371,
+      "prior_pixels": 126808,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 10786
+    },
+    {
+      "view": 72,
+      "dense_RGB_pixels": 29995,
+      "prior_pixels": 150430,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9986
+    },
+    {
+      "view": 73,
+      "dense_RGB_pixels": 29976,
+      "prior_pixels": 147879,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 9953
+    },
+    {
+      "view": 74,
+      "dense_RGB_pixels": 51567,
+      "prior_pixels": 155751,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 17108
+    },
+    {
+      "view": 75,
+      "dense_RGB_pixels": 51185,
+      "prior_pixels": 154157,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16842
+    },
+    {
+      "view": 76,
+      "dense_RGB_pixels": 81194,
+      "prior_pixels": 200227,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 27046
+    },
+    {
+      "view": 77,
+      "dense_RGB_pixels": 81129,
+      "prior_pixels": 196387,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 27019
+    },
+    {
+      "view": 78,
+      "dense_RGB_pixels": 85344,
+      "prior_pixels": 202020,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 28420
+    },
+    {
+      "view": 79,
+      "dense_RGB_pixels": 85647,
+      "prior_pixels": 201591,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 28519
+    },
+    {
+      "view": 80,
+      "dense_RGB_pixels": 62904,
+      "prior_pixels": 202169,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 20965
+    },
+    {
+      "view": 81,
+      "dense_RGB_pixels": 63025,
+      "prior_pixels": 199552,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 20997
+    },
+    {
+      "view": 82,
+      "dense_RGB_pixels": 79307,
+      "prior_pixels": 174676,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 26435
+    },
+    {
+      "view": 83,
+      "dense_RGB_pixels": 79479,
+      "prior_pixels": 185873,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 26481
+    },
+    {
+      "view": 84,
+      "dense_RGB_pixels": 100484,
+      "prior_pixels": 203056,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 33495
+    },
+    {
+      "view": 85,
+      "dense_RGB_pixels": 100710,
+      "prior_pixels": 203056,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 33570
+    },
+    {
+      "view": 86,
+      "dense_RGB_pixels": 49430,
+      "prior_pixels": 203056,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16477
+    },
+    {
+      "view": 87,
+      "dense_RGB_pixels": 49324,
+      "prior_pixels": 203056,
+      "dense_RGB_confidence_min_views": 3,
+      "correction_anchor_count": 16442
+    }
+  ]
+}

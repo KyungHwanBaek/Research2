@@ -1,0 +1,422 @@
+{
+  "metric": "Post-hoc camera-Z depth consistency at projected sensor returns; not primary emitted-ray distance, no parameter/model updates after this diagnostic",
+  "results": [
+    {
+      "method": "mvs_baseline",
+      "local_depth_clipped_MAE_m": 0.6984903498273868,
+      "local_coverage_percent": 82.17119777951747,
+      "fused_depth_clipped_MAE_m": 0.6289952337687091,
+      "fused_coverage_percent": 98.34531350081845,
+      "per_frame": [
+        {
+          "frame": 20,
+          "local_depth_clipped_MAE_m": 0.8083389985325643,
+          "fused_camera_depth_clipped_MAE_m": 0.778536158392218
+        },
+        {
+          "frame": 21,
+          "local_depth_clipped_MAE_m": 0.684146965739355,
+          "fused_camera_depth_clipped_MAE_m": 0.734678341397395
+        },
+        {
+          "frame": 22,
+          "local_depth_clipped_MAE_m": 0.5697075292599948,
+          "fused_camera_depth_clipped_MAE_m": 0.4448319922403773
+        },
+        {
+          "frame": 23,
+          "local_depth_clipped_MAE_m": 0.7712769681520072,
+          "fused_camera_depth_clipped_MAE_m": 0.7299899477142844
+        },
+        {
+          "frame": 24,
+          "local_depth_clipped_MAE_m": 0.6057862873779121,
+          "fused_camera_depth_clipped_MAE_m": 0.5423182052573784
+        },
+        {
+          "frame": 25,
+          "local_depth_clipped_MAE_m": 0.5870547863427533,
+          "fused_camera_depth_clipped_MAE_m": 0.5229177428858129
+        },
+        {
+          "frame": 26,
+          "local_depth_clipped_MAE_m": 0.5222333991288906,
+          "fused_camera_depth_clipped_MAE_m": 0.4813559553569471
+        },
+        {
+          "frame": 27,
+          "local_depth_clipped_MAE_m": 0.6249999670217268,
+          "fused_camera_depth_clipped_MAE_m": 0.6006636023650407
+        },
+        {
+          "frame": 28,
+          "local_depth_clipped_MAE_m": 0.6585537061755383,
+          "fused_camera_depth_clipped_MAE_m": 0.6447858620584612
+        },
+        {
+          "frame": 29,
+          "local_depth_clipped_MAE_m": 0.723664216934331,
+          "fused_camera_depth_clipped_MAE_m": 0.7214887177400793
+        },
+        {
+          "frame": 30,
+          "local_depth_clipped_MAE_m": 0.8108984098993479,
+          "fused_camera_depth_clipped_MAE_m": 0.7335948045447351
+        },
+        {
+          "frame": 31,
+          "local_depth_clipped_MAE_m": 0.5477643586933412,
+          "fused_camera_depth_clipped_MAE_m": 0.4586924176209128
+        },
+        {
+          "frame": 32,
+          "local_depth_clipped_MAE_m": 0.7512712308734033,
+          "fused_camera_depth_clipped_MAE_m": 0.6190111092762592
+        },
+        {
+          "frame": 33,
+          "local_depth_clipped_MAE_m": 0.8786513188909881,
+          "fused_camera_depth_clipped_MAE_m": 0.7904834167211562
+        },
+        {
+          "frame": 34,
+          "local_depth_clipped_MAE_m": 0.7493052357239336,
+          "fused_camera_depth_clipped_MAE_m": 0.6742257562457554
+        },
+        {
+          "frame": 35,
+          "local_depth_clipped_MAE_m": 0.527377252865271,
+          "fused_camera_depth_clipped_MAE_m": 0.4708189864693017
+        },
+        {
+          "frame": 36,
+          "local_depth_clipped_MAE_m": 0.8938489157107746,
+          "fused_camera_depth_clipped_MAE_m": 0.6853142175283811
+        },
+        {
+          "frame": 37,
+          "local_depth_clipped_MAE_m": 0.8743968826865618,
+          "fused_camera_depth_clipped_MAE_m": 0.7214523238633174
+        },
+        {
+          "frame": 38,
+          "local_depth_clipped_MAE_m": 0.9310373748282369,
+          "fused_camera_depth_clipped_MAE_m": 0.709638536470224
+        },
+        {
+          "frame": 39,
+          "local_depth_clipped_MAE_m": 0.8937230924085534,
+          "fused_camera_depth_clipped_MAE_m": 0.8231705070045625
+        },
+        {
+          "frame": 40,
+          "local_depth_clipped_MAE_m": 0.6278222075000871,
+          "fused_camera_depth_clipped_MAE_m": 0.5839025697408068
+        },
+        {
+          "frame": 41,
+          "local_depth_clipped_MAE_m": 0.6058580825000517,
+          "fused_camera_depth_clipped_MAE_m": 0.5484613912951342
+        },
+        {
+          "frame": 42,
+          "local_depth_clipped_MAE_m": 0.7774000338284882,
+          "fused_camera_depth_clipped_MAE_m": 0.6890153554883757
+        },
+        {
+          "frame": 43,
+          "local_depth_clipped_MAE_m": 0.869999932283502,
+          "fused_camera_depth_clipped_MAE_m": 0.8528665808804088
+        },
+        {
+          "frame": 44,
+          "local_depth_clipped_MAE_m": 0.8420108005946554,
+          "fused_camera_depth_clipped_MAE_m": 0.7693411347232465
+        },
+        {
+          "frame": 45,
+          "local_depth_clipped_MAE_m": 0.715702643219165,
+          "fused_camera_depth_clipped_MAE_m": 0.6050539655766266
+        }
+      ]
+    },
+    {
+      "method": "roma_stereo",
+      "local_depth_clipped_MAE_m": 0.6970984824864636,
+      "local_coverage_percent": 78.33606149028539,
+      "fused_depth_clipped_MAE_m": 0.7294766798494166,
+      "fused_coverage_percent": 63.51683154223898,
+      "per_frame": [
+        {
+          "frame": 20,
+          "local_depth_clipped_MAE_m": 0.7723253809916475,
+          "fused_camera_depth_clipped_MAE_m": 0.9902105860800687
+        },
+        {
+          "frame": 21,
+          "local_depth_clipped_MAE_m": 0.7747590121404238,
+          "fused_camera_depth_clipped_MAE_m": 0.8361522506666286
+        },
+        {
+          "frame": 22,
+          "local_depth_clipped_MAE_m": 0.6450203091582025,
+          "fused_camera_depth_clipped_MAE_m": 0.6634172904106281
+        },
+        {
+          "frame": 23,
+          "local_depth_clipped_MAE_m": 0.871084294703572,
+          "fused_camera_depth_clipped_MAE_m": 0.8409299814723583
+        },
+        {
+          "frame": 24,
+          "local_depth_clipped_MAE_m": 0.7022078724374751,
+          "fused_camera_depth_clipped_MAE_m": 0.7417282698248753
+        },
+        {
+          "frame": 25,
+          "local_depth_clipped_MAE_m": 0.6525800144649788,
+          "fused_camera_depth_clipped_MAE_m": 0.7134467647273953
+        },
+        {
+          "frame": 26,
+          "local_depth_clipped_MAE_m": 0.5387261949368224,
+          "fused_camera_depth_clipped_MAE_m": 0.6843367297648857
+        },
+        {
+          "frame": 27,
+          "local_depth_clipped_MAE_m": 0.6333332063108533,
+          "fused_camera_depth_clipped_MAE_m": 0.707755314599531
+        },
+        {
+          "frame": 28,
+          "local_depth_clipped_MAE_m": 0.6808630642775821,
+          "fused_camera_depth_clipped_MAE_m": 0.774375799706531
+        },
+        {
+          "frame": 29,
+          "local_depth_clipped_MAE_m": 0.7894994609527343,
+          "fused_camera_depth_clipped_MAE_m": 0.8270196726425254
+        },
+        {
+          "frame": 30,
+          "local_depth_clipped_MAE_m": 0.8452151509408257,
+          "fused_camera_depth_clipped_MAE_m": 0.7636289530380964
+        },
+        {
+          "frame": 31,
+          "local_depth_clipped_MAE_m": 0.49500858950203985,
+          "fused_camera_depth_clipped_MAE_m": 0.6514711166358614
+        },
+        {
+          "frame": 32,
+          "local_depth_clipped_MAE_m": 0.7896256979504302,
+          "fused_camera_depth_clipped_MAE_m": 0.8437396919104224
+        },
+        {
+          "frame": 33,
+          "local_depth_clipped_MAE_m": 0.9026264011122116,
+          "fused_camera_depth_clipped_MAE_m": 0.868683485990976
+        },
+        {
+          "frame": 34,
+          "local_depth_clipped_MAE_m": 0.7010812782545848,
+          "fused_camera_depth_clipped_MAE_m": 0.7228524268108527
+        },
+        {
+          "frame": 35,
+          "local_depth_clipped_MAE_m": 0.5115901594701667,
+          "fused_camera_depth_clipped_MAE_m": 0.5473003984944125
+        },
+        {
+          "frame": 36,
+          "local_depth_clipped_MAE_m": 0.6845135580706947,
+          "fused_camera_depth_clipped_MAE_m": 0.7452271493706139
+        },
+        {
+          "frame": 37,
+          "local_depth_clipped_MAE_m": 0.8022511048487089,
+          "fused_camera_depth_clipped_MAE_m": 0.7797053009045196
+        },
+        {
+          "frame": 38,
+          "local_depth_clipped_MAE_m": 0.8966727235119923,
+          "fused_camera_depth_clipped_MAE_m": 0.8868293367848549
+        },
+        {
+          "frame": 39,
+          "local_depth_clipped_MAE_m": 0.8883188629828883,
+          "fused_camera_depth_clipped_MAE_m": 0.8697130599689334
+        },
+        {
+          "frame": 40,
+          "local_depth_clipped_MAE_m": 0.5908154054282984,
+          "fused_camera_depth_clipped_MAE_m": 0.658339272517039
+        },
+        {
+          "frame": 41,
+          "local_depth_clipped_MAE_m": 0.5711422505857995,
+          "fused_camera_depth_clipped_MAE_m": 0.49847974331735395
+        },
+        {
+          "frame": 42,
+          "local_depth_clipped_MAE_m": 0.8004563723107604,
+          "fused_camera_depth_clipped_MAE_m": 0.7199698710616406
+        },
+        {
+          "frame": 43,
+          "local_depth_clipped_MAE_m": 0.9687434591975045,
+          "fused_camera_depth_clipped_MAE_m": 0.7662955202841055
+        },
+        {
+          "frame": 44,
+          "local_depth_clipped_MAE_m": 0.7024918023551597,
+          "fused_camera_depth_clipped_MAE_m": 0.737277747093941
+        },
+        {
+          "frame": 45,
+          "local_depth_clipped_MAE_m": 0.6823036912236965,
+          "fused_camera_depth_clipped_MAE_m": 0.7380086893257837
+        }
+      ]
+    },
+    {
+      "method": "roma_multi",
+      "local_depth_clipped_MAE_m": 0.7258377969558211,
+      "local_coverage_percent": 70.4264821009181,
+      "fused_depth_clipped_MAE_m": 0.7109379547759443,
+      "fused_coverage_percent": 74.34524233150665,
+      "per_frame": [
+        {
+          "frame": 20,
+          "local_depth_clipped_MAE_m": 0.9839623987569731,
+          "fused_camera_depth_clipped_MAE_m": 0.9882949824602609
+        },
+        {
+          "frame": 21,
+          "local_depth_clipped_MAE_m": 0.770379821835057,
+          "fused_camera_depth_clipped_MAE_m": 0.7996451653649381
+        },
+        {
+          "frame": 22,
+          "local_depth_clipped_MAE_m": 0.6254937551911612,
+          "fused_camera_depth_clipped_MAE_m": 0.646508824061347
+        },
+        {
+          "frame": 23,
+          "local_depth_clipped_MAE_m": 0.8510529659045918,
+          "fused_camera_depth_clipped_MAE_m": 0.8546648405265665
+        },
+        {
+          "frame": 24,
+          "local_depth_clipped_MAE_m": 0.6688067109262719,
+          "fused_camera_depth_clipped_MAE_m": 0.6733084796448497
+        },
+        {
+          "frame": 25,
+          "local_depth_clipped_MAE_m": 0.620794642059089,
+          "fused_camera_depth_clipped_MAE_m": 0.647461191491208
+        },
+        {
+          "frame": 26,
+          "local_depth_clipped_MAE_m": 0.576834590251653,
+          "fused_camera_depth_clipped_MAE_m": 0.5995837355460985
+        },
+        {
+          "frame": 27,
+          "local_depth_clipped_MAE_m": 0.6769290409639402,
+          "fused_camera_depth_clipped_MAE_m": 0.6485872913334343
+        },
+        {
+          "frame": 28,
+          "local_depth_clipped_MAE_m": 0.7113046398348358,
+          "fused_camera_depth_clipped_MAE_m": 0.6589424867626403
+        },
+        {
+          "frame": 29,
+          "local_depth_clipped_MAE_m": 0.766156528809537,
+          "fused_camera_depth_clipped_MAE_m": 0.7249391813838176
+        },
+        {
+          "frame": 30,
+          "local_depth_clipped_MAE_m": 0.7911801831296772,
+          "fused_camera_depth_clipped_MAE_m": 0.7075503227068528
+        },
+        {
+          "frame": 31,
+          "local_depth_clipped_MAE_m": 0.5506734753100814,
+          "fused_camera_depth_clipped_MAE_m": 0.47121225310375214
+        },
+        {
+          "frame": 32,
+          "local_depth_clipped_MAE_m": 0.7870434429888553,
+          "fused_camera_depth_clipped_MAE_m": 0.7564422291032965
+        },
+        {
+          "frame": 33,
+          "local_depth_clipped_MAE_m": 0.8598741719261025,
+          "fused_camera_depth_clipped_MAE_m": 0.8558810053382342
+        },
+        {
+          "frame": 34,
+          "local_depth_clipped_MAE_m": 0.7854356832255881,
+          "fused_camera_depth_clipped_MAE_m": 0.8104550704580332
+        },
+        {
+          "frame": 35,
+          "local_depth_clipped_MAE_m": 0.5441566845858153,
+          "fused_camera_depth_clipped_MAE_m": 0.5326833669130067
+        },
+        {
+          "frame": 36,
+          "local_depth_clipped_MAE_m": 0.678712244793547,
+          "fused_camera_depth_clipped_MAE_m": 0.6446568119648581
+        },
+        {
+          "frame": 37,
+          "local_depth_clipped_MAE_m": 0.7794002857427967,
+          "fused_camera_depth_clipped_MAE_m": 0.7113534425294854
+        },
+        {
+          "frame": 38,
+          "local_depth_clipped_MAE_m": 0.9460857421239227,
+          "fused_camera_depth_clipped_MAE_m": 0.9208461358475853
+        },
+        {
+          "frame": 39,
+          "local_depth_clipped_MAE_m": 0.8679110668815244,
+          "fused_camera_depth_clipped_MAE_m": 0.8781924079763019
+        },
+        {
+          "frame": 40,
+          "local_depth_clipped_MAE_m": 0.6359720382490139,
+          "fused_camera_depth_clipped_MAE_m": 0.6572908731948671
+        },
+        {
+          "frame": 41,
+          "local_depth_clipped_MAE_m": 0.6139260659270261,
+          "fused_camera_depth_clipped_MAE_m": 0.5947577640779531
+        },
+        {
+          "frame": 42,
+          "local_depth_clipped_MAE_m": 0.9351844615514796,
+          "fused_camera_depth_clipped_MAE_m": 0.8000360677439481
+        },
+        {
+          "frame": 43,
+          "local_depth_clipped_MAE_m": 0.9199192644038028,
+          "fused_camera_depth_clipped_MAE_m": 0.9175907082007572
+        },
+        {
+          "frame": 44,
+          "local_depth_clipped_MAE_m": 0.8542997172134239,
+          "fused_camera_depth_clipped_MAE_m": 0.8627004623910709
+        },
+        {
+          "frame": 45,
+          "local_depth_clipped_MAE_m": 0.7158839989171767,
+          "fused_camera_depth_clipped_MAE_m": 0.733624066495337
+        }
+      ]
+    }
+  ]
+}

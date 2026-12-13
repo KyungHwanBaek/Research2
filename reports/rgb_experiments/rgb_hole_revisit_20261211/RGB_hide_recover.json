@@ -1,0 +1,547 @@
+{
+  "definition": "Contiguous metric-chart blocks removed from all current mesh-height inputs. Targets are direct triangulated RGB heights with>=2 timestamps and inter-view spread<30cm. RGB photos, historical camera estimates and the already predicted RGB prior remain. Development diagnostic, not independent ground truth.",
+  "blocks": [
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        218,
+        167
+      ],
+      "RGB_targets": 119,
+      "methods": {
+        "harmonic": {
+          "median_cm": 1.3412523180456382,
+          "mean_cm": 2.320324557606527
+        },
+        "biharmonic": {
+          "median_cm": 1.4428695650902323,
+          "mean_cm": 2.3992050499372084
+        },
+        "screened": {
+          "median_cm": 1.0831774024394447,
+          "mean_cm": 1.9829120907547053
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        646,
+        122
+      ],
+      "RGB_targets": 129,
+      "methods": {
+        "harmonic": {
+          "median_cm": 1.4010738162013148,
+          "mean_cm": 1.633336852982716
+        },
+        "biharmonic": {
+          "median_cm": 1.3740948789256358,
+          "mean_cm": 1.6160338815560202
+        },
+        "screened": {
+          "median_cm": 1.2470745063505095,
+          "mean_cm": 1.7414893618974514
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        108,
+        201
+      ],
+      "RGB_targets": 43,
+      "methods": {
+        "harmonic": {
+          "median_cm": 5.9508568549899445,
+          "mean_cm": 7.269715247000269
+        },
+        "biharmonic": {
+          "median_cm": 6.224328196721318,
+          "mean_cm": 7.81831645388399
+        },
+        "screened": {
+          "median_cm": 6.286843845313811,
+          "mean_cm": 8.09180172924525
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        569,
+        159
+      ],
+      "RGB_targets": 169,
+      "methods": {
+        "harmonic": {
+          "median_cm": 0.8440157519179703,
+          "mean_cm": 1.087480753844671
+        },
+        "biharmonic": {
+          "median_cm": 23.09680037232802,
+          "mean_cm": 28.34418845509718
+        },
+        "screened": {
+          "median_cm": 15.873551707055311,
+          "mean_cm": 22.02752704365353
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        120,
+        138
+      ],
+      "RGB_targets": 112,
+      "methods": {
+        "harmonic": {
+          "median_cm": 3.3113045669058208,
+          "mean_cm": 3.4693991016906125
+        },
+        "biharmonic": {
+          "median_cm": 4.184780593654958,
+          "mean_cm": 4.457635970783836
+        },
+        "screened": {
+          "median_cm": 3.3489928721449624,
+          "mean_cm": 3.633449523689567
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        364,
+        164
+      ],
+      "RGB_targets": 166,
+      "methods": {
+        "harmonic": {
+          "median_cm": 1.1218010153759006,
+          "mean_cm": 1.339684559634733
+        },
+        "biharmonic": {
+          "median_cm": 4.130742508946961,
+          "mean_cm": 5.769401297676045
+        },
+        "screened": {
+          "median_cm": 2.7131820624687997,
+          "mean_cm": 4.299733414178204
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        178,
+        157
+      ],
+      "RGB_targets": 92,
+      "methods": {
+        "harmonic": {
+          "median_cm": 0.7363718011606291,
+          "mean_cm": 1.5344735637062634
+        },
+        "biharmonic": {
+          "median_cm": 0.949211032230515,
+          "mean_cm": 1.8465202003744796
+        },
+        "screened": {
+          "median_cm": 1.7964330323875775,
+          "mean_cm": 2.721469242596994
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        615,
+        140
+      ],
+      "RGB_targets": 21,
+      "methods": {
+        "harmonic": {
+          "median_cm": 3.06805438667781,
+          "mean_cm": 4.215741536869425
+        },
+        "biharmonic": {
+          "median_cm": 2.0812179754661653,
+          "mean_cm": 2.3935876568368477
+        },
+        "screened": {
+          "median_cm": 1.7105051736854726,
+          "mean_cm": 1.9537092418151238
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        202,
+        103
+      ],
+      "RGB_targets": 121,
+      "methods": {
+        "harmonic": {
+          "median_cm": 1.6285532622752716,
+          "mean_cm": 2.5448493459868766
+        },
+        "biharmonic": {
+          "median_cm": 1.145303181768903,
+          "mean_cm": 2.4557543167794615
+        },
+        "screened": {
+          "median_cm": 1.3295612591995436,
+          "mean_cm": 2.436108663375834
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        611,
+        194
+      ],
+      "RGB_targets": 46,
+      "methods": {
+        "harmonic": {
+          "median_cm": 7.96631386272284,
+          "mean_cm": 10.677965032983874
+        },
+        "biharmonic": {
+          "median_cm": 16.0629369271839,
+          "mean_cm": 18.391318545459924
+        },
+        "screened": {
+          "median_cm": 19.795939075668212,
+          "mean_cm": 22.243617371785824
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        528,
+        146
+      ],
+      "RGB_targets": 75,
+      "methods": {
+        "harmonic": {
+          "median_cm": 0.22115085375404853,
+          "mean_cm": 0.3442634964144092
+        },
+        "biharmonic": {
+          "median_cm": 0.19130773937190426,
+          "mean_cm": 0.3225969559916339
+        },
+        "screened": {
+          "median_cm": 0.4561185292071279,
+          "mean_cm": 0.7407745943142932
+        }
+      }
+    },
+    {
+      "width_m": 1.2,
+      "center_yx": [
+        410,
+        157
+      ],
+      "RGB_targets": 109,
+      "methods": {
+        "harmonic": {
+          "median_cm": 3.137993326582289,
+          "mean_cm": 4.077554396725038
+        },
+        "biharmonic": {
+          "median_cm": 1.2676808410190477,
+          "mean_cm": 2.525770008156286
+        },
+        "screened": {
+          "median_cm": 1.1816111665395423,
+          "mean_cm": 2.4971168681572427
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        218,
+        167
+      ],
+      "RGB_targets": 374,
+      "methods": {
+        "harmonic": {
+          "median_cm": 5.025426020742096,
+          "mean_cm": 6.640275011401337
+        },
+        "biharmonic": {
+          "median_cm": 35.543945870092095,
+          "mean_cm": 36.8811748056206
+        },
+        "screened": {
+          "median_cm": 8.366052688369024,
+          "mean_cm": 11.546391312223871
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        646,
+        122
+      ],
+      "RGB_targets": 413,
+      "methods": {
+        "harmonic": {
+          "median_cm": 1.409564650984585,
+          "mean_cm": 1.6943938231476996
+        },
+        "biharmonic": {
+          "median_cm": 1.5309313339264996,
+          "mean_cm": 1.6754567365093957
+        },
+        "screened": {
+          "median_cm": 2.140580362153477,
+          "mean_cm": 2.537407639466898
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        108,
+        201
+      ],
+      "RGB_targets": 150,
+      "methods": {
+        "harmonic": {
+          "median_cm": 17.122002851074637,
+          "mean_cm": 26.66959906799329
+        },
+        "biharmonic": {
+          "median_cm": 59.89640247962087,
+          "mean_cm": 65.94482187809021
+        },
+        "screened": {
+          "median_cm": 17.41528679813838,
+          "mean_cm": 30.075118042616406
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        569,
+        159
+      ],
+      "RGB_targets": 430,
+      "methods": {
+        "harmonic": {
+          "median_cm": 15.237085150222708,
+          "mean_cm": 14.810084037856072
+        },
+        "biharmonic": {
+          "median_cm": 14.233214232378021,
+          "mean_cm": 14.322162079082249
+        },
+        "screened": {
+          "median_cm": 2.050455665894213,
+          "mean_cm": 5.067784535392303
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        120,
+        138
+      ],
+      "RGB_targets": 414,
+      "methods": {
+        "harmonic": {
+          "median_cm": 3.291673000856632,
+          "mean_cm": 3.8356237216853586
+        },
+        "biharmonic": {
+          "median_cm": 5.458481094637047,
+          "mean_cm": 5.7865428069139755
+        },
+        "screened": {
+          "median_cm": 2.5164909642278603,
+          "mean_cm": 2.987673165635602
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        364,
+        164
+      ],
+      "RGB_targets": 412,
+      "methods": {
+        "harmonic": {
+          "median_cm": 5.711627323220048,
+          "mean_cm": 7.136523046361368
+        },
+        "biharmonic": {
+          "median_cm": 8.613688350524473,
+          "mean_cm": 12.842574897072351
+        },
+        "screened": {
+          "median_cm": 4.365029496018458,
+          "mean_cm": 6.697821702114752
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        178,
+        157
+      ],
+      "RGB_targets": 299,
+      "methods": {
+        "harmonic": {
+          "median_cm": 72.32570479105505,
+          "mean_cm": 86.10531449315637
+        },
+        "biharmonic": {
+          "median_cm": 73.64732662802027,
+          "mean_cm": 88.60441391161193
+        },
+        "screened": {
+          "median_cm": 19.453453949268834,
+          "mean_cm": 45.84837446314971
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        615,
+        140
+      ],
+      "RGB_targets": 105,
+      "methods": {
+        "harmonic": {
+          "median_cm": 2.4230023400452882,
+          "mean_cm": 2.742739132440473
+        },
+        "biharmonic": {
+          "median_cm": 2.2931251171595335,
+          "mean_cm": 2.707327280001901
+        },
+        "screened": {
+          "median_cm": 2.4957028940688186,
+          "mean_cm": 3.443135718353502
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        202,
+        103
+      ],
+      "RGB_targets": 359,
+      "methods": {
+        "harmonic": {
+          "median_cm": 3.9627805287735294,
+          "mean_cm": 4.46295319875665
+        },
+        "biharmonic": {
+          "median_cm": 8.489001583089026,
+          "mean_cm": 9.665752906826377
+        },
+        "screened": {
+          "median_cm": 2.806831754387698,
+          "mean_cm": 3.2672313989184993
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        611,
+        194
+      ],
+      "RGB_targets": 67,
+      "methods": {
+        "harmonic": {
+          "median_cm": 44.73795776119731,
+          "mean_cm": 44.433290339213954
+        },
+        "biharmonic": {
+          "median_cm": 53.458892250652525,
+          "mean_cm": 46.84123946734295
+        },
+        "screened": {
+          "median_cm": 21.905911294249147,
+          "mean_cm": 24.406198533763565
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        528,
+        146
+      ],
+      "RGB_targets": 186,
+      "methods": {
+        "harmonic": {
+          "median_cm": 0.5905330052912827,
+          "mean_cm": 0.624642165949077
+        },
+        "biharmonic": {
+          "median_cm": 0.7826253149505025,
+          "mean_cm": 0.8053795765222631
+        },
+        "screened": {
+          "median_cm": 2.192652311044707,
+          "mean_cm": 2.0564927155541803
+        }
+      }
+    },
+    {
+      "width_m": 2.4,
+      "center_yx": [
+        410,
+        157
+      ],
+      "RGB_targets": 305,
+      "methods": {
+        "harmonic": {
+          "median_cm": 2.46929984599209,
+          "mean_cm": 2.814611529867789
+        },
+        "biharmonic": {
+          "median_cm": 7.214028013014251,
+          "mean_cm": 7.42471765645572
+        },
+        "screened": {
+          "median_cm": 3.9155836566247215,
+          "mean_cm": 4.355890564115172
+        }
+      }
+    }
+  ],
+  "summary": {
+    "harmonic": {
+      "median_of_block_median_cm": 3.1030238566300494,
+      "mean_of_block_mean_cm": 10.103534917219786
+    },
+    "biharmonic": {
+      "median_of_block_median_cm": 4.821630844146002,
+      "mean_of_block_mean_cm": 15.493412199774284
+    },
+    "screened": {
+      "median_of_block_median_cm": 2.61483651334833,
+      "mean_of_block_mean_cm": 9.027467872365355
+    }
+  }
+}

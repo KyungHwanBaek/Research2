@@ -1,0 +1,16 @@
+[
+  {
+    "reference": "left/000026.png",
+    "query": "left/000026.png",
+    "eligible_RGB_points": 8609,
+    "passed_same_gate": 8602,
+    "max_overlap": 0.999329149723053
+  },
+  {
+    "reference": "left/000026.png",
+    "query": "left/000028.png",
+    "eligible_RGB_points": 8609,
+    "passed_same_gate": 1039,
+    "max_overlap": 0.9940088391304016
+  }
+]

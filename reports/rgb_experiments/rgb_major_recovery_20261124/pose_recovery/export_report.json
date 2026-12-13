@@ -1,0 +1,15 @@
+{
+  "registered": 90,
+  "added": [
+    {
+      "name": "left/000046.png",
+      "added_RGB_anchor_tracks": 248
+    },
+    {
+      "name": "right/000046.png",
+      "added_RGB_anchor_tracks": 220
+    }
+  ],
+  "camera_pose_refitting": false,
+  "LiDAR_used": false
+}

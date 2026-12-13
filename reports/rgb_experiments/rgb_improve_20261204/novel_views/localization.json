@@ -1,0 +1,30 @@
+{
+  "method": "OpenCV SIFT to RGB SfM point observations; ratio compares different3D point IDs to avoid duplicate-observation rejection. RANSAC PnP then LM. Target capture not part of current88 reconstruction images.",
+  "limits": "Same scene; test images used to estimate their viewing poses, not to change the reconstructed meshes. Project already explored historically.",
+  "views": [
+    {
+      "frame": 18,
+      "matches": 38,
+      "status": "insufficient_RGB_PnP_inliers",
+      "inliers": 0
+    },
+    {
+      "frame": 19,
+      "matches": 51,
+      "status": "insufficient_RGB_PnP_inliers",
+      "inliers": 0
+    },
+    {
+      "frame": 46,
+      "matches": 56,
+      "status": "insufficient_RGB_PnP_inliers",
+      "inliers": 0
+    },
+    {
+      "frame": 47,
+      "matches": 22,
+      "status": "insufficient_RGB_PnP_inliers",
+      "inliers": 0
+    }
+  ]
+}

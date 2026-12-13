@@ -1,0 +1,7 @@
+{
+  "camera": "project:/experiments/rgb_expansion_20261204/cameras/long_fixed_validated/cameras.npz",
+  "method": "Long-track rig BA, re-triangulated existing RoMa RGB correspondences, neural prior reconditioned using new measured RGB geometry. Crop intrinsics recomputed from new cameras.",
+  "neural_prior_reinferred": false,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

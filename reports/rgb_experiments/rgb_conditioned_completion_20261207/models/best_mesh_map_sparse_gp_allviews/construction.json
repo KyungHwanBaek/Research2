@@ -1,0 +1,30 @@
+{
+  "method": "best_mesh_map_sparse_gp_allviews",
+  "base": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "base_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source_depth": "map_sparse_gp",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "topology_preserved": true,
+  "holes_filled": false,
+  "triangles": 13252670,
+  "accepted_vertices": 15628,
+  "moved_over1mm": 15171,
+  "max_move_m": 0.14746204018592815,
+  "rule": "At least3 ofALL44 RGB timestamps agree within8cm normal shift; normal derivative>.25; shift<30cm;2 smoothing passes; half-strength. Fixed before this batch sensor evaluation.",
+  "geometry_guard": {
+    "inverted_or_collapsed_faces_per_pass": [
+      4221,
+      2464,
+      1333,
+      716,
+      369,
+      195,
+      3,
+      0
+    ],
+    "remaining": 0,
+    "rule": "halve local displacement, then restore offending vertices; if unresolved restore entire base. No sensor data."
+  }
+}

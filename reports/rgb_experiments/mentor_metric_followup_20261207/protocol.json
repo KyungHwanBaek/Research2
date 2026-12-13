@@ -1,0 +1,30 @@
+{
+  "date_KST": "2026-12-07",
+  "advisor_guidance": [
+    "Calibrate stereo/MapAnything to metric geometry.",
+    "Prioritize accuracy of observed structure before filling holes.",
+    "PatchMatch belongs to teammate."
+  ],
+  "already_completed": [
+    "RAFT factory and RGB-only rig calibration; rectify, known13.2cm stereo depth; all44 pairs.",
+    "MapAnything intrinsics-only and intrinsics+RGB poses, uniform stereo scale and RGB-anchor corrections.",
+    "Factory intrinsics/rig and RGB bundle-adjustment controls."
+  ],
+  "new_checks_our_implementation_choices": [
+    "RAFT other official pretrained checkpoints, same rectification/units; store bidirectional consistency and report accuracy separately from coverage.",
+    "MapAnything native predicted3D points and relative poses aligned using all known RGB cameras; compare first-camera rigid, all-camera rigid, all-camera Sim3.",
+    "Metric errors without1m clipping on valid predictions, range-specific bias and coverage curves; separate single-view depth from mesh ray range."
+  ],
+  "excluded": [
+    "LiDAR input, shape/scale/pose fitting or supervision",
+    "PatchMatch or DensifyPointCloud invocation",
+    "Hole completion or arbitrary caps",
+    "Word generation"
+  ],
+  "RGB_views": 88,
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "baseline_m": 0.1321332142413074,
+  "evaluation": "Same155754 raw sensor returns as earlier work. Freeze complete batch before sensor access. Development scene, not independent generalization.",
+  "Map_3D_representation": "Native predicted camera-space points are transformed consistently, then z-buffer rasterized in known RGB pinhole cameras for TSDF. This discretization is explicit, not claimed lossless native-point meshing."
+}

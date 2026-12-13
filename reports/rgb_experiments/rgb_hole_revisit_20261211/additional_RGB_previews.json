@@ -1,0 +1,72 @@
+[
+  {
+    "archive": "01-26-15-50-11.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/01-26-15-50-11.tar.gz",
+    "RGB_member": "01-26-15-50-11/15_50_56_370/rgb/left_distorted.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/01-26-15-50-11.jpg",
+    "transport_bytes": 3399680
+  },
+  {
+    "archive": "sampled_540p/09-08-17-27-33.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-08-17-27-33.tar.gz",
+    "RGB_member": "09-08-17-27-33/17_39_56_127/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-08-17-27-33.jpg",
+    "transport_bytes": 1556480
+  },
+  {
+    "archive": "sampled_540p/09-09-19-31-19.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-09-19-31-19.tar.gz",
+    "RGB_member": "09-09-19-31-19/19_32_56_787/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-09-19-31-19.jpg",
+    "transport_bytes": 1382400
+  },
+  {
+    "archive": "sampled_540p/09-09-19-46-45.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-09-19-46-45.tar.gz",
+    "RGB_member": "09-09-19-46-45/19_47_38_534/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-09-19-46-45.jpg",
+    "transport_bytes": 1249280
+  },
+  {
+    "archive": "sampled_540p/09-09-20-04-34.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-09-20-04-34.tar.gz",
+    "RGB_member": "09-09-20-04-34/20_11_43_435/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-09-20-04-34.jpg",
+    "transport_bytes": 1136640
+  },
+  {
+    "archive": "sampled_540p/09-20-13-45-57.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-20-13-45-57.tar.gz",
+    "RGB_member": "09-20-13-45-57/13_46_38_098/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-20-13-45-57.jpg",
+    "transport_bytes": 1945600
+  },
+  {
+    "archive": "sampled_540p/09-28-16-48-17.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-28-16-48-17.tar.gz",
+    "RGB_member": "09-28-16-48-17/16_48_32_274/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-28-16-48-17.jpg",
+    "transport_bytes": 1781760
+  },
+  {
+    "archive": "sampled_540p/09-28-17-06-04.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-28-17-06-04.tar.gz",
+    "RGB_member": "09-28-17-06-04/17_07_38_448/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-28-17-06-04.jpg",
+    "transport_bytes": 2027520
+  },
+  {
+    "archive": "sampled_540p/09-28-21-15-50.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/09-28-21-15-50.tar.gz",
+    "RGB_member": "09-28-21-15-50/21_17_50_325/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/09-28-21-15-50.jpg",
+    "transport_bytes": 1126400
+  },
+  {
+    "archive": "sampled_540p/10-01-16-20-28.tar.gz",
+    "source": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/sampled_540p/10-01-16-20-28.tar.gz",
+    "RGB_member": "10-01-16-20-28/16_24_46_957/rgb/left.png",
+    "path": "project:/experiments/rgb_hole_revisit_20261211/additional_RGB/10-01-16-20-28.jpg",
+    "transport_bytes": 1699840
+  }
+]

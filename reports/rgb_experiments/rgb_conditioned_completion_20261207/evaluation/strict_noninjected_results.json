@@ -1,0 +1,97 @@
+{
+  "reference_count": 99949,
+  "definition": "Same pixels where BOTH dense RGB input and sparse SfM depth input were ZERO. Stricter clarification of earlier dense-only exclusion; masks depend only on RGB input maps, not sensor errors. Nearby RGB context and fixed historical camera estimates remain available; not an independent generalization test.",
+  "results": {
+    "map_native_sim3_control": {
+      "returns": 99949,
+      "valid_returns": 99038,
+      "coverage_percent": 99.08853515292799,
+      "MAE_valid_uncapped_cm": 161.4377660476489,
+      "RMSE_valid_uncapped_cm": 400.57135898331245,
+      "median_valid_uncapped_cm": 43.240372909083824,
+      "signed_median_bias_cm": 25.03527696422241,
+      "median_predicted_over_measured": 1.0415826336652199,
+      "within20_all_percent": 24.39844320603508,
+      "within20_valid_percent": 24.622872028918195,
+      "clipped1m_missing1m_cm": 53.24045157160794
+    },
+    "map_sparse": {
+      "returns": 99949,
+      "valid_returns": 99350,
+      "coverage_percent": 99.4006943541206,
+      "MAE_valid_uncapped_cm": 121.8072680073377,
+      "RMSE_valid_uncapped_cm": 339.4152474743906,
+      "median_valid_uncapped_cm": 31.87837461453933,
+      "signed_median_bias_cm": -4.262636827331878,
+      "median_predicted_over_measured": 0.9932664279496456,
+      "within20_all_percent": 35.04087084413051,
+      "within20_valid_percent": 35.252138902868644,
+      "clipped1m_missing1m_cm": 44.7457399069857
+    },
+    "map_dense": {
+      "returns": 99949,
+      "valid_returns": 99379,
+      "coverage_percent": 99.42970915166734,
+      "MAE_valid_uncapped_cm": 123.3184524841224,
+      "RMSE_valid_uncapped_cm": 324.3133693940045,
+      "median_valid_uncapped_cm": 42.32010273908928,
+      "signed_median_bias_cm": -23.152340871471644,
+      "median_predicted_over_measured": 0.9639297712674161,
+      "within20_all_percent": 23.857167155249176,
+      "within20_valid_percent": 23.994002757121727,
+      "clipped1m_missing1m_cm": 49.747254804096706
+    },
+    "map_original_hard": {
+      "returns": 99949,
+      "valid_returns": 99038,
+      "coverage_percent": 99.08853515292799,
+      "MAE_valid_uncapped_cm": 161.4377660476489,
+      "RMSE_valid_uncapped_cm": 400.57135898331245,
+      "median_valid_uncapped_cm": 43.240372909083824,
+      "signed_median_bias_cm": 25.03527696422241,
+      "median_predicted_over_measured": 1.0415826336652199,
+      "within20_all_percent": 24.39844320603508,
+      "within20_valid_percent": 24.622872028918195,
+      "clipped1m_missing1m_cm": 53.24045157160794
+    },
+    "map_dense_hard": {
+      "returns": 99949,
+      "valid_returns": 99379,
+      "coverage_percent": 99.42970915166734,
+      "MAE_valid_uncapped_cm": 123.3184524841224,
+      "RMSE_valid_uncapped_cm": 324.3133693940045,
+      "median_valid_uncapped_cm": 42.32010273908928,
+      "signed_median_bias_cm": -23.152340871471644,
+      "median_predicted_over_measured": 0.9639297712674161,
+      "within20_all_percent": 23.857167155249176,
+      "within20_valid_percent": 23.994002757121727,
+      "clipped1m_missing1m_cm": 49.747254804096706
+    },
+    "map_sparse_gp": {
+      "returns": 99949,
+      "valid_returns": 99350,
+      "coverage_percent": 99.4006943541206,
+      "MAE_valid_uncapped_cm": 128.57944640096594,
+      "RMSE_valid_uncapped_cm": 344.20176333920557,
+      "median_valid_uncapped_cm": 30.3952106718425,
+      "signed_median_bias_cm": 4.467452513292924,
+      "median_predicted_over_measured": 1.0073397029562279,
+      "within20_all_percent": 37.95235570140772,
+      "within20_valid_percent": 38.18117765475591,
+      "clipped1m_missing1m_cm": 45.109069897385986
+    },
+    "map_sparse_gp_hard": {
+      "returns": 99949,
+      "valid_returns": 99350,
+      "coverage_percent": 99.4006943541206,
+      "MAE_valid_uncapped_cm": 128.57944640096594,
+      "RMSE_valid_uncapped_cm": 344.20176333920557,
+      "median_valid_uncapped_cm": 30.3952106718425,
+      "signed_median_bias_cm": 4.467452513292924,
+      "median_predicted_over_measured": 1.0073397029562279,
+      "within20_all_percent": 37.95235570140772,
+      "within20_valid_percent": 38.18117765475591,
+      "clipped1m_missing1m_cm": 45.109069897385986
+    }
+  }
+}

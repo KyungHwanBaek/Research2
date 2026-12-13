@@ -1,0 +1,25 @@
+"""RGB-point Poisson candidates and conservative visibility-checked graft."""
+import argparse,json,gc
+import numpy as np,open3d as o
+from scipy.spatial import cKDTree
+from final_rgb_common import OUT,SRC,CAM,BASE_RECORD,save,sha
+def run():
+    pc=o.io.read_point_cloud(str(OUT/'graph/points.ply'));assert len(pc.points)>5000;pc=pc.voxel_down_sample(.08);pc,_=pc.remove_statistical_outlier(nb_neighbors=20,std_ratio=2.5);pts=np.asarray(pc.points);pts+=np.random.default_rng(20261211).normal(0,1e-4,pts.shape);radial=np.asarray(pc.normals).copy();pc.estimate_normals(o.geometry.KDTreeSearchParamHybrid(radius=.25,max_nn=30));n=np.asarray(pc.normals);n[(n*radial).sum(1)<0]*=-1;pc.normalize_normals();mesh,density=o.geometry.TriangleMesh.create_from_point_cloud_poisson(pc,depth=9,scale=1.07,linear_fit=False,n_threads=3);mesh.remove_vertices_by_mask(np.asarray(density)<np.quantile(density,.01));v=np.asarray(mesh.vertices);tri=np.asarray(mesh.triangles);tree=cKDTree(np.asarray(pc.points));distance=[];edge=[]
+    for s in range(0,len(tri),80000):
+        q=v[tri[s:s+80000]];d,_=tree.query(np.concatenate([q,q.mean(1,keepdims=True)],axis=1).reshape(-1,3),workers=2);distance.append(d.reshape(-1,4).max(1));edge.append(np.maximum.reduce([np.linalg.norm(q[:,a]-q[:,b],axis=1) for a,b in [(0,1),(1,2),(2,0)]]))
+    distance=np.concatenate(distance);edge=np.concatenate(edge)
+    for trim,case in [(.2,'poisson20'),(.45,'poisson45')]:
+        m=o.geometry.TriangleMesh(mesh);m.remove_triangles_by_mask((distance>trim)|(edge>.8));m.remove_unreferenced_vertices();m.compute_vertex_normals();dest=OUT/'models'/case;dest.mkdir(parents=True,exist_ok=True);o.io.write_triangle_mesh(str(dest/'surface.ply'),m);save(dest/'construction.json',{'method':case,'camera':str(CAM),'source':'RGB points with >=2 other temporal depth supports','RGB_views':88,'points':len(pc.points),'triangles':len(m.triangles),'Poisson_depth':9,'numerical_coordinate_jitter_std_m':1e-4,'jitter_seed':20261211,'max_distance_from_RGB_evidence_m':trim,'max_edge_m':.8,'LiDAR_used':False,'PatchMatch_used':False});link=OUT/'depths'/case
+        if not link.exists():link.symlink_to(SRC/'depths/map_sparse_gp_hard',target_is_directory=True)
+        print('POISSON_FINAL',case,len(m.triangles),flush=True)
+def graft():
+    record=json.loads(BASE_RECORD.read_text());assert sha(record['selected_mesh'])==record['selected_mesh_sha256'];base=o.io.read_triangle_mesh(record['selected_mesh']);assert (OUT/'models/poisson45/surface.ply').exists();prior=o.io.read_triangle_mesh(str(OUT/'models/poisson45/surface.ply'));assert len(prior.triangles)>1000;v=np.asarray(prior.vertices);t=np.asarray(prior.triangles);centers=v[t].mean(1);scene=o.t.geometry.RaycastingScene(nthreads=3);scene.add_triangles(o.t.geometry.TriangleMesh.from_legacy(base));near=scene.compute_closest_points(o.core.Tensor(centers.astype('float32')),nthreads=3)['points'].numpy();dist=np.linalg.norm(near-centers,axis=1);ids=np.flatnonzero((dist>.08)&(dist<3));qv=centers[ids];missing=np.zeros(len(ids),'uint8');support=np.zeros(len(ids),'uint8');bad=np.zeros(len(ids),'uint8')
+    for j in range(0,88,2):
+        z=np.load(SRC/'depths/map_sparse_gp_hard'/f'{j:03d}.npz');P=z['pose'];K=z['K'];q=(qv-P[:3,3])@P[:3,:3];uv=q[:,:2]/np.maximum(q[:,2:],1e-8)*[K[0,0],K[1,1]]+K[:2,2];h,w=z['depth'].shape;inside=(q[:,2]>1)&(uv[:,0]>=1)&(uv[:,0]<w-2)&(uv[:,1]>=1)&(uv[:,1]<h-2);ix=np.rint(uv).astype(int);ix[:,0]=np.clip(ix[:,0],0,w-1);ix[:,1]=np.clip(ix[:,1],0,h-1);pd=z['depth'][ix[:,1],ix[:,0]];agree=inside&(pd>1)&(np.abs(pd-q[:,2])<.15+.02*q[:,2]);support+=agree;which=np.flatnonzero(inside)
+        if len(which):
+            ray=qv[which]-P[:3,3];r=np.linalg.norm(ray,axis=1);rays=np.c_[np.broadcast_to(P[:3,3],ray.shape),ray/r[:,None]].astype('float32');hit=scene.cast_rays(o.core.Tensor(rays),nthreads=3)['t_hit'].numpy();missing[which]+=agree[which]&~np.isfinite(hit);bad[which]+=np.isfinite(hit)&(hit>r+.2+.01*r)
+    keep=np.zeros(len(t),bool);keep[ids[(missing>=2)&(support>=3)&(bad<=1)]]=True;patch=o.geometry.TriangleMesh(prior);patch.remove_triangles_by_mask(~keep);patch.remove_unreferenced_vertices();result=base+patch;result.compute_vertex_normals();dest=OUT/'models/graft_verified';dest.mkdir(parents=True,exist_ok=True);o.io.write_triangle_mesh(str(dest/'surface.ply'),result);save(dest/'construction.json',{'method':'graft_verified','camera':str(CAM),'base':record['selected_mesh'],'base_sha256':record['selected_mesh_sha256'],'base_triangles_preserved':len(base.triangles),'added_triangles':len(patch.triangles),'triangles':len(result.triangles),'rule':'Poisson faces within45cm of supported RGB points; >=3 RGB depth agreeing views; baseline missing in>=2 agreeing RGB views; <=1 apparent free-space conflict. No sensor data.','LiDAR_used':False,'PatchMatch_used':False});link=OUT/'depths/graft_verified'
+    if not link.exists():link.symlink_to(SRC/'depths/map_sparse_gp_hard',target_is_directory=True)
+    print('GRAFT_FINAL',len(patch.triangles),flush=True)
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--graft',action='store_true');a=p.parse_args();graft() if a.graft else run()

@@ -1,0 +1,19 @@
+{
+  "method": "RGB_plane_constraint_50",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "source": "project:/experiments/rgb_improve_20261204/models/weighted_compact/surface.ply",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "RGB_cloud_points": 424247,
+  "RGB_support_min": 4,
+  "local_plane_neighbors": 16,
+  "planarity_max": 0.025,
+  "point_distance_max_m": 0.25,
+  "normal_alignment_min": 0.7,
+  "deformation_strength": 0.5,
+  "screened_displacement_regularization": 0.15,
+  "triangles": 1500000,
+  "constrained_vertices": 33238,
+  "mean_motion_m": 0.0008801470246418615,
+  "max_motion_m": 0.08702624421537773
+}

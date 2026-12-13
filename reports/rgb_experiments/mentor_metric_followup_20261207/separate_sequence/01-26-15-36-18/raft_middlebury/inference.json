@@ -1,0 +1,52 @@
+{
+  "checkpoint": "middlebury",
+  "checkpoint_sha256": "d22e84c0e431bf31d7cc66902c40601859eb40b35ef7f4399ea81276c2915819",
+  "sequence": "01-26-15-36-18",
+  "pairs": 6,
+  "expected_pairs": 6,
+  "complete": true,
+  "pose_coordinate_frame": "Each capture has its own local stereo frame; no global trajectory",
+  "strict_checkpoint_load": true,
+  "resolution": [
+    960,
+    720
+  ],
+  "iterations": 20,
+  "baseline_m": 0.1321332142413074,
+  "depth_equation": "z=abs(P2[0,3])/(disparity-(cx_left-cx_right))",
+  "right_camera": "derived from same calibrated stereo rig as rectification, not unrelated estimated right pose",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "rows": [
+    {
+      "frame": 0,
+      "seconds": 5.707566976547241,
+      "median_LR_px": 0.07332038879394531
+    },
+    {
+      "frame": 3,
+      "seconds": 5.406205892562866,
+      "median_LR_px": 0.10904788970947266
+    },
+    {
+      "frame": 6,
+      "seconds": 5.405669689178467,
+      "median_LR_px": 0.07642745971679688
+    },
+    {
+      "frame": 9,
+      "seconds": 5.511283874511719,
+      "median_LR_px": 0.077972412109375
+    },
+    {
+      "frame": 12,
+      "seconds": 5.454236268997192,
+      "median_LR_px": 0.08338165283203125
+    },
+    {
+      "frame": 15,
+      "seconds": 5.52250599861145,
+      "median_LR_px": 0.10062217712402344
+    }
+  ]
+}

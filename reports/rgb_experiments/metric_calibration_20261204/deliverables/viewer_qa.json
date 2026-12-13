@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "id": "previous_RGB_mesh",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "raft_factory",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "raft_rgb_calibrated",
+      "triangles": 89999,
+      "glError": 0
+    },
+    {
+      "id": "map_intrinsics",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "map_intrinsics_pose",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "map_intrinsics_stereo_scale",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "map_intrinsics_pose_stereo_scale",
+      "triangles": 90000,
+      "glError": 0
+    },
+    {
+      "id": "map_rgb_anchors",
+      "triangles": 89999,
+      "glError": 0
+    },
+    {
+      "id": "raft_factory_factory_control",
+      "triangles": 89999,
+      "glError": 0
+    },
+    {
+      "id": "map_intrinsics_pose_factory_control",
+      "triangles": 90000,
+      "glError": 0
+    }
+  ],
+  "orbit_sync": true,
+  "mobile_layout": true,
+  "page_errors": []
+}

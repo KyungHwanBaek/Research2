@@ -1,0 +1,855 @@
+{
+  "method": "vggt_predcamera",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "triangles": 7639216,
+  "LiDAR_used": false,
+  "design": {
+    "utc": "2026-11-24T07:31:22Z",
+    "hypothesis": "Replacing predicted camera geometry with SfM cameras may break internally coherent VGGT depths. Preserve predicted K and relative poses, align each whole window to RGB camera centers and orientations, without LiDAR.",
+    "input": "All88 RGB in21 overlapping8-photo windows,518x392. OfficialVGGT1B.",
+    "fusion": "Confidence>=35percentile;1other internal depth-map support,10cm+3percent tolerance,6cm TSDF,trunc18cm.",
+    "evaluation_camera": "The same original RGB master trajectory, as independent-of-LiDAR coordinate reference. Window pose misalignment is part of reconstruction error; do not fit geometry against sensor."
+  },
+  "view_counts": [
+    {
+      "batch": "batch_000",
+      "photo": 0,
+      "pixels": 169378
+    },
+    {
+      "batch": "batch_000",
+      "photo": 1,
+      "pixels": 161168
+    },
+    {
+      "batch": "batch_000",
+      "photo": 2,
+      "pixels": 131807
+    },
+    {
+      "batch": "batch_000",
+      "photo": 3,
+      "pixels": 179487
+    },
+    {
+      "batch": "batch_000",
+      "photo": 4,
+      "pixels": 132253
+    },
+    {
+      "batch": "batch_000",
+      "photo": 5,
+      "pixels": 165301
+    },
+    {
+      "batch": "batch_000",
+      "photo": 6,
+      "pixels": 125522
+    },
+    {
+      "batch": "batch_000",
+      "photo": 7,
+      "pixels": 120297
+    },
+    {
+      "batch": "batch_004",
+      "photo": 4,
+      "pixels": 103407
+    },
+    {
+      "batch": "batch_004",
+      "photo": 5,
+      "pixels": 105602
+    },
+    {
+      "batch": "batch_004",
+      "photo": 6,
+      "pixels": 127538
+    },
+    {
+      "batch": "batch_004",
+      "photo": 7,
+      "pixels": 123713
+    },
+    {
+      "batch": "batch_004",
+      "photo": 8,
+      "pixels": 129425
+    },
+    {
+      "batch": "batch_004",
+      "photo": 9,
+      "pixels": 127391
+    },
+    {
+      "batch": "batch_004",
+      "photo": 10,
+      "pixels": 128204
+    },
+    {
+      "batch": "batch_004",
+      "photo": 11,
+      "pixels": 125793
+    },
+    {
+      "batch": "batch_008",
+      "photo": 8,
+      "pixels": 116572
+    },
+    {
+      "batch": "batch_008",
+      "photo": 9,
+      "pixels": 117268
+    },
+    {
+      "batch": "batch_008",
+      "photo": 10,
+      "pixels": 128877
+    },
+    {
+      "batch": "batch_008",
+      "photo": 11,
+      "pixels": 126097
+    },
+    {
+      "batch": "batch_008",
+      "photo": 12,
+      "pixels": 128269
+    },
+    {
+      "batch": "batch_008",
+      "photo": 13,
+      "pixels": 124919
+    },
+    {
+      "batch": "batch_008",
+      "photo": 14,
+      "pixels": 127746
+    },
+    {
+      "batch": "batch_008",
+      "photo": 15,
+      "pixels": 129644
+    },
+    {
+      "batch": "batch_012",
+      "photo": 12,
+      "pixels": 119500
+    },
+    {
+      "batch": "batch_012",
+      "photo": 13,
+      "pixels": 119152
+    },
+    {
+      "batch": "batch_012",
+      "photo": 14,
+      "pixels": 127399
+    },
+    {
+      "batch": "batch_012",
+      "photo": 15,
+      "pixels": 128893
+    },
+    {
+      "batch": "batch_012",
+      "photo": 16,
+      "pixels": 123151
+    },
+    {
+      "batch": "batch_012",
+      "photo": 17,
+      "pixels": 123536
+    },
+    {
+      "batch": "batch_012",
+      "photo": 18,
+      "pixels": 124697
+    },
+    {
+      "batch": "batch_012",
+      "photo": 19,
+      "pixels": 122056
+    },
+    {
+      "batch": "batch_016",
+      "photo": 16,
+      "pixels": 119879
+    },
+    {
+      "batch": "batch_016",
+      "photo": 17,
+      "pixels": 119274
+    },
+    {
+      "batch": "batch_016",
+      "photo": 18,
+      "pixels": 127592
+    },
+    {
+      "batch": "batch_016",
+      "photo": 19,
+      "pixels": 125773
+    },
+    {
+      "batch": "batch_016",
+      "photo": 20,
+      "pixels": 131167
+    },
+    {
+      "batch": "batch_016",
+      "photo": 21,
+      "pixels": 130637
+    },
+    {
+      "batch": "batch_016",
+      "photo": 22,
+      "pixels": 130399
+    },
+    {
+      "batch": "batch_016",
+      "photo": 23,
+      "pixels": 130474
+    },
+    {
+      "batch": "batch_020",
+      "photo": 20,
+      "pixels": 122969
+    },
+    {
+      "batch": "batch_020",
+      "photo": 21,
+      "pixels": 123820
+    },
+    {
+      "batch": "batch_020",
+      "photo": 22,
+      "pixels": 130800
+    },
+    {
+      "batch": "batch_020",
+      "photo": 23,
+      "pixels": 130675
+    },
+    {
+      "batch": "batch_020",
+      "photo": 24,
+      "pixels": 131349
+    },
+    {
+      "batch": "batch_020",
+      "photo": 25,
+      "pixels": 129075
+    },
+    {
+      "batch": "batch_020",
+      "photo": 26,
+      "pixels": 130455
+    },
+    {
+      "batch": "batch_020",
+      "photo": 27,
+      "pixels": 129548
+    },
+    {
+      "batch": "batch_024",
+      "photo": 24,
+      "pixels": 121514
+    },
+    {
+      "batch": "batch_024",
+      "photo": 25,
+      "pixels": 122560
+    },
+    {
+      "batch": "batch_024",
+      "photo": 26,
+      "pixels": 131168
+    },
+    {
+      "batch": "batch_024",
+      "photo": 27,
+      "pixels": 130079
+    },
+    {
+      "batch": "batch_024",
+      "photo": 28,
+      "pixels": 130837
+    },
+    {
+      "batch": "batch_024",
+      "photo": 29,
+      "pixels": 129753
+    },
+    {
+      "batch": "batch_024",
+      "photo": 30,
+      "pixels": 131326
+    },
+    {
+      "batch": "batch_024",
+      "photo": 31,
+      "pixels": 131042
+    },
+    {
+      "batch": "batch_028",
+      "photo": 28,
+      "pixels": 120361
+    },
+    {
+      "batch": "batch_028",
+      "photo": 29,
+      "pixels": 122769
+    },
+    {
+      "batch": "batch_028",
+      "photo": 30,
+      "pixels": 131509
+    },
+    {
+      "batch": "batch_028",
+      "photo": 31,
+      "pixels": 130902
+    },
+    {
+      "batch": "batch_028",
+      "photo": 32,
+      "pixels": 129258
+    },
+    {
+      "batch": "batch_028",
+      "photo": 33,
+      "pixels": 127961
+    },
+    {
+      "batch": "batch_028",
+      "photo": 34,
+      "pixels": 121743
+    },
+    {
+      "batch": "batch_028",
+      "photo": 35,
+      "pixels": 120763
+    },
+    {
+      "batch": "batch_032",
+      "photo": 32,
+      "pixels": 121631
+    },
+    {
+      "batch": "batch_032",
+      "photo": 33,
+      "pixels": 122006
+    },
+    {
+      "batch": "batch_032",
+      "photo": 34,
+      "pixels": 122769
+    },
+    {
+      "batch": "batch_032",
+      "photo": 35,
+      "pixels": 123263
+    },
+    {
+      "batch": "batch_032",
+      "photo": 36,
+      "pixels": 112995
+    },
+    {
+      "batch": "batch_032",
+      "photo": 37,
+      "pixels": 112157
+    },
+    {
+      "batch": "batch_032",
+      "photo": 38,
+      "pixels": 123402
+    },
+    {
+      "batch": "batch_032",
+      "photo": 39,
+      "pixels": 125746
+    },
+    {
+      "batch": "batch_036",
+      "photo": 36,
+      "pixels": 120828
+    },
+    {
+      "batch": "batch_036",
+      "photo": 37,
+      "pixels": 123448
+    },
+    {
+      "batch": "batch_036",
+      "photo": 38,
+      "pixels": 130755
+    },
+    {
+      "batch": "batch_036",
+      "photo": 39,
+      "pixels": 129263
+    },
+    {
+      "batch": "batch_036",
+      "photo": 40,
+      "pixels": 131310
+    },
+    {
+      "batch": "batch_036",
+      "photo": 41,
+      "pixels": 129735
+    },
+    {
+      "batch": "batch_036",
+      "photo": 42,
+      "pixels": 129555
+    },
+    {
+      "batch": "batch_036",
+      "photo": 43,
+      "pixels": 128818
+    },
+    {
+      "batch": "batch_040",
+      "photo": 40,
+      "pixels": 122400
+    },
+    {
+      "batch": "batch_040",
+      "photo": 41,
+      "pixels": 126151
+    },
+    {
+      "batch": "batch_040",
+      "photo": 42,
+      "pixels": 130955
+    },
+    {
+      "batch": "batch_040",
+      "photo": 43,
+      "pixels": 128050
+    },
+    {
+      "batch": "batch_040",
+      "photo": 44,
+      "pixels": 131659
+    },
+    {
+      "batch": "batch_040",
+      "photo": 45,
+      "pixels": 131339
+    },
+    {
+      "batch": "batch_040",
+      "photo": 46,
+      "pixels": 131516
+    },
+    {
+      "batch": "batch_040",
+      "photo": 47,
+      "pixels": 130329
+    },
+    {
+      "batch": "batch_044",
+      "photo": 44,
+      "pixels": 122636
+    },
+    {
+      "batch": "batch_044",
+      "photo": 45,
+      "pixels": 125416
+    },
+    {
+      "batch": "batch_044",
+      "photo": 46,
+      "pixels": 131728
+    },
+    {
+      "batch": "batch_044",
+      "photo": 47,
+      "pixels": 130003
+    },
+    {
+      "batch": "batch_044",
+      "photo": 48,
+      "pixels": 130517
+    },
+    {
+      "batch": "batch_044",
+      "photo": 49,
+      "pixels": 130068
+    },
+    {
+      "batch": "batch_044",
+      "photo": 50,
+      "pixels": 130741
+    },
+    {
+      "batch": "batch_044",
+      "photo": 51,
+      "pixels": 127747
+    },
+    {
+      "batch": "batch_048",
+      "photo": 48,
+      "pixels": 119606
+    },
+    {
+      "batch": "batch_048",
+      "photo": 49,
+      "pixels": 121129
+    },
+    {
+      "batch": "batch_048",
+      "photo": 50,
+      "pixels": 130272
+    },
+    {
+      "batch": "batch_048",
+      "photo": 51,
+      "pixels": 130357
+    },
+    {
+      "batch": "batch_048",
+      "photo": 52,
+      "pixels": 125735
+    },
+    {
+      "batch": "batch_048",
+      "photo": 53,
+      "pixels": 123443
+    },
+    {
+      "batch": "batch_048",
+      "photo": 54,
+      "pixels": 124376
+    },
+    {
+      "batch": "batch_048",
+      "photo": 55,
+      "pixels": 121137
+    },
+    {
+      "batch": "batch_052",
+      "photo": 52,
+      "pixels": 112301
+    },
+    {
+      "batch": "batch_052",
+      "photo": 53,
+      "pixels": 112375
+    },
+    {
+      "batch": "batch_052",
+      "photo": 54,
+      "pixels": 120977
+    },
+    {
+      "batch": "batch_052",
+      "photo": 55,
+      "pixels": 120552
+    },
+    {
+      "batch": "batch_052",
+      "photo": 56,
+      "pixels": 125199
+    },
+    {
+      "batch": "batch_052",
+      "photo": 57,
+      "pixels": 125515
+    },
+    {
+      "batch": "batch_052",
+      "photo": 58,
+      "pixels": 122888
+    },
+    {
+      "batch": "batch_052",
+      "photo": 59,
+      "pixels": 121457
+    },
+    {
+      "batch": "batch_056",
+      "photo": 56,
+      "pixels": 121552
+    },
+    {
+      "batch": "batch_056",
+      "photo": 57,
+      "pixels": 119679
+    },
+    {
+      "batch": "batch_056",
+      "photo": 58,
+      "pixels": 123323
+    },
+    {
+      "batch": "batch_056",
+      "photo": 59,
+      "pixels": 121136
+    },
+    {
+      "batch": "batch_056",
+      "photo": 60,
+      "pixels": 120315
+    },
+    {
+      "batch": "batch_056",
+      "photo": 61,
+      "pixels": 121757
+    },
+    {
+      "batch": "batch_056",
+      "photo": 62,
+      "pixels": 122648
+    },
+    {
+      "batch": "batch_056",
+      "photo": 63,
+      "pixels": 126305
+    },
+    {
+      "batch": "batch_060",
+      "photo": 60,
+      "pixels": 116059
+    },
+    {
+      "batch": "batch_060",
+      "photo": 61,
+      "pixels": 117170
+    },
+    {
+      "batch": "batch_060",
+      "photo": 62,
+      "pixels": 124445
+    },
+    {
+      "batch": "batch_060",
+      "photo": 63,
+      "pixels": 126626
+    },
+    {
+      "batch": "batch_060",
+      "photo": 64,
+      "pixels": 126854
+    },
+    {
+      "batch": "batch_060",
+      "photo": 65,
+      "pixels": 128084
+    },
+    {
+      "batch": "batch_060",
+      "photo": 66,
+      "pixels": 130578
+    },
+    {
+      "batch": "batch_060",
+      "photo": 67,
+      "pixels": 129674
+    },
+    {
+      "batch": "batch_064",
+      "photo": 64,
+      "pixels": 119000
+    },
+    {
+      "batch": "batch_064",
+      "photo": 65,
+      "pixels": 118467
+    },
+    {
+      "batch": "batch_064",
+      "photo": 66,
+      "pixels": 127817
+    },
+    {
+      "batch": "batch_064",
+      "photo": 67,
+      "pixels": 126838
+    },
+    {
+      "batch": "batch_064",
+      "photo": 68,
+      "pixels": 119999
+    },
+    {
+      "batch": "batch_064",
+      "photo": 69,
+      "pixels": 119086
+    },
+    {
+      "batch": "batch_064",
+      "photo": 70,
+      "pixels": 120934
+    },
+    {
+      "batch": "batch_064",
+      "photo": 71,
+      "pixels": 120741
+    },
+    {
+      "batch": "batch_068",
+      "photo": 68,
+      "pixels": 135112
+    },
+    {
+      "batch": "batch_068",
+      "photo": 69,
+      "pixels": 133482
+    },
+    {
+      "batch": "batch_068",
+      "photo": 70,
+      "pixels": 114374
+    },
+    {
+      "batch": "batch_068",
+      "photo": 71,
+      "pixels": 141211
+    },
+    {
+      "batch": "batch_068",
+      "photo": 72,
+      "pixels": 121581
+    },
+    {
+      "batch": "batch_068",
+      "photo": 73,
+      "pixels": 120434
+    },
+    {
+      "batch": "batch_068",
+      "photo": 74,
+      "pixels": 127203
+    },
+    {
+      "batch": "batch_068",
+      "photo": 75,
+      "pixels": 129058
+    },
+    {
+      "batch": "batch_072",
+      "photo": 72,
+      "pixels": 121040
+    },
+    {
+      "batch": "batch_072",
+      "photo": 73,
+      "pixels": 120108
+    },
+    {
+      "batch": "batch_072",
+      "photo": 74,
+      "pixels": 129083
+    },
+    {
+      "batch": "batch_072",
+      "photo": 75,
+      "pixels": 128848
+    },
+    {
+      "batch": "batch_072",
+      "photo": 76,
+      "pixels": 127651
+    },
+    {
+      "batch": "batch_072",
+      "photo": 77,
+      "pixels": 129820
+    },
+    {
+      "batch": "batch_072",
+      "photo": 78,
+      "pixels": 127215
+    },
+    {
+      "batch": "batch_072",
+      "photo": 79,
+      "pixels": 126584
+    },
+    {
+      "batch": "batch_076",
+      "photo": 76,
+      "pixels": 118275
+    },
+    {
+      "batch": "batch_076",
+      "photo": 77,
+      "pixels": 117453
+    },
+    {
+      "batch": "batch_076",
+      "photo": 78,
+      "pixels": 124537
+    },
+    {
+      "batch": "batch_076",
+      "photo": 79,
+      "pixels": 124258
+    },
+    {
+      "batch": "batch_076",
+      "photo": 80,
+      "pixels": 125238
+    },
+    {
+      "batch": "batch_076",
+      "photo": 81,
+      "pixels": 127266
+    },
+    {
+      "batch": "batch_076",
+      "photo": 82,
+      "pixels": 126892
+    },
+    {
+      "batch": "batch_076",
+      "photo": 83,
+      "pixels": 127037
+    },
+    {
+      "batch": "batch_080",
+      "photo": 80,
+      "pixels": 117106
+    },
+    {
+      "batch": "batch_080",
+      "photo": 81,
+      "pixels": 116097
+    },
+    {
+      "batch": "batch_080",
+      "photo": 82,
+      "pixels": 125491
+    },
+    {
+      "batch": "batch_080",
+      "photo": 83,
+      "pixels": 127113
+    },
+    {
+      "batch": "batch_080",
+      "photo": 84,
+      "pixels": 130804
+    },
+    {
+      "batch": "batch_080",
+      "photo": 85,
+      "pixels": 131499
+    },
+    {
+      "batch": "batch_080",
+      "photo": 86,
+      "pixels": 130729
+    },
+    {
+      "batch": "batch_080",
+      "photo": 87,
+      "pixels": 131722
+    }
+  ]
+}

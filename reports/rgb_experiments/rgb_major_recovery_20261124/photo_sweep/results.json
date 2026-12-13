@@ -1,0 +1,47 @@
+[
+  {
+    "region": 1,
+    "target_grid_points": 628,
+    "nominal_visible2plus": 0,
+    "maximum_score": 0.9865342378616333,
+    "score_pass_07": 151,
+    "sweep_strict": {
+      "accepted_points": 110,
+      "triangles": 28
+    },
+    "sweep_relaxed": {
+      "accepted_points": 140,
+      "triangles": 46
+    }
+  },
+  {
+    "region": 2,
+    "target_grid_points": 1116,
+    "nominal_visible2plus": 0,
+    "maximum_score": 0.9857295751571655,
+    "score_pass_07": 600,
+    "sweep_strict": {
+      "accepted_points": 391,
+      "triangles": 116
+    },
+    "sweep_relaxed": {
+      "accepted_points": 520,
+      "triangles": 194
+    }
+  },
+  {
+    "region": 3,
+    "target_grid_points": 745,
+    "nominal_visible2plus": 9,
+    "maximum_score": 0.9313120245933533,
+    "score_pass_07": 29,
+    "sweep_strict": {
+      "accepted_points": 22,
+      "triangles": 2
+    },
+    "sweep_relaxed": {
+      "accepted_points": 28,
+      "triangles": 4
+    }
+  }
+]

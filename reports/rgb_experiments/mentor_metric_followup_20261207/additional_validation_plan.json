@@ -1,0 +1,17 @@
+{
+  "additional_sequence_check": {
+    "sequence": "01-26-15-36-18",
+    "frames": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "selection": "Uniform frames predeclared using only RGB availability, before new sensor evaluation",
+    "scope": "Adjacent capture sequence, per-capture metric stereo depth; not independently reconstructed global3D or an unseen sensor/domain."
+  },
+  "synthetic_geometry_check": "Known1.17 scale, rotation and translation recovered by all-camera alignment to numerical1e-9 tolerance.",
+  "planning_note": "Supplement added after primary Map development evaluation; additional-sequence sensor values had not been read. Primary protocol restored byte-identically."
+}

@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-04",
+  "scope": "RAFT-Stereo and MapAnything only. No PatchMatch files edited or executed. No fine tuning or hole filling.",
+  "RGB_views": 88,
+  "physical_baseline_m": 0.13213321424130742,
+  "camera_stereo_baseline_median": 0.13213321424130758,
+  "camera_file": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "factory_calibration_sha256": "f6e77f5bd8c7121e895149a06e5331c4d2436d6ea87e6efa0a7f79aff7c309e1",
+  "cases": [
+    "raft_factory",
+    "raft_rgb_calibrated",
+    "map_intrinsics",
+    "map_intrinsics_pose"
+  ],
+  "fixed_parameters": {
+    "raft_size": [
+      960,
+      720
+    ],
+    "raft_iterations": 20,
+    "map_size": 518,
+    "map_window": 8,
+    "no_LiDAR_scale_fit": true,
+    "no_output_depth_rescaling": true,
+    "depth_bounds_m": [
+      1,
+      45
+    ],
+    "TSDF_voxel_m": 0.06
+  },
+  "evaluation": "Same raw LiDAR returns projected through factory extrinsics; per-frame optical-axis depth evaluated before multi-view fusion. Geometry then evaluated separately. Scene already exposed during prior development.",
+  "inputs": [
+    {
+      "name": "left/000000.png",
+      "sha256": "f5edcc6887eb91c3244953ddef07d0fb15f8d94a014fcdc63f4bad7714c8e82f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000000.png",
+      "sha256": "5b3b0cb9a15959837fdafbafa606ef466bc5e6d1eb90db1ee7917af35dd54c74",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000001.png",
+      "sha256": "b3084a746bef6f704b49f7b9bc35b953166e6099bbd05d5a29afe81f514f3bee",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000001.png",
+      "sha256": "689f6a60e5ecfb2fbda90913a091b19678164f46579f4d4d26703c7b5ffa42a9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000002.png",
+      "sha256": "58ff4e8e8935b158f1b2be28e461c2b13a7a668a8b392ea214eb2445fa182151",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000002.png",
+      "sha256": "480f79f0673560c419b864cee3293496e3ff446cc1f735f8bd759f2ca3ed932d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000003.png",
+      "sha256": "624215018464faf0cd681c2c6327863692b9d70a2dc8e95a3d6eb76d602875ca",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000003.png",
+      "sha256": "5958d139dfef9a415aa5850bd4d0dfdae418672e0b0a572a5c804f29df86e336",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000004.png",
+      "sha256": "ce087a70fa5217365764bf23717e21241f0848045191d5e7ca9f21ecba616a5a",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000004.png",
+      "sha256": "b00a73c825c3704449bbefbfef55a816af42c33c8b0c8c6b6f7da036f1567f69",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000005.png",
+      "sha256": "87cb4e70cf8613eda4183db65c4af68263bcc9e3281dc467d275fbf48ff00b41",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000005.png",
+      "sha256": "74a6c811fc68071c134f95979635f5d16143eb6bdf90edc789de4da9d31e8afe",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000006.png",
+      "sha256": "948ce6ec17a23bbee1ab8f5f13cbbf98f4b1e0780a7dc62755442f0f7f291109",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000006.png",
+      "sha256": "dca07e20dc44afe0bcb159dcb3f313f3d3044706ba19b7bbc6fa681f05698880",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000007.png",
+      "sha256": "8aae8775b20e7e500e046ba69255db6c214e43e73683318cbb640116ecffc6a1",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000007.png",
+      "sha256": "31b1b6958aa81f4a88b21b97faf6da19de23e1bc61975eb3b21355356f1308a9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000008.png",
+      "sha256": "760171f422ed8495470b149ef71ab91c38ab8033bd04a9b3c862fc0bc36f59d1",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000008.png",
+      "sha256": "4bb76ee4332a8fb8c97047c06d972bc29495164eddd44e0fe6c2c906f1a8dedf",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000009.png",
+      "sha256": "a51d74c9a0443624e04f4ca67745b992f99737be51b7c2a2cdbebbf012c430fe",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000009.png",
+      "sha256": "6f9b9f69586450593f2d94834325f54a36617aa663d63abdfcc28e22525003de",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000010.png",
+      "sha256": "4b1165a10effe8d204ce8cb246316d0bdf3111cc054c5d64eb6717d3e8bc8e55",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000010.png",
+      "sha256": "8b4265d7945dcc91ac92a74a68a275d49eaae6c21e8b653bf8e51fc8c8f1e245",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000011.png",
+      "sha256": "9cf80aca3bb717ff542f21f7154678b1f57e62a2dc4b155dee7fb1f6cb4e1323",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000011.png",
+      "sha256": "d444e6b5522f76970d3f7010099a4a42e8af19d852098e7df77fb1a6529243c8",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000012.png",
+      "sha256": "ccc0af5e132a091a1928cacb9d06fe448b9579e28ebae96689ff01a5963b6ffa",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000012.png",
+      "sha256": "2b69aa732ff51336e4cd178211b6b589f26410978608fce67a3b0972e88915d9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000013.png",
+      "sha256": "692827e8cb2076530ffd267cb2494deb46165f252407e8f7bd3b46e88df48e80",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000013.png",
+      "sha256": "a64f268f357c81e718ca3b8c8b77aea01cd9f1b602882698b96120d1afec233e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000014.png",
+      "sha256": "bc081fb6b45885f5a3748e5e86dd02e4fd8c362c8026599a7fe30b871f8f404c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000014.png",
+      "sha256": "e34650d80b39748d39e2c30393c9d3c9b23783d8f8240aa945c9fc6ee8c53241",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000015.png",
+      "sha256": "8c6c652bd7a0a4351e4ac21baccd735d0c6ad620da02bc7d8e52a33383e61833",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000015.png",
+      "sha256": "5ac69e3a68f5dfe6668b8b59763fa9cb3e57ad00fbabdcfb35ad3d1e090e6d99",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000016.png",
+      "sha256": "413c3f1b30d86c1af4c7e5f86279627027f4b7cba3b24d51189ae3bc9196e1f7",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000016.png",
+      "sha256": "2b8b19659d79345c67f591b57a367077cf1eace84b50c9318765a52ee510458e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000017.png",
+      "sha256": "8c404298d0f1ce747c1fc569623e859aed7939cdbe1cbc86f479af3283ffc15c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000017.png",
+      "sha256": "95891fc02b7a39d448f75bc2652e78a0acceca1242328b49ca878ba240dc167f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000020.png",
+      "sha256": "b207fb3cb4952a2e140f2c391fad1d5f0390fafab31360f11c221ebb10022c08",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000020.png",
+      "sha256": "37006c62ae9b290d8aaa6e31bb4422a6240dcfa9f96ce099164cbe29199b970d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000021.png",
+      "sha256": "fbdf86b0d13e49a066c46705f202b1a6921d4509ff5d1813d020a175891dd5f0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000021.png",
+      "sha256": "adca7716cb203a9f38e3bee51b17345c60528bdd3e94bdd55e7ab6d302bb9ea9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000022.png",
+      "sha256": "c3714c102936eaf116b99b9781e25924b5241a11ccf18a5dc8b559546016ae45",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000022.png",
+      "sha256": "cce97f392cc5a5312195b4d79e080b626ec7a52c5ca742fd2435dc53bb8f99b2",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000023.png",
+      "sha256": "6e5ec7678708d68e432c3a13ced89bd971d8ba5134b8b372decd197ec774bfb2",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000023.png",
+      "sha256": "de5a65c1c1dce61b290aacf396e390bfcb820e5ac944e583f6c2d1cb5eee80b6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000024.png",
+      "sha256": "bd2b3ee849f3b6346047ffb597cfe7accf45f81c498631191ae18b7f9f7d13d4",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000024.png",
+      "sha256": "f4470d5c8aa960554a5c6c3938b688c9972618abb8bb3ff1e0b0ac0895de8ec9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000025.png",
+      "sha256": "e9816bdcd99759708e6e966aac03a304e74c4cd0d58ea85409014e34e43b8012",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000025.png",
+      "sha256": "721bbccb96462f7deda61e1af3839bf7d441e848d3287d5f0ca55fd1bb009352",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000026.png",
+      "sha256": "01e2fc684582d5d97893af38a0a25c5c79c8b96a711602faa233da37622ac727",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000026.png",
+      "sha256": "fc44a275557ef1bad19ea475159f0538e9549c3440f3455e6c954418f211a2a5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000027.png",
+      "sha256": "28f65ee586b5ecd9a0482b437dc4cdbf2b9fb9c26c5c6ce73c57a527b0a6a00d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000027.png",
+      "sha256": "a6ee98ee25da6c8ba5a9a2372d41a885b371de9ea9cc426a80eada0ef82b5364",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000028.png",
+      "sha256": "86fbbf6a9f81665b951df42faec03603f1a28b7547c505c9013a607c57c371c6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000028.png",
+      "sha256": "4831bba10b7a4df7538a0f39271a7c94cbf868bfffc14b87c8e5fef9df1ea941",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000029.png",
+      "sha256": "da2381288d7a1e29d8036af0193a1cea76afc1bc5fc5a50bb2b2fdcc55da02a9",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000029.png",
+      "sha256": "9856d41627d8ac63c44a6ef95aae8e0a900321c9196873fac7fd22df3803a93f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000030.png",
+      "sha256": "52b1af1ffe11e24f8908ed1074a693253e62c2060e7dbea13c4cfd32d6563be4",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000030.png",
+      "sha256": "22a71108920c59f69fc4735c8ada4d26c80f2f60a4c467da6e425976366a7a43",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000031.png",
+      "sha256": "84ed638c187ef62b92e2b5ca2240db907f64b4f6c950fd8e12745a8036b08876",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000031.png",
+      "sha256": "35aa7ec56b497e97b7adee49dc988f6187e517fab93a27cfcaa18458d9e76398",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000032.png",
+      "sha256": "6f77b13180b41fcb99cf8d8ddcf93f4d155594ba6c07919df42e3eb132db471d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000032.png",
+      "sha256": "449eb51cada0c500735836be6b7ad0e87d7a4b18d9d3749424018ddcdc9c3d8b",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000033.png",
+      "sha256": "13e07ff5feb11e396757f87fa6a55c96e90856502a0f44cea542025e58dc65a0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000033.png",
+      "sha256": "cff3a06a87300fc4c9aad00de38fae40e5f2323a969e003530a42ddc2b71122e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000034.png",
+      "sha256": "cc33946e1c1462393e1ebbb741e1d3a7801bfd759d04b623816304607842e605",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000034.png",
+      "sha256": "4f1786f314cad5a1a58212307add2e4cf9845cb66b34cdeb2201368e51c80e56",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000035.png",
+      "sha256": "009b32fa27b822993baf99964414489d2a76422cfa629a112a41d17962caa476",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000035.png",
+      "sha256": "ad19ac47e7ca5b1d87c9288ee1f1b975cb559f9190e25c7043a01fc274b7c578",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000036.png",
+      "sha256": "acd0016fdaae151bc8c86a1db32192c2416b98d96369448b04e56352f4baaae1",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000036.png",
+      "sha256": "64bae3a5caa4841c8a8af1a10cec16e51bf0ad1dc999d33df060ff06ede5f5cd",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000037.png",
+      "sha256": "af6c0e139097068b79722a1ed1b7c525c8cab814b297855ed60da6f700d74aec",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000037.png",
+      "sha256": "aab57bfced67c02d98d85614eb7b9380d2d551e8413bc009927a8c3a74823183",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000038.png",
+      "sha256": "ab2346d5aca84201780b1b4654386efbb66de619ce3b9500c64669f06003faff",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000038.png",
+      "sha256": "42a724d7067ed39552ece6a502ce3ff6a823e3df71f7b716cbb84585129c18e0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000039.png",
+      "sha256": "08d5330a1aa815d2f8187c05a592a339f5f201834b5d22458416a5f4c4146343",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000039.png",
+      "sha256": "187dbb3563d41b187112a2b41e84efad9a00ec89c3f04e89012d73c1d43a8a4f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000040.png",
+      "sha256": "3cb09d14a88ad7c33f109465e7e323c661d9d17f566aa01af13329a4e74a0573",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000040.png",
+      "sha256": "0d3edac243685938c628966c40c93778a7ca8da335ef0dba5cd76de1649dec1c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000041.png",
+      "sha256": "de4ad34fb3c24cbcc25a58cee1b7948aac6bf3106bfb386ff665100a90c0a0a0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000041.png",
+      "sha256": "c5302d0af1da9ae485816bc8a8160779f377c72bbc8e760d4c4b8647cf69284d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000042.png",
+      "sha256": "15ec199a5a3bb3df5939258830535976e9f1a888846ba880645929293073b536",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000042.png",
+      "sha256": "ce6655c31614c50e30928388deaabb2a660a4ed90fdd979354e1eb98ddd744a8",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000043.png",
+      "sha256": "db1517886923f29f0581b6b8d274889519820d24dbdb34dea7666c1d890e9a5e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000043.png",
+      "sha256": "f12e981b0aea4874786df6f16c45ab24ebd6742030478041559182846b07995d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000044.png",
+      "sha256": "89dd84dce2e52b052e125c2419e63384eb943864e04c3a832bf3cec0b3911463",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000044.png",
+      "sha256": "37ca54cee23d422710e2b045e62d3a30c2421badc2d1a41e53a73f818f47069c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "left/000045.png",
+      "sha256": "ec55a751ac910663a220bd72eb0bd0391cbfb18b451bf0ac0310f9492d9bf4b2",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "name": "right/000045.png",
+      "sha256": "70fa7b4c86780df2429c88d2471d7cccf29bd6ae976c45c363a115bf45580b22",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ],
+  "additional_pre_evaluation_cases": [
+    "map_intrinsics_stereo_scale",
+    "map_intrinsics_pose_stereo_scale",
+    "map_rgb_anchors"
+  ],
+  "stereo_scale_correction": "Before any new LiDAR access: add per-window single uniform scale from measured 0.132133m stereo baseline. Depth and relative translations scaled together; no per-camera pose replacement. Native unscaled outputs retained.",
+  "RGB_anchor_design": "Before any current-run LiDAR access: affine inverse-depth calibration from RGB-only SfM track>=3 and error<=2px; deterministic 80/20 anchors; known input K and fixed RGB poses. Separate prior-based reconstruction branch, not native model geometry."
+}

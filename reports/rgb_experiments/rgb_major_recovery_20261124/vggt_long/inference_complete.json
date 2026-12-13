@@ -1,0 +1,6 @@
+{
+  "batches": 10,
+  "expected": 10,
+  "RGB_photos": 88,
+  "LiDAR_used": false
+}

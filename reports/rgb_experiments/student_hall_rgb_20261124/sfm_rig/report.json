@@ -1,0 +1,15 @@
+{
+  "method": "Fixed RGB-calibrated stereo rig bundle adjustment",
+  "images": 88,
+  "physical_baseline_m": 0.13213321424130742,
+  "mean_reprojection_before_px": 0.8065239470055917,
+  "mean_reprojection_after_px": 1.2861421536405109,
+  "rig_calibration": "RGB-only epipolar fit; factory stereo baseline magnitude",
+  "source": "Original RGB-only SfM",
+  "first_pass_reprojection_error_before_outlier_filter_px": 2.3833137085060695e+149,
+  "removed_bad_tracks": [
+    157,
+    8
+  ],
+  "second_pass": "Robust BA after four-pixel reprojection outlier filtering; iteration budget 150."
+}

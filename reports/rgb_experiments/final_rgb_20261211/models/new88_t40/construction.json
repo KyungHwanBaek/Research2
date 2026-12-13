@@ -1,0 +1,13 @@
+{
+  "method": "new88_t40",
+  "source": "project:/experiments/rgb_conditioned_completion_20261207/depths/map_sparse_gp_hard",
+  "RGB_views": 88,
+  "truncation_m": 0.4,
+  "voxel_m": 0.06,
+  "weighting": "all1,near12+1,near6+2,RGBmeasured+1,RGBmeasuredNear12+1,RGBmeasuredNear6+1; same previous finished fusion policy",
+  "post_face_trimming": false,
+  "triangles": 10529239,
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

@@ -1,0 +1,7377 @@
+[
+  {
+    "key": "01-26-15-57-57_0000",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0000.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 0,
+    "capture_name": "15_57_57_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_57_57_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0008",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0008.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 8,
+    "capture_name": "15_58_05_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_05_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0016",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0016.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 16,
+    "capture_name": "15_58_14_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_14_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0024",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0024.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 24,
+    "capture_name": "15_58_21_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_21_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0032",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0032.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 32,
+    "capture_name": "15_58_28_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_28_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0040",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0040.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 40,
+    "capture_name": "15_58_37_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_37_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0048",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0048.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 48,
+    "capture_name": "15_58_44_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_44_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0056",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0056.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 56,
+    "capture_name": "15_58_51_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_58_51_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0064",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0064.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 64,
+    "capture_name": "15_59_00_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_00_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0072",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0072.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 72,
+    "capture_name": "15_59_08_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_08_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0080",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0080.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 80,
+    "capture_name": "15_59_16_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_16_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0088",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0088.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 88,
+    "capture_name": "15_59_24_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_24_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0096",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0096.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 96,
+    "capture_name": "15_59_32_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_32_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0104",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0104.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 104,
+    "capture_name": "15_59_40_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_40_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0112",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0112.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 112,
+    "capture_name": "15_59_49_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_49_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0120",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0120.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 120,
+    "capture_name": "15_59_57_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/15_59_57_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0128",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0128.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 128,
+    "capture_name": "16_00_06_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_06_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0136",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0136.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 136,
+    "capture_name": "16_00_15_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_15_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0144",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0144.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 144,
+    "capture_name": "16_00_23_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_23_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0152",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0152.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 152,
+    "capture_name": "16_00_32_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_32_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0160",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0160.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 160,
+    "capture_name": "16_00_40_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_40_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0168",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0168.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 168,
+    "capture_name": "16_00_49_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_49_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0176",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0176.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 176,
+    "capture_name": "16_00_57_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_00_57_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0184",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0184.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 184,
+    "capture_name": "16_01_06_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_06_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0192",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0192.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 192,
+    "capture_name": "16_01_13_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_13_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0200",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0200.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 200,
+    "capture_name": "16_01_21_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_21_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0208",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0208.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 208,
+    "capture_name": "16_01_27_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_27_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0216",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0216.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 216,
+    "capture_name": "16_01_36_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_36_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0224",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0224.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 224,
+    "capture_name": "16_01_42_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_42_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0232",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0232.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 232,
+    "capture_name": "16_01_48_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_48_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0240",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0240.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 240,
+    "capture_name": "16_01_56_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_01_56_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0248",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0248.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 248,
+    "capture_name": "16_02_03_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_03_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0256",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0256.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 256,
+    "capture_name": "16_02_13_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_13_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0264",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0264.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 264,
+    "capture_name": "16_02_21_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_21_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0272",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0272.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 272,
+    "capture_name": "16_02_30_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_30_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0280",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0280.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 280,
+    "capture_name": "16_02_38_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_38_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0288",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0288.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 288,
+    "capture_name": "16_02_47_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_47_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0296",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0296.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 296,
+    "capture_name": "16_02_57_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_02_57_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0304",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0304.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 304,
+    "capture_name": "16_03_05_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_05_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0312",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0312.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 312,
+    "capture_name": "16_03_14_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_14_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0320",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0320.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 320,
+    "capture_name": "16_03_23_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_23_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0328",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0328.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 328,
+    "capture_name": "16_03_30_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_30_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0336",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0336.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 336,
+    "capture_name": "16_03_39_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_39_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0344",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0344.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 344,
+    "capture_name": "16_03_47_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_47_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0352",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0352.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 352,
+    "capture_name": "16_03_56_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_03_56_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0360",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0360.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 360,
+    "capture_name": "16_04_05_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_05_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0368",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0368.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 368,
+    "capture_name": "16_04_17_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_17_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0376",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0376.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 376,
+    "capture_name": "16_04_25_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_25_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0384",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0384.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 384,
+    "capture_name": "16_04_35_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_35_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0392",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0392.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 392,
+    "capture_name": "16_04_46_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_46_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0400",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0400.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 400,
+    "capture_name": "16_04_55_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_04_55_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0408",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0408.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 408,
+    "capture_name": "16_05_02_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_02_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0416",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0416.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 416,
+    "capture_name": "16_05_12_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_12_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0424",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0424.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 424,
+    "capture_name": "16_05_20_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_20_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0432",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0432.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 432,
+    "capture_name": "16_05_30_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_30_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0440",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0440.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 440,
+    "capture_name": "16_05_39_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_39_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0448",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0448.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 448,
+    "capture_name": "16_05_46_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_46_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0456",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0456.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 456,
+    "capture_name": "16_05_54_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_05_54_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0464",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0464.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 464,
+    "capture_name": "16_06_03_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_03_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0472",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0472.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 472,
+    "capture_name": "16_06_12_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_12_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0480",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0480.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 480,
+    "capture_name": "16_06_23_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_23_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0488",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0488.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 488,
+    "capture_name": "16_06_33_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_33_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0496",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0496.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 496,
+    "capture_name": "16_06_42_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_42_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0504",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0504.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 504,
+    "capture_name": "16_06_53_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_06_53_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0512",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0512.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 512,
+    "capture_name": "16_07_01_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_01_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0520",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0520.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 520,
+    "capture_name": "16_07_10_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_10_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0528",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0528.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 528,
+    "capture_name": "16_07_22_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_22_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0536",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0536.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 536,
+    "capture_name": "16_07_30_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_30_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0544",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0544.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 544,
+    "capture_name": "16_07_41_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_41_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0552",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0552.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 552,
+    "capture_name": "16_07_49_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_49_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0560",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0560.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 560,
+    "capture_name": "16_07_57_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_07_57_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0568",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0568.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 568,
+    "capture_name": "16_08_07_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_07_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0576",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0576.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 576,
+    "capture_name": "16_08_18_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_18_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0584",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0584.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 584,
+    "capture_name": "16_08_27_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_27_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0592",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0592.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 592,
+    "capture_name": "16_08_38_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_38_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0600",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0600.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 600,
+    "capture_name": "16_08_46_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_46_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0608",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0608.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 608,
+    "capture_name": "16_08_57_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_08_57_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0616",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0616.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 616,
+    "capture_name": "16_09_09_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_09_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0624",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0624.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 624,
+    "capture_name": "16_09_17_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_17_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0632",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0632.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 632,
+    "capture_name": "16_09_27_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_27_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0640",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0640.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 640,
+    "capture_name": "16_09_37_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_37_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0648",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0648.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 648,
+    "capture_name": "16_09_46_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_46_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0656",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0656.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 656,
+    "capture_name": "16_09_56_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_09_56_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0664",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0664.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 664,
+    "capture_name": "16_10_08_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_10_08_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0672",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0672.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 672,
+    "capture_name": "16_10_19_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_10_19_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0680",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0680.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 680,
+    "capture_name": "16_10_29_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_10_29_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0688",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0688.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 688,
+    "capture_name": "16_10_39_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_10_39_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0696",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0696.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 696,
+    "capture_name": "16_10_51_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_10_51_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0704",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0704.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 704,
+    "capture_name": "16_11_00_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_00_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0712",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0712.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 712,
+    "capture_name": "16_11_10_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_10_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0720",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0720.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 720,
+    "capture_name": "16_11_24_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_24_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0728",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0728.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 728,
+    "capture_name": "16_11_35_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_35_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0736",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0736.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 736,
+    "capture_name": "16_11_44_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_44_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0744",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0744.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 744,
+    "capture_name": "16_11_57_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_11_57_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-15-57-57_0752",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-15-57-57_0752.png",
+    "sequence": "01-26-15-57-57",
+    "frame": 752,
+    "capture_name": "16_12_07_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-15-57-57/16_12_07_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0000",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0000.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 0,
+    "capture_name": "16_12_51_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_12_51_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0008",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0008.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 8,
+    "capture_name": "16_13_03_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_13_03_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0016",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0016.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 16,
+    "capture_name": "16_13_18_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_13_18_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0024",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0024.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 24,
+    "capture_name": "16_13_36_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_13_36_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0032",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0032.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 32,
+    "capture_name": "16_13_54_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_13_54_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0040",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0040.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 40,
+    "capture_name": "16_14_11_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_14_11_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0048",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0048.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 48,
+    "capture_name": "16_14_29_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_14_29_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0056",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0056.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 56,
+    "capture_name": "16_14_44_770",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_14_44_770/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0064",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0064.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 64,
+    "capture_name": "16_15_02_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_15_02_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0072",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0072.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 72,
+    "capture_name": "16_15_22_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_15_22_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0080",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0080.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 80,
+    "capture_name": "16_15_39_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_15_39_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0088",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0088.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 88,
+    "capture_name": "16_15_50_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_15_50_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0096",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0096.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 96,
+    "capture_name": "16_16_12_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_16_12_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0104",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0104.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 104,
+    "capture_name": "16_16_30_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_16_30_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0112",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0112.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 112,
+    "capture_name": "16_16_52_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_16_52_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0120",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0120.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 120,
+    "capture_name": "16_17_11_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_17_11_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0128",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0128.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 128,
+    "capture_name": "16_17_31_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_17_31_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0136",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0136.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 136,
+    "capture_name": "16_17_50_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_17_50_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0144",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0144.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 144,
+    "capture_name": "16_18_11_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_18_11_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-12-52_0152",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-12-52_0152.png",
+    "sequence": "01-26-16-12-52",
+    "frame": 152,
+    "capture_name": "16_18_33_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-12-52/16_18_33_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0000",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0000.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 0,
+    "capture_name": "16_19_11_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_19_11_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0008",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0008.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 8,
+    "capture_name": "16_19_30_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_19_30_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0016",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0016.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 16,
+    "capture_name": "16_19_46_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_19_46_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0024",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0024.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 24,
+    "capture_name": "16_20_03_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_20_03_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0032",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0032.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 32,
+    "capture_name": "16_20_24_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_20_24_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0040",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0040.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 40,
+    "capture_name": "16_20_42_670",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_20_42_670/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0048",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0048.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 48,
+    "capture_name": "16_21_12_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_21_12_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0056",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0056.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 56,
+    "capture_name": "16_21_36_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_21_36_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0064",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0064.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 64,
+    "capture_name": "16_21_59_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_21_59_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0072",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0072.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 72,
+    "capture_name": "16_22_29_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_22_29_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-19-13_0080",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-19-13_0080.png",
+    "sequence": "01-26-16-19-13",
+    "frame": 80,
+    "capture_name": "16_22_57_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-19-13/16_22_57_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0000",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0000.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 0,
+    "capture_name": "16_24_34_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_24_34_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0008",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0008.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 8,
+    "capture_name": "16_24_53_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_24_53_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0016",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0016.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 16,
+    "capture_name": "16_25_28_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_25_28_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0024",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0024.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 24,
+    "capture_name": "16_26_09_570",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_26_09_570/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0032",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0032.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 32,
+    "capture_name": "16_26_45_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_26_45_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0040",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0040.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 40,
+    "capture_name": "16_27_08_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_27_08_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0048",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0048.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 48,
+    "capture_name": "16_27_44_370",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_27_44_370/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0056",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0056.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 56,
+    "capture_name": "16_28_24_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_28_24_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0064",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0064.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 64,
+    "capture_name": "16_28_59_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_28_59_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0072",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0072.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 72,
+    "capture_name": "16_29_32_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_29_32_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0080",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0080.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 80,
+    "capture_name": "16_30_19_870",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_30_19_870/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0088",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0088.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 88,
+    "capture_name": "16_31_01_170",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_31_01_170/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0096",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0096.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 96,
+    "capture_name": "16_31_36_270",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_31_36_270/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0104",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0104.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 104,
+    "capture_name": "16_32_12_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_32_12_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0112",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0112.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 112,
+    "capture_name": "16_32_59_470",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_32_59_470/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0120",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0120.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 120,
+    "capture_name": "16_33_42_070",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_33_42_070/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "01-26-16-24-35_0128",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/01-26-16-24-35_0128.png",
+    "sequence": "01-26-16-24-35",
+    "frame": 128,
+    "capture_name": "16_34_17_970",
+    "source": "project:/experiments/rgb_major_recovery_20261124/extra_rgb_sources/01-26-16-24-35/16_34_17_970/rgb/left_distorted.png",
+    "K": [
+      [
+        1794.6042411717074,
+        0.0,
+        697.0019767243274
+      ],
+      [
+        0.0,
+        1796.1937643331776,
+        539.1660652197719
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0000",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0000.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 0,
+    "capture_name": "17_34_37_727",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_37_727/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0012",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0012.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 12,
+    "capture_name": "17_34_38_935",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_38_935/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0024",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0024.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 24,
+    "capture_name": "17_34_40_935",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_40_935/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0036",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0036.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 36,
+    "capture_name": "17_34_42_727",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_42_727/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0048",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0048.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 48,
+    "capture_name": "17_34_44_143",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_44_143/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0060",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0060.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 60,
+    "capture_name": "17_34_45_643",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_45_643/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0072",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0072.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 72,
+    "capture_name": "17_34_47_685",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_47_685/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0084",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0084.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 84,
+    "capture_name": "17_34_49_393",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_49_393/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0096",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0096.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 96,
+    "capture_name": "17_34_50_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_50_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0108",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0108.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 108,
+    "capture_name": "17_34_52_727",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_52_727/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0120",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0120.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 120,
+    "capture_name": "17_34_54_352",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_54_352/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0132",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0132.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 132,
+    "capture_name": "17_34_56_060",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_56_060/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0144",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0144.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 144,
+    "capture_name": "17_34_57_685",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_57_685/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0156",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0156.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 156,
+    "capture_name": "17_34_59_269",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_34_59_269/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0168",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0168.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 168,
+    "capture_name": "17_35_00_810",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_00_810/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0180",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0180.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 180,
+    "capture_name": "17_35_02_477",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_02_477/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0192",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0192.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 192,
+    "capture_name": "17_35_03_894",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_03_894/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0204",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0204.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 204,
+    "capture_name": "17_35_05_560",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_05_560/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0216",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0216.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 216,
+    "capture_name": "17_35_07_019",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_07_019/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0228",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0228.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 228,
+    "capture_name": "17_35_08_435",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_08_435/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0240",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0240.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 240,
+    "capture_name": "17_35_10_310",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_10_310/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0252",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0252.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 252,
+    "capture_name": "17_35_11_685",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_11_685/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0264",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0264.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 264,
+    "capture_name": "17_35_13_310",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_13_310/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0276",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0276.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 276,
+    "capture_name": "17_35_14_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_14_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0288",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0288.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 288,
+    "capture_name": "17_35_16_519",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_16_519/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0300",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0300.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 300,
+    "capture_name": "17_35_18_394",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_18_394/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0312",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0312.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 312,
+    "capture_name": "17_35_19_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_19_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0324",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0324.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 324,
+    "capture_name": "17_35_21_435",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_21_435/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0336",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0336.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 336,
+    "capture_name": "17_35_23_227",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_23_227/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0348",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0348.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 348,
+    "capture_name": "17_35_24_810",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_24_810/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0360",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0360.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 360,
+    "capture_name": "17_35_26_310",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_26_310/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0372",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0372.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 372,
+    "capture_name": "17_35_27_727",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_27_727/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0384",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0384.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 384,
+    "capture_name": "17_35_29_310",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_29_310/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0396",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0396.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 396,
+    "capture_name": "17_35_30_769",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_30_769/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0408",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0408.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 408,
+    "capture_name": "17_35_32_394",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_32_394/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0420",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0420.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 420,
+    "capture_name": "17_35_33_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_33_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0432",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0432.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 432,
+    "capture_name": "17_35_35_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_35_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0444",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0444.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 444,
+    "capture_name": "17_35_37_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_37_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0456",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0456.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 456,
+    "capture_name": "17_35_40_102",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_40_102/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0468",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0468.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 468,
+    "capture_name": "17_35_41_977",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_41_977/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0480",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0480.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 480,
+    "capture_name": "17_35_43_977",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_43_977/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0492",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0492.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 492,
+    "capture_name": "17_35_45_602",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_45_602/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0504",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0504.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 504,
+    "capture_name": "17_35_47_144",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_47_144/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0516",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0516.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 516,
+    "capture_name": "17_35_48_644",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_48_644/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0528",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0528.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 528,
+    "capture_name": "17_35_50_394",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_50_394/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0540",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0540.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 540,
+    "capture_name": "17_35_51_977",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_51_977/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0552",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0552.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 552,
+    "capture_name": "17_35_53_436",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_53_436/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0564",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0564.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 564,
+    "capture_name": "17_35_55_602",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_55_602/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0576",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0576.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 576,
+    "capture_name": "17_35_56_936",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_56_936/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0588",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0588.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 588,
+    "capture_name": "17_35_58_769",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_35_58_769/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0600",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0600.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 600,
+    "capture_name": "17_36_00_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_00_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0612",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0612.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 612,
+    "capture_name": "17_36_02_269",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_02_269/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0624",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0624.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 624,
+    "capture_name": "17_36_03_852",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_03_852/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0636",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0636.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 636,
+    "capture_name": "17_36_05_727",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_05_727/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0648",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0648.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 648,
+    "capture_name": "17_36_07_269",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_07_269/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0660",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0660.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 660,
+    "capture_name": "17_36_09_019",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_09_019/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0672",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0672.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 672,
+    "capture_name": "17_36_11_102",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_11_102/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0684",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0684.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 684,
+    "capture_name": "17_36_13_144",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_13_144/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0696",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0696.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 696,
+    "capture_name": "17_36_14_811",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_14_811/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0708",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0708.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 708,
+    "capture_name": "17_36_17_144",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_17_144/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0720",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0720.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 720,
+    "capture_name": "17_36_18_769",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_18_769/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0732",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0732.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 732,
+    "capture_name": "17_36_20_353",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_20_353/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0744",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0744.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 744,
+    "capture_name": "17_36_21_936",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_21_936/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0756",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0756.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 756,
+    "capture_name": "17_36_23_936",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_23_936/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0768",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0768.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 768,
+    "capture_name": "17_36_26_019",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_26_019/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0780",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0780.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 780,
+    "capture_name": "17_36_27_936",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_27_936/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0792",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0792.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 792,
+    "capture_name": "17_36_29_353",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_29_353/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0804",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0804.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 804,
+    "capture_name": "17_36_31_311",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_31_311/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0816",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0816.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 816,
+    "capture_name": "17_36_33_061",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_33_061/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0828",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0828.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 828,
+    "capture_name": "17_36_35_186",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_35_186/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0840",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0840.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 840,
+    "capture_name": "17_36_37_019",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_37_019/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0852",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0852.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 852,
+    "capture_name": "17_36_38_978",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_38_978/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0864",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0864.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 864,
+    "capture_name": "17_36_41_186",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_41_186/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0876",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0876.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 876,
+    "capture_name": "17_36_42_811",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_42_811/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0888",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0888.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 888,
+    "capture_name": "17_36_44_603",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_44_603/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0900",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0900.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 900,
+    "capture_name": "17_36_46_686",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_46_686/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0912",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0912.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 912,
+    "capture_name": "17_36_48_519",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_48_519/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0924",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0924.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 924,
+    "capture_name": "17_36_50_353",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_50_353/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0936",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0936.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 936,
+    "capture_name": "17_36_52_269",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_52_269/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0948",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0948.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 948,
+    "capture_name": "17_36_54_144",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_54_144/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0960",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0960.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 960,
+    "capture_name": "17_36_56_061",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_56_061/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0972",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0972.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 972,
+    "capture_name": "17_36_57_853",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_57_853/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0984",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0984.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 984,
+    "capture_name": "17_36_59_436",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_36_59_436/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_0996",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_0996.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 996,
+    "capture_name": "17_37_01_520",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_01_520/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1008",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1008.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1008,
+    "capture_name": "17_37_03_436",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_03_436/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1020",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1020.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1020,
+    "capture_name": "17_37_05_353",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_05_353/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1032",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1032.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1032,
+    "capture_name": "17_37_07_020",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_07_020/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1044",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1044.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1044,
+    "capture_name": "17_37_08_811",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_08_811/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1056",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1056.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1056,
+    "capture_name": "17_37_10_561",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_10_561/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1068",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1068.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1068,
+    "capture_name": "17_37_12_103",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_12_103/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1080",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1080.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1080,
+    "capture_name": "17_37_13_853",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_13_853/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1092",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1092.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1092,
+    "capture_name": "17_37_16_020",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_16_020/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1104",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1104.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1104,
+    "capture_name": "17_37_17_686",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_17_686/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1116",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1116.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1116,
+    "capture_name": "17_37_19_728",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_19_728/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1128",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1128.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1128,
+    "capture_name": "17_37_22_020",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_22_020/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1140",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1140.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1140,
+    "capture_name": "17_37_23_728",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_23_728/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1152",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1152.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1152,
+    "capture_name": "17_37_25_478",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_25_478/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1164",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1164.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1164,
+    "capture_name": "17_37_27_311",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_27_311/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1176",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1176.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1176,
+    "capture_name": "17_37_29_520",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_29_520/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1188",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1188.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1188,
+    "capture_name": "17_37_31_436",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_31_436/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1200",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1200.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1200,
+    "capture_name": "17_37_32_895",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_32_895/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1212",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1212.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1212,
+    "capture_name": "17_37_34_686",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_34_686/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1224",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1224.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1224,
+    "capture_name": "17_37_37_561",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_37_561/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1236",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1236.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1236,
+    "capture_name": "17_37_39_645",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_39_645/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1248",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1248.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1248,
+    "capture_name": "17_37_41_478",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_41_478/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1260",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1260.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1260,
+    "capture_name": "17_37_43_603",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_43_603/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1272",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1272.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1272,
+    "capture_name": "17_37_45_645",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_45_645/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1284",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1284.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1284,
+    "capture_name": "17_37_47_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_47_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1296",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1296.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1296,
+    "capture_name": "17_37_49_020",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_49_020/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1308",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1308.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1308,
+    "capture_name": "17_37_50_853",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_50_853/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1320",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1320.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1320,
+    "capture_name": "17_37_53_103",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_53_103/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1332",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1332.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1332,
+    "capture_name": "17_37_55_270",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_55_270/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1344",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1344.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1344,
+    "capture_name": "17_37_56_853",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_56_853/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1356",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1356.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1356,
+    "capture_name": "17_37_58_645",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_37_58_645/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1368",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1368.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1368,
+    "capture_name": "17_38_01_395",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_01_395/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1380",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1380.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1380,
+    "capture_name": "17_38_03_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_03_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1392",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1392.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1392,
+    "capture_name": "17_38_05_103",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_05_103/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1404",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1404.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1404,
+    "capture_name": "17_38_06_937",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_06_937/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1416",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1416.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1416,
+    "capture_name": "17_38_09_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_09_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1428",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1428.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1428,
+    "capture_name": "17_38_11_062",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_11_062/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1440",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1440.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1440,
+    "capture_name": "17_38_12_937",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_12_937/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1452",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1452.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1452,
+    "capture_name": "17_38_14_603",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_14_603/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1464",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1464.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1464,
+    "capture_name": "17_38_16_978",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_16_978/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1476",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1476.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1476,
+    "capture_name": "17_38_18_978",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_18_978/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1488",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1488.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1488,
+    "capture_name": "17_38_20_603",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_20_603/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1500",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1500.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1500,
+    "capture_name": "17_38_22_770",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_22_770/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1512",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1512.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1512,
+    "capture_name": "17_38_24_937",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_24_937/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1524",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1524.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1524,
+    "capture_name": "17_38_26_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_26_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1536",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1536.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1536,
+    "capture_name": "17_38_28_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_28_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1548",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1548.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1548,
+    "capture_name": "17_38_30_895",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_30_895/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1560",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1560.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1560,
+    "capture_name": "17_38_33_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_33_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1572",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1572.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1572,
+    "capture_name": "17_38_35_229",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_35_229/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1584",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1584.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1584,
+    "capture_name": "17_38_37_479",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_37_479/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1596",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1596.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1596,
+    "capture_name": "17_38_39_104",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_39_104/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1608",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1608.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1608,
+    "capture_name": "17_38_42_145",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_42_145/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1620",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1620.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1620,
+    "capture_name": "17_38_44_062",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_44_062/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1632",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1632.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1632,
+    "capture_name": "17_38_46_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_46_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1644",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1644.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1644,
+    "capture_name": "17_38_48_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_48_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1656",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1656.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1656,
+    "capture_name": "17_38_50_604",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_50_604/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1668",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1668.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1668,
+    "capture_name": "17_38_52_437",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_52_437/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1680",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1680.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1680,
+    "capture_name": "17_38_54_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_54_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1692",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1692.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1692,
+    "capture_name": "17_38_56_562",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_56_562/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1704",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1704.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1704,
+    "capture_name": "17_38_58_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_38_58_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1716",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1716.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1716,
+    "capture_name": "17_39_00_104",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_00_104/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1728",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1728.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1728,
+    "capture_name": "17_39_02_187",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_02_187/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1740",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1740.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1740,
+    "capture_name": "17_39_04_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_04_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1752",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1752.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1752,
+    "capture_name": "17_39_06_521",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_06_521/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1764",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1764.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1764,
+    "capture_name": "17_39_08_604",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_08_604/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1776",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1776.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1776,
+    "capture_name": "17_39_10_437",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_10_437/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1788",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1788.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1788,
+    "capture_name": "17_39_12_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_12_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1800",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1800.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1800,
+    "capture_name": "17_39_14_812",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_14_812/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "key": "09-05-17-34-36_1812",
+    "path": "project:/experiments/rgb_major_recovery_20261124/cross_sequence_new/images/09-05-17-34-36_1812.png",
+    "sequence": "09-05-17-34-36",
+    "frame": 1812,
+    "capture_name": "17_39_16_729",
+    "source": "project:/data/extracted/sampled_540p/09-05-17-34-36/17_39_16_729/rgb/left.png",
+    "K": [
+      [
+        885.0251763218129,
+        0.0,
+        365.99494891917567
+      ],
+      [
+        0.0,
+        885.6902347857052,
+        280.8226273769081
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+]

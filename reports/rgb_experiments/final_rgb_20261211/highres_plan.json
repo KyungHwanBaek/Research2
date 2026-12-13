@@ -1,0 +1,12 @@
+{
+  "method": "high-resolution RGB measurements retained exactly; new sparse-conditioned GP prior only where measured mask is false",
+  "measured_source": "experiments/rgb_surface_recovery_20261204/depths/precise384",
+  "prior_source": "project:/experiments/rgb_conditioned_completion_20261207/depths/map_sparse_gp",
+  "voxel_m": 0.06,
+  "truncation_m": 1.0,
+  "views": 88,
+  "edge_preservation_strength": 0.5,
+  "selection": "Configuration fixed before this supplementary batch evaluation. Earlier same-scene development scores are known.",
+  "LiDAR_fitting": false,
+  "PatchMatch_used": false
+}

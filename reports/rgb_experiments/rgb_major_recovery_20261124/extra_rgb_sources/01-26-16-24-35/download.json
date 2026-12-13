@@ -1,0 +1,7 @@
+{
+  "sequence": "01-26-16-24-35",
+  "url": "https://huggingface.co/datasets/DivisonOfficer/Pixel-aligned_RGB-NIR_stereo_dataset/resolve/main/01-26-16-24-35.tar.gz",
+  "saved_RGB_and_calibration_members": 259,
+  "seconds": 46.206400632858276,
+  "LiDAR_or_NIR_extracted": false
+}

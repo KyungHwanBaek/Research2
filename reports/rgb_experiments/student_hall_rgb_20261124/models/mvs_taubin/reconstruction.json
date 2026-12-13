@@ -1,0 +1,20 @@
+{
+  "method": "mvs_taubin",
+  "source": "RGB-only baseline OpenMVS mesh",
+  "parameters": {
+    "iterations": 5,
+    "lambda": 0.5,
+    "mu": -0.53,
+    "filter_scope": "vertices only"
+  },
+  "triangles": 2679009,
+  "vertex_displacement_m_percentiles": [
+    0.0015749135246839574,
+    0.006674373357285754,
+    0.023641146145088346,
+    1.512902023367607
+  ],
+  "seconds": 2.2759318351745605,
+  "hole_faces_added": 0,
+  "LiDAR_used": false
+}

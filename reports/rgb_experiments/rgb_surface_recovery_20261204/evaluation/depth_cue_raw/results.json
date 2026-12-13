@@ -1,0 +1,131 @@
+{
+  "RGB_cue_raw_standard": {
+    "all": {
+      "returns": 155754,
+      "clipped_MAE_cm": 39.96700514053321,
+      "hit_percent": 99.62376568178024,
+      "within10_percent": 24.9566624292153,
+      "within20_percent": 43.200174634359314,
+      "missing_penalty_cm": 0.37623431821975917,
+      "hit_error_component_cm": 39.590770822313445,
+      "hit_only_median_cm": 24.97917007070147
+    },
+    "near": {
+      "returns": 105334,
+      "clipped_MAE_cm": 28.719637848123437,
+      "hit_percent": 99.7778495072816,
+      "within10_percent": 32.35517496724704,
+      "within20_percent": 54.94712058784438,
+      "missing_penalty_cm": 0.22215049271839815,
+      "hit_error_component_cm": 28.49748735540503,
+      "hit_only_median_cm": 17.259765869483523
+    },
+    "far": {
+      "returns": 50420,
+      "clipped_MAE_cm": 63.464232161133985,
+      "hit_percent": 99.30186433954779,
+      "within10_percent": 9.500198333994446,
+      "within20_percent": 18.659262197540656,
+      "missing_penalty_cm": 0.6981356604522038,
+      "hit_error_component_cm": 62.766096500681776,
+      "hit_only_median_cm": 71.61645981069017
+    },
+    "student_hall": {
+      "returns": 84736,
+      "clipped_MAE_cm": 40.818526443426016,
+      "hit_percent": 99.71086669184291,
+      "within10_percent": 25.783610271903324,
+      "within20_percent": 43.524594033232624,
+      "missing_penalty_cm": 0.2891333081570968,
+      "hit_error_component_cm": 40.52939313526892,
+      "hit_only_median_cm": 24.822383232549683
+    },
+    "false_front30_percent": 24.029559433465593
+  },
+  "RGB_cue_soft_standard": {
+    "all": {
+      "returns": 155754,
+      "clipped_MAE_cm": 40.66199363779205,
+      "hit_percent": 99.61927141518035,
+      "within10_percent": 23.296993977682757,
+      "within20_percent": 41.50455205002761,
+      "missing_penalty_cm": 0.3807285848196562,
+      "hit_error_component_cm": 40.2812650529724,
+      "hit_only_median_cm": 26.0810368464357
+    },
+    "near": {
+      "returns": 105334,
+      "clipped_MAE_cm": 29.46853988598542,
+      "hit_percent": 99.77405206296163,
+      "within10_percent": 30.175441927582735,
+      "within20_percent": 52.98763931873849,
+      "missing_penalty_cm": 0.22594793703837324,
+      "hit_error_component_cm": 29.24259194894705,
+      "hit_only_median_cm": 18.335573457631817
+    },
+    "far": {
+      "returns": 50420,
+      "clipped_MAE_cm": 64.04658819338107,
+      "hit_percent": 99.2959143197144,
+      "within10_percent": 8.927013090043634,
+      "within20_percent": 17.514875049583498,
+      "missing_penalty_cm": 0.7040856802856044,
+      "hit_error_component_cm": 63.342502513095475,
+      "hit_only_median_cm": 72.99533557749598
+    },
+    "student_hall": {
+      "returns": 84736,
+      "clipped_MAE_cm": 41.2706233090817,
+      "hit_percent": 99.70614614803625,
+      "within10_percent": 24.349745090634443,
+      "within20_percent": 42.21464312688822,
+      "missing_penalty_cm": 0.2938538519637435,
+      "hit_error_component_cm": 40.97676945711795,
+      "hit_only_median_cm": 25.496247291197616
+    },
+    "false_front30_percent": 25.50945722100235
+  },
+  "RGB_cue_free_standard": {
+    "all": {
+      "returns": 155754,
+      "clipped_MAE_cm": 49.526198592575625,
+      "hit_percent": 99.60514657729497,
+      "within10_percent": 10.724604183520166,
+      "within20_percent": 21.903129293629696,
+      "missing_penalty_cm": 0.39485342270503265,
+      "hit_error_component_cm": 49.13134516987059,
+      "hit_only_median_cm": 40.189586309941916
+    },
+    "near": {
+      "returns": 105334,
+      "clipped_MAE_cm": 40.50636020055488,
+      "hit_percent": 99.7645584521617,
+      "within10_percent": 13.230296010784743,
+      "within20_percent": 26.343820608730322,
+      "missing_penalty_cm": 0.23544154783829985,
+      "hit_error_component_cm": 40.270918652716574,
+      "hit_only_median_cm": 34.28922345624223
+    },
+    "far": {
+      "returns": 50420,
+      "clipped_MAE_cm": 68.36982527216928,
+      "hit_percent": 99.2721142403808,
+      "within10_percent": 5.489884966283221,
+      "within20_percent": 12.625942086473621,
+      "missing_penalty_cm": 0.7278857596191957,
+      "hit_error_component_cm": 67.64193951255008,
+      "hit_only_median_cm": 84.2736078031539
+    },
+    "student_hall": {
+      "returns": 84736,
+      "clipped_MAE_cm": 50.376671838119755,
+      "hit_percent": 99.67310234138974,
+      "within10_percent": 10.175132175226587,
+      "within20_percent": 20.650018882175228,
+      "missing_penalty_cm": 0.3268976586102701,
+      "hit_error_component_cm": 50.049774179509484,
+      "hit_only_median_cm": 41.33055581492382
+    },
+    "false_front30_percent": 44.017489117454446
+  }
+}

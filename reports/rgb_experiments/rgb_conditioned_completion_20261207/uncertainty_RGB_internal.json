@@ -1,0 +1,6 @@
+{
+  "masked_RGB_anchor_predictions": 2108,
+  "posterior2sigma_coverage_percent": 86.7745004757374,
+  "uncertainty_gate_acceptance_percent": 16.127497621313037,
+  "note": "RGB SfM internal metric, not sensor truth. Posterior variance of GP mean is not a guarantee of surface correctness; no LiDAR used."
+}

@@ -1,0 +1,227 @@
+{
+  "method": "Native all-camera Sim3 plus>=2 other timestamps within10cm+2% depth",
+  "LiDAR_used": false,
+  "hole_filling": false,
+  "rows": [
+    {
+      "view": 2,
+      "input_pixels": 92404,
+      "retained_pixels": 43664
+    },
+    {
+      "view": 16,
+      "input_pixels": 146441,
+      "retained_pixels": 7733
+    },
+    {
+      "view": 0,
+      "input_pixels": 90717,
+      "retained_pixels": 22033
+    },
+    {
+      "view": 14,
+      "input_pixels": 191907,
+      "retained_pixels": 43701
+    },
+    {
+      "view": 28,
+      "input_pixels": 192485,
+      "retained_pixels": 112572
+    },
+    {
+      "view": 10,
+      "input_pixels": 187621,
+      "retained_pixels": 52740
+    },
+    {
+      "view": 4,
+      "input_pixels": 98899,
+      "retained_pixels": 50188
+    },
+    {
+      "view": 38,
+      "input_pixels": 156889,
+      "retained_pixels": 37044
+    },
+    {
+      "view": 12,
+      "input_pixels": 197186,
+      "retained_pixels": 26105
+    },
+    {
+      "view": 6,
+      "input_pixels": 129619,
+      "retained_pixels": 42656
+    },
+    {
+      "view": 74,
+      "input_pixels": 126425,
+      "retained_pixels": 27417
+    },
+    {
+      "view": 60,
+      "input_pixels": 131934,
+      "retained_pixels": 45998
+    },
+    {
+      "view": 48,
+      "input_pixels": 158360,
+      "retained_pixels": 99548
+    },
+    {
+      "view": 76,
+      "input_pixels": 188438,
+      "retained_pixels": 60223
+    },
+    {
+      "view": 62,
+      "input_pixels": 129494,
+      "retained_pixels": 53500
+    },
+    {
+      "view": 66,
+      "input_pixels": 155673,
+      "retained_pixels": 68505
+    },
+    {
+      "view": 72,
+      "input_pixels": 120511,
+      "retained_pixels": 15835
+    },
+    {
+      "view": 64,
+      "input_pixels": 151956,
+      "retained_pixels": 57355
+    },
+    {
+      "view": 70,
+      "input_pixels": 120607,
+      "retained_pixels": 26721
+    },
+    {
+      "view": 58,
+      "input_pixels": 157104,
+      "retained_pixels": 59299
+    },
+    {
+      "view": 68,
+      "input_pixels": 126875,
+      "retained_pixels": 33528
+    },
+    {
+      "view": 40,
+      "input_pixels": 159669,
+      "retained_pixels": 43364
+    },
+    {
+      "view": 54,
+      "input_pixels": 132352,
+      "retained_pixels": 54510
+    },
+    {
+      "view": 82,
+      "input_pixels": 183960,
+      "retained_pixels": 100553
+    },
+    {
+      "view": 80,
+      "input_pixels": 189585,
+      "retained_pixels": 88187
+    },
+    {
+      "view": 42,
+      "input_pixels": 161028,
+      "retained_pixels": 79701
+    },
+    {
+      "view": 56,
+      "input_pixels": 129566,
+      "retained_pixels": 56793
+    },
+    {
+      "view": 52,
+      "input_pixels": 139410,
+      "retained_pixels": 66932
+    },
+    {
+      "view": 46,
+      "input_pixels": 159448,
+      "retained_pixels": 105730
+    },
+    {
+      "view": 84,
+      "input_pixels": 184487,
+      "retained_pixels": 109603
+    },
+    {
+      "view": 86,
+      "input_pixels": 177596,
+      "retained_pixels": 69054
+    },
+    {
+      "view": 78,
+      "input_pixels": 195388,
+      "retained_pixels": 78119
+    },
+    {
+      "view": 50,
+      "input_pixels": 156688,
+      "retained_pixels": 99617
+    },
+    {
+      "view": 44,
+      "input_pixels": 155621,
+      "retained_pixels": 99200
+    },
+    {
+      "view": 36,
+      "input_pixels": 151158,
+      "retained_pixels": 16895
+    },
+    {
+      "view": 22,
+      "input_pixels": 160549,
+      "retained_pixels": 56174
+    },
+    {
+      "view": 8,
+      "input_pixels": 134163,
+      "retained_pixels": 35852
+    },
+    {
+      "view": 34,
+      "input_pixels": 182425,
+      "retained_pixels": 3193
+    },
+    {
+      "view": 20,
+      "input_pixels": 150757,
+      "retained_pixels": 48679
+    },
+    {
+      "view": 18,
+      "input_pixels": 120885,
+      "retained_pixels": 18042
+    },
+    {
+      "view": 24,
+      "input_pixels": 173820,
+      "retained_pixels": 77206
+    },
+    {
+      "view": 30,
+      "input_pixels": 197110,
+      "retained_pixels": 63364
+    },
+    {
+      "view": 26,
+      "input_pixels": 192040,
+      "retained_pixels": 93628
+    },
+    {
+      "view": 32,
+      "input_pixels": 185677,
+      "retained_pixels": 40703
+    }
+  ]
+}

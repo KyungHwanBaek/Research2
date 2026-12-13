@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-24T10:53:17Z",
+  "method": "Existing same support-graft policy applied to virtual temporalSGM support1 output, before reading its sensor score.",
+  "baseline": "Original master-camera RGB support1, samecoordinate gauge as SGM. Do not blindlymerge with changed-isotropic-camera geometry.",
+  "parameters": "Maxedge80cm,all7samples within20cm ofRGB points,centroid>12cm frombase;noLiDAR fitting."
+}

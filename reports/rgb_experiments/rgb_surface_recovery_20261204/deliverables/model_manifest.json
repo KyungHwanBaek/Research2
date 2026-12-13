@@ -1,0 +1,16 @@
+{
+  "source": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "source_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "glb": "project:/experiments/rgb_surface_recovery_20261204/deliverables/RGB_reconstruction_balanced.glb",
+  "glb_sha256": "7557b04a96b1ab6f3ae8a0eb521d02a6f18c1e5b3094036314afebd34966cb19",
+  "exporter": "trimesh 5.2.0",
+  "readback_library": "trimesh",
+  "triangles": 13252670,
+  "readback_triangles": 13252670,
+  "readback_vertices": 7552061,
+  "max_coordinate_rounding_error_m": 3.8146903023061896e-06,
+  "geometry_transformed_or_simplified": false,
+  "units": "meters in original RGB camera gauge",
+  "standard_GLB_BIN_chunk": true,
+  "LiDAR_used": false
+}

@@ -1,0 +1,533 @@
+{
+  "method": "Project experiment: robust inverse-depth SfM calibration and RGB-guided local residual propagation",
+  "views": [
+    {
+      "view": 0,
+      "RGB_anchors": 2531,
+      "inverse_depth_scale": 1.039860236460016,
+      "inverse_depth_shift": -0.0024755041239862417
+    },
+    {
+      "view": 1,
+      "RGB_anchors": 2287,
+      "inverse_depth_scale": 1.0618082649628096,
+      "inverse_depth_shift": -0.004633961050794385
+    },
+    {
+      "view": 2,
+      "RGB_anchors": 3333,
+      "inverse_depth_scale": 1.0613392011079492,
+      "inverse_depth_shift": -0.004161655068719066
+    },
+    {
+      "view": 3,
+      "RGB_anchors": 3256,
+      "inverse_depth_scale": 1.060878319008286,
+      "inverse_depth_shift": -0.00391525927109711
+    },
+    {
+      "view": 4,
+      "RGB_anchors": 2929,
+      "inverse_depth_scale": 1.1295065601397642,
+      "inverse_depth_shift": -0.007614530230401893
+    },
+    {
+      "view": 5,
+      "RGB_anchors": 2897,
+      "inverse_depth_scale": 1.1265039998513655,
+      "inverse_depth_shift": -0.007219430099103055
+    },
+    {
+      "view": 6,
+      "RGB_anchors": 620,
+      "inverse_depth_scale": 1.0315338193587038,
+      "inverse_depth_shift": -0.0004380258321095933
+    },
+    {
+      "view": 7,
+      "RGB_anchors": 599,
+      "inverse_depth_scale": 1.0321568991720773,
+      "inverse_depth_shift": -0.0005867073626313833
+    },
+    {
+      "view": 8,
+      "RGB_anchors": 622,
+      "inverse_depth_scale": 1.0409394646184114,
+      "inverse_depth_shift": 0.000791339355317972
+    },
+    {
+      "view": 9,
+      "RGB_anchors": 612,
+      "inverse_depth_scale": 1.0445505926836973,
+      "inverse_depth_shift": 0.00030167133028889047
+    },
+    {
+      "view": 10,
+      "RGB_anchors": 354,
+      "inverse_depth_scale": 1.0833162385087982,
+      "inverse_depth_shift": -0.003960793909492122
+    },
+    {
+      "view": 11,
+      "RGB_anchors": 364,
+      "inverse_depth_scale": 1.0901542439096474,
+      "inverse_depth_shift": -0.0041881651279043535
+    },
+    {
+      "view": 12,
+      "RGB_anchors": 206,
+      "inverse_depth_scale": 1.0412912819642897,
+      "inverse_depth_shift": -0.006240900599036829
+    },
+    {
+      "view": 13,
+      "RGB_anchors": 205,
+      "inverse_depth_scale": 1.0615173003248912,
+      "inverse_depth_shift": -0.008065932742745283
+    },
+    {
+      "view": 14,
+      "RGB_anchors": 150,
+      "inverse_depth_scale": 0.9396796119519555,
+      "inverse_depth_shift": 0.012495869547378916
+    },
+    {
+      "view": 15,
+      "RGB_anchors": 148,
+      "inverse_depth_scale": 0.9187935609135368,
+      "inverse_depth_shift": 0.016658617020550534
+    },
+    {
+      "view": 16,
+      "RGB_anchors": 549,
+      "inverse_depth_scale": 1.134977421090218,
+      "inverse_depth_shift": -0.009050989684879156
+    },
+    {
+      "view": 17,
+      "RGB_anchors": 486,
+      "inverse_depth_scale": 1.1403665750380931,
+      "inverse_depth_shift": -0.009157193101697561
+    },
+    {
+      "view": 18,
+      "RGB_anchors": 963,
+      "inverse_depth_scale": 0.9927935940069849,
+      "inverse_depth_shift": -0.0023977701403926016
+    },
+    {
+      "view": 19,
+      "RGB_anchors": 834,
+      "inverse_depth_scale": 0.9938084904133306,
+      "inverse_depth_shift": -0.0022197585426435252
+    },
+    {
+      "view": 20,
+      "RGB_anchors": 1971,
+      "inverse_depth_scale": 1.0256850915424256,
+      "inverse_depth_shift": -0.0019360313964968798
+    },
+    {
+      "view": 21,
+      "RGB_anchors": 1773,
+      "inverse_depth_scale": 1.030093519050028,
+      "inverse_depth_shift": -0.0019728141851506433
+    },
+    {
+      "view": 22,
+      "RGB_anchors": 2389,
+      "inverse_depth_scale": 1.0271747823493238,
+      "inverse_depth_shift": -0.0013599764909483466
+    },
+    {
+      "view": 23,
+      "RGB_anchors": 2285,
+      "inverse_depth_scale": 1.0335324922477183,
+      "inverse_depth_shift": -0.00186481398287624
+    },
+    {
+      "view": 24,
+      "RGB_anchors": 2073,
+      "inverse_depth_scale": 1.0497744046535449,
+      "inverse_depth_shift": -0.0021489731886260603
+    },
+    {
+      "view": 25,
+      "RGB_anchors": 2023,
+      "inverse_depth_scale": 1.0527659220811614,
+      "inverse_depth_shift": -0.0018864090020784257
+    },
+    {
+      "view": 26,
+      "RGB_anchors": 1634,
+      "inverse_depth_scale": 1.0122246375404294,
+      "inverse_depth_shift": -0.00015353298623282713
+    },
+    {
+      "view": 27,
+      "RGB_anchors": 1583,
+      "inverse_depth_scale": 1.024520281883168,
+      "inverse_depth_shift": -0.00040647776865601317
+    },
+    {
+      "view": 28,
+      "RGB_anchors": 1342,
+      "inverse_depth_scale": 0.9903412998768695,
+      "inverse_depth_shift": 0.0011108649122746998
+    },
+    {
+      "view": 29,
+      "RGB_anchors": 1387,
+      "inverse_depth_scale": 0.9968448423240693,
+      "inverse_depth_shift": 0.0008619305290251867
+    },
+    {
+      "view": 30,
+      "RGB_anchors": 967,
+      "inverse_depth_scale": 0.9991821933357123,
+      "inverse_depth_shift": 0.0013684467924648313
+    },
+    {
+      "view": 31,
+      "RGB_anchors": 1017,
+      "inverse_depth_scale": 1.0098565750847073,
+      "inverse_depth_shift": 0.0008181606225203317
+    },
+    {
+      "view": 32,
+      "RGB_anchors": 553,
+      "inverse_depth_scale": 1.1751519236520838,
+      "inverse_depth_shift": -0.00862413265335194
+    },
+    {
+      "view": 33,
+      "RGB_anchors": 563,
+      "inverse_depth_scale": 1.19956799472657,
+      "inverse_depth_shift": -0.0107043899317694
+    },
+    {
+      "view": 34,
+      "RGB_anchors": 335,
+      "inverse_depth_scale": 1.174263185153198,
+      "inverse_depth_shift": -0.007732836045318581
+    },
+    {
+      "view": 35,
+      "RGB_anchors": 336,
+      "inverse_depth_scale": 1.1666636191505384,
+      "inverse_depth_shift": -0.005754258410639481
+    },
+    {
+      "view": 36,
+      "RGB_anchors": 1187,
+      "inverse_depth_scale": 1.0370466191044996,
+      "inverse_depth_shift": -0.0020358411066351773
+    },
+    {
+      "view": 37,
+      "RGB_anchors": 1121,
+      "inverse_depth_scale": 1.0373255714068244,
+      "inverse_depth_shift": -0.001834314087530027
+    },
+    {
+      "view": 38,
+      "RGB_anchors": 1293,
+      "inverse_depth_scale": 1.0573238378298522,
+      "inverse_depth_shift": -0.0030065930545949077
+    },
+    {
+      "view": 39,
+      "RGB_anchors": 1251,
+      "inverse_depth_scale": 1.0477502950369462,
+      "inverse_depth_shift": -0.002289183702776899
+    },
+    {
+      "view": 40,
+      "RGB_anchors": 852,
+      "inverse_depth_scale": 1.0271646552659848,
+      "inverse_depth_shift": -0.0017809894236815575
+    },
+    {
+      "view": 41,
+      "RGB_anchors": 821,
+      "inverse_depth_scale": 1.026536464565487,
+      "inverse_depth_shift": -0.0016978511940841858
+    },
+    {
+      "view": 42,
+      "RGB_anchors": 1210,
+      "inverse_depth_scale": 1.039731890784219,
+      "inverse_depth_shift": -0.0029521081826570142
+    },
+    {
+      "view": 43,
+      "RGB_anchors": 1128,
+      "inverse_depth_scale": 1.0503497719849346,
+      "inverse_depth_shift": -0.0034867608398311783
+    },
+    {
+      "view": 44,
+      "RGB_anchors": 1313,
+      "inverse_depth_scale": 1.0434755485094531,
+      "inverse_depth_shift": -0.003853200914535091
+    },
+    {
+      "view": 45,
+      "RGB_anchors": 1314,
+      "inverse_depth_scale": 1.0538423512585782,
+      "inverse_depth_shift": -0.00428661921896349
+    },
+    {
+      "view": 46,
+      "RGB_anchors": 1396,
+      "inverse_depth_scale": 1.0388644084879497,
+      "inverse_depth_shift": -0.004560308154060348
+    },
+    {
+      "view": 47,
+      "RGB_anchors": 1386,
+      "inverse_depth_scale": 1.0463881195214595,
+      "inverse_depth_shift": -0.0049164770135303225
+    },
+    {
+      "view": 48,
+      "RGB_anchors": 1405,
+      "inverse_depth_scale": 1.034113855703671,
+      "inverse_depth_shift": -0.005700470225077918
+    },
+    {
+      "view": 49,
+      "RGB_anchors": 1332,
+      "inverse_depth_scale": 1.0465114949439216,
+      "inverse_depth_shift": -0.005773373979931503
+    },
+    {
+      "view": 50,
+      "RGB_anchors": 777,
+      "inverse_depth_scale": 1.01834461720053,
+      "inverse_depth_shift": -0.0044508190045551305
+    },
+    {
+      "view": 51,
+      "RGB_anchors": 778,
+      "inverse_depth_scale": 1.0189207655809314,
+      "inverse_depth_shift": -0.003838390973179322
+    },
+    {
+      "view": 52,
+      "RGB_anchors": 639,
+      "inverse_depth_scale": 1.0711221031004798,
+      "inverse_depth_shift": -0.003221458239727559
+    },
+    {
+      "view": 53,
+      "RGB_anchors": 614,
+      "inverse_depth_scale": 1.0922673642746181,
+      "inverse_depth_shift": -0.004327611305634023
+    },
+    {
+      "view": 54,
+      "RGB_anchors": 614,
+      "inverse_depth_scale": 1.0473106942161394,
+      "inverse_depth_shift": -0.0012929141586026022
+    },
+    {
+      "view": 55,
+      "RGB_anchors": 577,
+      "inverse_depth_scale": 1.0543008503101634,
+      "inverse_depth_shift": -0.003160428587465493
+    },
+    {
+      "view": 56,
+      "RGB_anchors": 742,
+      "inverse_depth_scale": 1.001453736223589,
+      "inverse_depth_shift": -0.00027448670596674703
+    },
+    {
+      "view": 57,
+      "RGB_anchors": 698,
+      "inverse_depth_scale": 1.0101871456246403,
+      "inverse_depth_shift": 6.198194067134214e-06
+    },
+    {
+      "view": 58,
+      "RGB_anchors": 607,
+      "inverse_depth_scale": 1.0308329401064547,
+      "inverse_depth_shift": -0.0018503922099085946
+    },
+    {
+      "view": 59,
+      "RGB_anchors": 587,
+      "inverse_depth_scale": 1.040051596949562,
+      "inverse_depth_shift": -0.0022965517313693657
+    },
+    {
+      "view": 60,
+      "RGB_anchors": 710,
+      "inverse_depth_scale": 1.0880368261883788,
+      "inverse_depth_shift": -0.0052792166629091
+    },
+    {
+      "view": 61,
+      "RGB_anchors": 664,
+      "inverse_depth_scale": 1.0984879619443717,
+      "inverse_depth_shift": -0.006210901711695442
+    },
+    {
+      "view": 62,
+      "RGB_anchors": 835,
+      "inverse_depth_scale": 1.0278161493863784,
+      "inverse_depth_shift": -0.0029600367564486234
+    },
+    {
+      "view": 63,
+      "RGB_anchors": 815,
+      "inverse_depth_scale": 1.0338503064560716,
+      "inverse_depth_shift": -0.002552121051292108
+    },
+    {
+      "view": 64,
+      "RGB_anchors": 1014,
+      "inverse_depth_scale": 1.0086407801699524,
+      "inverse_depth_shift": -0.0022335189555389903
+    },
+    {
+      "view": 65,
+      "RGB_anchors": 980,
+      "inverse_depth_scale": 1.0129202754982618,
+      "inverse_depth_shift": -0.0020372970345003253
+    },
+    {
+      "view": 66,
+      "RGB_anchors": 910,
+      "inverse_depth_scale": 1.0104154539527683,
+      "inverse_depth_shift": -0.0021004928089311116
+    },
+    {
+      "view": 67,
+      "RGB_anchors": 887,
+      "inverse_depth_scale": 1.0201913200630828,
+      "inverse_depth_shift": -0.0030843311711999354
+    },
+    {
+      "view": 68,
+      "RGB_anchors": 417,
+      "inverse_depth_scale": 1.0258586052984813,
+      "inverse_depth_shift": -0.0013440765998657227
+    },
+    {
+      "view": 69,
+      "RGB_anchors": 419,
+      "inverse_depth_scale": 1.0439848850630804,
+      "inverse_depth_shift": -0.003592981158319056
+    },
+    {
+      "view": 70,
+      "RGB_anchors": 433,
+      "inverse_depth_scale": 0.9807537488802669,
+      "inverse_depth_shift": 0.001708847421043104
+    },
+    {
+      "view": 71,
+      "RGB_anchors": 381,
+      "inverse_depth_scale": 0.9917612822072129,
+      "inverse_depth_shift": 0.000975260226442719
+    },
+    {
+      "view": 72,
+      "RGB_anchors": 904,
+      "inverse_depth_scale": 0.9779339425062481,
+      "inverse_depth_shift": 0.000577513545841527
+    },
+    {
+      "view": 73,
+      "RGB_anchors": 870,
+      "inverse_depth_scale": 0.9939137318588758,
+      "inverse_depth_shift": -0.00022178410079460055
+    },
+    {
+      "view": 74,
+      "RGB_anchors": 1362,
+      "inverse_depth_scale": 0.9750907546586209,
+      "inverse_depth_shift": 0.000883489610201598
+    },
+    {
+      "view": 75,
+      "RGB_anchors": 1341,
+      "inverse_depth_scale": 0.9874548226288128,
+      "inverse_depth_shift": 0.000649279409689081
+    },
+    {
+      "view": 76,
+      "RGB_anchors": 1573,
+      "inverse_depth_scale": 0.9827657760530433,
+      "inverse_depth_shift": -0.00036150717001926435
+    },
+    {
+      "view": 77,
+      "RGB_anchors": 1661,
+      "inverse_depth_scale": 0.9895806843517128,
+      "inverse_depth_shift": -0.000611458051972356
+    },
+    {
+      "view": 78,
+      "RGB_anchors": 877,
+      "inverse_depth_scale": 0.9861952114059115,
+      "inverse_depth_shift": -0.0005112203540733782
+    },
+    {
+      "view": 79,
+      "RGB_anchors": 934,
+      "inverse_depth_scale": 0.9860178998870157,
+      "inverse_depth_shift": -0.0006449277856039832
+    },
+    {
+      "view": 80,
+      "RGB_anchors": 955,
+      "inverse_depth_scale": 0.8545585868217775,
+      "inverse_depth_shift": 0.004979519243965182
+    },
+    {
+      "view": 81,
+      "RGB_anchors": 939,
+      "inverse_depth_scale": 0.9215193297329176,
+      "inverse_depth_shift": 0.0023853451043387734
+    },
+    {
+      "view": 82,
+      "RGB_anchors": 1083,
+      "inverse_depth_scale": 0.9701302585054143,
+      "inverse_depth_shift": 0.0014082652400148096
+    },
+    {
+      "view": 83,
+      "RGB_anchors": 1069,
+      "inverse_depth_scale": 1.0141564121836528,
+      "inverse_depth_shift": -0.0004919123722028571
+    },
+    {
+      "view": 84,
+      "RGB_anchors": 1010,
+      "inverse_depth_scale": 0.94616104866312,
+      "inverse_depth_shift": 0.005175387510829738
+    },
+    {
+      "view": 85,
+      "RGB_anchors": 1038,
+      "inverse_depth_scale": 0.9668711842426333,
+      "inverse_depth_shift": 0.0038372737263449273
+    },
+    {
+      "view": 86,
+      "RGB_anchors": 598,
+      "inverse_depth_scale": 0.9367409826400411,
+      "inverse_depth_shift": 0.008057572708532983
+    },
+    {
+      "view": 87,
+      "RGB_anchors": 628,
+      "inverse_depth_scale": 0.9540212674978846,
+      "inverse_depth_shift": 0.006989116261811676
+    }
+  ]
+}

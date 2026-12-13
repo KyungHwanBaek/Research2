@@ -1,0 +1,6 @@
+{
+  "method": "map_intrinsics_pose_stereo_scale",
+  "sha256": "c3d74bae36b67b4869dd3453e3d3720c5e619e58b6d4867b98dd498bd2b678d9",
+  "triangles": 2451571,
+  "LiDAR_used": false
+}

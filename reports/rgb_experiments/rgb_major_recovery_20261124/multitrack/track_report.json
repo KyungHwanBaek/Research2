@@ -1,0 +1,184 @@
+{
+  "points": 9886,
+  "observations": 46340,
+  "track_length_median": 4.0,
+  "per_view": [
+    {
+      "view": 0,
+      "retained_or_replaced": 7
+    },
+    {
+      "view": 2,
+      "retained_or_replaced": 39
+    },
+    {
+      "view": 4,
+      "retained_or_replaced": 300
+    },
+    {
+      "view": 6,
+      "retained_or_replaced": 179
+    },
+    {
+      "view": 8,
+      "retained_or_replaced": 31
+    },
+    {
+      "view": 10,
+      "retained_or_replaced": 0
+    },
+    {
+      "view": 12,
+      "retained_or_replaced": 19
+    },
+    {
+      "view": 14,
+      "retained_or_replaced": 117
+    },
+    {
+      "view": 16,
+      "retained_or_replaced": 39
+    },
+    {
+      "view": 18,
+      "retained_or_replaced": 158
+    },
+    {
+      "view": 20,
+      "retained_or_replaced": 197
+    },
+    {
+      "view": 22,
+      "retained_or_replaced": 720
+    },
+    {
+      "view": 24,
+      "retained_or_replaced": 0
+    },
+    {
+      "view": 26,
+      "retained_or_replaced": 773
+    },
+    {
+      "view": 28,
+      "retained_or_replaced": 11
+    },
+    {
+      "view": 30,
+      "retained_or_replaced": 77
+    },
+    {
+      "view": 32,
+      "retained_or_replaced": 215
+    },
+    {
+      "view": 34,
+      "retained_or_replaced": 9
+    },
+    {
+      "view": 36,
+      "retained_or_replaced": 13
+    },
+    {
+      "view": 38,
+      "retained_or_replaced": 159
+    },
+    {
+      "view": 40,
+      "retained_or_replaced": 165
+    },
+    {
+      "view": 42,
+      "retained_or_replaced": 0
+    },
+    {
+      "view": 44,
+      "retained_or_replaced": 491
+    },
+    {
+      "view": 46,
+      "retained_or_replaced": 501
+    },
+    {
+      "view": 48,
+      "retained_or_replaced": 682
+    },
+    {
+      "view": 50,
+      "retained_or_replaced": 412
+    },
+    {
+      "view": 52,
+      "retained_or_replaced": 368
+    },
+    {
+      "view": 54,
+      "retained_or_replaced": 303
+    },
+    {
+      "view": 56,
+      "retained_or_replaced": 311
+    },
+    {
+      "view": 58,
+      "retained_or_replaced": 335
+    },
+    {
+      "view": 60,
+      "retained_or_replaced": 293
+    },
+    {
+      "view": 62,
+      "retained_or_replaced": 272
+    },
+    {
+      "view": 64,
+      "retained_or_replaced": 30
+    },
+    {
+      "view": 66,
+      "retained_or_replaced": 0
+    },
+    {
+      "view": 68,
+      "retained_or_replaced": 0
+    },
+    {
+      "view": 70,
+      "retained_or_replaced": 7
+    },
+    {
+      "view": 72,
+      "retained_or_replaced": 12
+    },
+    {
+      "view": 74,
+      "retained_or_replaced": 104
+    },
+    {
+      "view": 76,
+      "retained_or_replaced": 599
+    },
+    {
+      "view": 78,
+      "retained_or_replaced": 436
+    },
+    {
+      "view": 80,
+      "retained_or_replaced": 212
+    },
+    {
+      "view": 82,
+      "retained_or_replaced": 621
+    },
+    {
+      "view": 84,
+      "retained_or_replaced": 956
+    },
+    {
+      "view": 86,
+      "retained_or_replaced": 0
+    }
+  ],
+  "LiDAR_used": false
+}

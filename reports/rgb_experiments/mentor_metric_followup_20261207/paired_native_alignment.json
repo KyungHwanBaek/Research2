@@ -1,0 +1,12 @@
+{
+  "comparison": "first-camera vs all-camera Sim3, same sensor reference returns valid in BOTH outputs",
+  "common_returns": 153739,
+  "reference_returns": 155754,
+  "coverage_percent": 98.70629325731602,
+  "first_median_cm": 45.00478639239045,
+  "sim3_median_cm": 39.45693825398706,
+  "first_uncapped_mean_cm": 136.83413261385866,
+  "sim3_uncapped_mean_cm": 134.31942132196565,
+  "fraction_points_improved_percent": 57.682175635330005,
+  "statistical_significance_claim": false
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "da3_detail",
+    "exit_code": 0,
+    "seconds": 243.1682689189911
+  },
+  {
+    "stage": "aggregate_raft_calibrated",
+    "exit_code": 0,
+    "seconds": 11.518649816513062
+  },
+  {
+    "stage": "fuse_raft_calibrated",
+    "exit_code": 0,
+    "seconds": 5.298681259155273
+  },
+  {
+    "stage": "aggregate_map_research",
+    "exit_code": 0,
+    "seconds": 9.684945344924927
+  },
+  {
+    "stage": "fuse_map_research",
+    "exit_code": 0,
+    "seconds": 13.191694021224976
+  },
+  {
+    "stage": "aggregate_map_research_knownK",
+    "exit_code": 0,
+    "seconds": 8.87955117225647
+  },
+  {
+    "stage": "fuse_map_research_knownK",
+    "exit_code": 0,
+    "seconds": 13.85517168045044
+  },
+  {
+    "stage": "aggregate_da3_rig",
+    "exit_code": 0,
+    "seconds": 9.196327209472656
+  },
+  {
+    "stage": "fuse_da3_rig",
+    "exit_code": 0,
+    "seconds": 18.62427592277527
+  },
+  {
+    "stage": "aggregate_da3_detail",
+    "exit_code": 0,
+    "seconds": 18.712885856628418
+  },
+  {
+    "stage": "fuse_da3_detail",
+    "exit_code": 0,
+    "seconds": 60.2741801738739
+  },
+  {
+    "stage": "fuse_mvs_tsdf",
+    "exit_code": 0,
+    "seconds": 71.06258988380432
+  }
+]

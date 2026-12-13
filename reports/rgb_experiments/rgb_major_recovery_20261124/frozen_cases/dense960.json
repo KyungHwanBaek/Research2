@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:08:52Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/dense960/surface.ply",
+  "sha256": "d7b7412c6905d8001eb716ab9a9aa51e4d30c414b44979507ad3c927f705b40f",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "dense960"
+}

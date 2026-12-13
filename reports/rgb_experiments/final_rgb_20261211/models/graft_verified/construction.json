@@ -1,0 +1,12 @@
+{
+  "method": "graft_verified",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "base": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "base_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "base_triangles_preserved": 13252670,
+  "added_triangles": 51,
+  "triangles": 13252721,
+  "rule": "Poisson faces within45cm of supported RGB points; >=3 RGB depth agreeing views; baseline missing in>=2 agreeing RGB views; <=1 apparent free-space conflict. No sensor data.",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

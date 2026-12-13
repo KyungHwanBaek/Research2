@@ -1,0 +1,12 @@
+{
+  "method": "supported_prior_graft",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "base": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+  "prior": "cached8_local_geo_t80",
+  "base_triangles_preserved": 666228,
+  "added_triangles": 34,
+  "triangles": 666262,
+  "RGB_rule": "Prior already supported by>=2 other capture depths; require missing baseline ray in>=2 RGB views, no free-space contradiction; no LiDAR",
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+work*/
+runs/
+*.ply
+*.bin
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.glb

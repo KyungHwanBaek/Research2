@@ -1,0 +1,24 @@
+{
+  "frozen_files_verified": 12,
+  "baseline_preserved": true,
+  "camera_preserved": true,
+  "all_7_patches_verified": true,
+  "source_sha256": {
+    "project:/scripts/rgb_hole_revisit_audit.py": "479683ad1bf68e9530fec87ba140a0b7a051185879369cc05c8fd98c495e8ff1",
+    "project:/scripts/rgb_hole_revisit_catalog.py": "2a5ebc8fe0597eeab3820f16773761b92de5d269651d56d091bfb15ad9ed0b9a",
+    "project:/scripts/rgb_hole_revisit_common.py": "8de1012572495027f281ec440edbb2a15c27070c0c7c11c2220ae1222923c2b2",
+    "project:/scripts/rgb_hole_revisit_complete.py": "8049bc81d4d48a45d3bdfac76ddf53c38562cdf0aa6b48f3de90881861df6b4f",
+    "project:/scripts/rgb_hole_revisit_dense_extra.py": "08c603571b5be1dab3a2297188d2c42f27f4ff7736302269e9ebc0308ea60138",
+    "project:/scripts/rgb_hole_revisit_evaluate.py": "54d2fcb220fb64d903a0227a5e6880004176d22237066ad2b27b804ea113f34c",
+    "project:/scripts/rgb_hole_revisit_evidence.py": "1800c83a724122961259364f5277be10a30f88ee2da17b1fc90308902c28f719",
+    "project:/scripts/rgb_hole_revisit_loops.py": "dddd8fd72c8e4f4b27829591b14bb9e66869c20ffe5f870e85f26c1f7d1ea77f",
+    "project:/scripts/rgb_hole_revisit_match_control.py": "8b50ec5b3527a12765689ce522afa18c1beea6696cc1931540dc8bb5c042c1db",
+    "project:/scripts/rgb_hole_revisit_match_extra.py": "14b098e97ec0611eaeb7c276d8095b3b108c2e494b2654ab6560610ac87e038b",
+    "project:/scripts/rgb_hole_revisit_more_RGB.py": "e208fac0cb8fc95fa10a9ec7fd8cf07f740d493e6da9ad4f46a56125384fd923",
+    "project:/scripts/rgb_hole_revisit_omni_eval.py": "dae6f041175c2a8148e885e70345efc6bef97ddc1c50fc6329ed815b220f6e2e",
+    "project:/scripts/rgb_hole_revisit_preserve.py": "8889396b65a60452fc7648f5ed90278cf7a7d313ca1b00fc2bbbd017ec5de76e",
+    "project:/scripts/rgb_hole_revisit_preview.py": "c6f6aa880373bd194111fc6cb51b63c4743f17a55d69794751abe55eb3169b8f",
+    "project:/scripts/rgb_hole_revisit_report.py": "4299dd562e80e1b5182d0f70bd6d5e39daa23d2391c53873fe5cba83b9fbfd61",
+    "project:/scripts/rgb_hole_revisit_sensor_scope.py": "722b8722222fce4f55f75b862befdb307ae0f0c03cd0a0631f7d2a8a1e7fa378"
+  }
+}

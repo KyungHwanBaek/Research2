@@ -1,0 +1,13 @@
+{
+  "method": "highres_newprior_edge",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "prior": "project:/experiments/final_rgb_20261211/models/highres_newprior/surface.ply",
+  "compact_source": "project:/experiments/final_rgb_20261211/edge_cache/highres_source/surface.ply",
+  "RGB_scaffold": "project:/experiments/rgb_major_recovery_20261124/models/isotropic_rgb_graphcut/surface.ply",
+  "strength": 0.5,
+  "changed_vertices": 1234298,
+  "RGB_structure_criterion": "16-neighbor PCA curvature at10cm sampled points; dense neighborhood radius<0.4m,near RGB point<0.2m,near RGB scaffold<0.35m. Weight curvature0.025..0.1, preserve actual RGB geometry; no inserted stair template.",
+  "triangles": 16163976,
+  "LiDAR_used": false,
+  "PatchMatch_used": false
+}

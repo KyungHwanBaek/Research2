@@ -1,0 +1,538 @@
+{
+  "method": "local_mask_small",
+  "mask_halfwidth_m": 0.7,
+  "RGB_views": 88,
+  "LiDAR_used": false,
+  "model": "Weighted local affine inverse-depth regression: query/neighbor prior inverse-depth relation plus2 image-plane slopes,32 neighbors, ridge prior to identity. No stair template.",
+  "information_removed": "All RGB metric anchor observations within three3D XZ footprints across all images. RGB images and old RGB SfM cameras retained.",
+  "rows": [
+    {
+      "view": 0,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2199,
+      "supported_coarse_queries": 9533
+    },
+    {
+      "view": 1,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1780,
+      "supported_coarse_queries": 8956
+    },
+    {
+      "view": 2,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2876,
+      "supported_coarse_queries": 9855
+    },
+    {
+      "view": 3,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2485,
+      "supported_coarse_queries": 8952
+    },
+    {
+      "view": 4,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2566,
+      "supported_coarse_queries": 10253
+    },
+    {
+      "view": 5,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2375,
+      "supported_coarse_queries": 9614
+    },
+    {
+      "view": 6,
+      "removed_anchor_observations": 0,
+      "train_anchors": 737,
+      "supported_coarse_queries": 13933
+    },
+    {
+      "view": 7,
+      "removed_anchor_observations": 0,
+      "train_anchors": 649,
+      "supported_coarse_queries": 13294
+    },
+    {
+      "view": 8,
+      "removed_anchor_observations": 0,
+      "train_anchors": 574,
+      "supported_coarse_queries": 14269
+    },
+    {
+      "view": 9,
+      "removed_anchor_observations": 0,
+      "train_anchors": 539,
+      "supported_coarse_queries": 13358
+    },
+    {
+      "view": 10,
+      "removed_anchor_observations": 0,
+      "train_anchors": 360,
+      "supported_coarse_queries": 18570
+    },
+    {
+      "view": 11,
+      "removed_anchor_observations": 0,
+      "train_anchors": 253,
+      "supported_coarse_queries": 16917
+    },
+    {
+      "view": 12,
+      "removed_anchor_observations": 0,
+      "train_anchors": 206,
+      "supported_coarse_queries": 15556
+    },
+    {
+      "view": 13,
+      "removed_anchor_observations": 0,
+      "train_anchors": 159,
+      "supported_coarse_queries": 15428
+    },
+    {
+      "view": 14,
+      "removed_anchor_observations": 0,
+      "train_anchors": 188,
+      "supported_coarse_queries": 19198
+    },
+    {
+      "view": 15,
+      "removed_anchor_observations": 0,
+      "train_anchors": 180,
+      "supported_coarse_queries": 18690
+    },
+    {
+      "view": 16,
+      "removed_anchor_observations": 0,
+      "train_anchors": 446,
+      "supported_coarse_queries": 10614
+    },
+    {
+      "view": 17,
+      "removed_anchor_observations": 0,
+      "train_anchors": 303,
+      "supported_coarse_queries": 9199
+    },
+    {
+      "view": 18,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1305,
+      "supported_coarse_queries": 10046
+    },
+    {
+      "view": 19,
+      "removed_anchor_observations": 0,
+      "train_anchors": 692,
+      "supported_coarse_queries": 10037
+    },
+    {
+      "view": 20,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2420,
+      "supported_coarse_queries": 16113
+    },
+    {
+      "view": 21,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1608,
+      "supported_coarse_queries": 15229
+    },
+    {
+      "view": 22,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2791,
+      "supported_coarse_queries": 16872
+    },
+    {
+      "view": 23,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2341,
+      "supported_coarse_queries": 16288
+    },
+    {
+      "view": 24,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2756,
+      "supported_coarse_queries": 18748
+    },
+    {
+      "view": 25,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1556,
+      "supported_coarse_queries": 17879
+    },
+    {
+      "view": 26,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2178,
+      "supported_coarse_queries": 20446
+    },
+    {
+      "view": 27,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1865,
+      "supported_coarse_queries": 20040
+    },
+    {
+      "view": 28,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1784,
+      "supported_coarse_queries": 21178
+    },
+    {
+      "view": 29,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1138,
+      "supported_coarse_queries": 20569
+    },
+    {
+      "view": 30,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1380,
+      "supported_coarse_queries": 21049
+    },
+    {
+      "view": 31,
+      "removed_anchor_observations": 0,
+      "train_anchors": 903,
+      "supported_coarse_queries": 20850
+    },
+    {
+      "view": 32,
+      "removed_anchor_observations": 0,
+      "train_anchors": 650,
+      "supported_coarse_queries": 17991
+    },
+    {
+      "view": 33,
+      "removed_anchor_observations": 0,
+      "train_anchors": 626,
+      "supported_coarse_queries": 16760
+    },
+    {
+      "view": 34,
+      "removed_anchor_observations": 0,
+      "train_anchors": 276,
+      "supported_coarse_queries": 11163
+    },
+    {
+      "view": 35,
+      "removed_anchor_observations": 0,
+      "train_anchors": 271,
+      "supported_coarse_queries": 9871
+    },
+    {
+      "view": 36,
+      "removed_anchor_observations": 29,
+      "train_anchors": 1344,
+      "supported_coarse_queries": 14311
+    },
+    {
+      "view": 37,
+      "removed_anchor_observations": 12,
+      "train_anchors": 905,
+      "supported_coarse_queries": 14309
+    },
+    {
+      "view": 38,
+      "removed_anchor_observations": 27,
+      "train_anchors": 1412,
+      "supported_coarse_queries": 17336
+    },
+    {
+      "view": 39,
+      "removed_anchor_observations": 18,
+      "train_anchors": 1109,
+      "supported_coarse_queries": 16838
+    },
+    {
+      "view": 40,
+      "removed_anchor_observations": 89,
+      "train_anchors": 1311,
+      "supported_coarse_queries": 13873
+    },
+    {
+      "view": 41,
+      "removed_anchor_observations": 35,
+      "train_anchors": 693,
+      "supported_coarse_queries": 13594
+    },
+    {
+      "view": 42,
+      "removed_anchor_observations": 95,
+      "train_anchors": 1034,
+      "supported_coarse_queries": 13432
+    },
+    {
+      "view": 43,
+      "removed_anchor_observations": 79,
+      "train_anchors": 643,
+      "supported_coarse_queries": 11671
+    },
+    {
+      "view": 44,
+      "removed_anchor_observations": 173,
+      "train_anchors": 1946,
+      "supported_coarse_queries": 15679
+    },
+    {
+      "view": 45,
+      "removed_anchor_observations": 128,
+      "train_anchors": 1233,
+      "supported_coarse_queries": 15818
+    },
+    {
+      "view": 46,
+      "removed_anchor_observations": 257,
+      "train_anchors": 2048,
+      "supported_coarse_queries": 17609
+    },
+    {
+      "view": 47,
+      "removed_anchor_observations": 177,
+      "train_anchors": 1332,
+      "supported_coarse_queries": 17021
+    },
+    {
+      "view": 48,
+      "removed_anchor_observations": 271,
+      "train_anchors": 1980,
+      "supported_coarse_queries": 17269
+    },
+    {
+      "view": 49,
+      "removed_anchor_observations": 229,
+      "train_anchors": 1451,
+      "supported_coarse_queries": 16645
+    },
+    {
+      "view": 50,
+      "removed_anchor_observations": 202,
+      "train_anchors": 1159,
+      "supported_coarse_queries": 16964
+    },
+    {
+      "view": 51,
+      "removed_anchor_observations": 177,
+      "train_anchors": 947,
+      "supported_coarse_queries": 16331
+    },
+    {
+      "view": 52,
+      "removed_anchor_observations": 59,
+      "train_anchors": 1485,
+      "supported_coarse_queries": 13895
+    },
+    {
+      "view": 53,
+      "removed_anchor_observations": 43,
+      "train_anchors": 868,
+      "supported_coarse_queries": 13700
+    },
+    {
+      "view": 54,
+      "removed_anchor_observations": 1,
+      "train_anchors": 1479,
+      "supported_coarse_queries": 13326
+    },
+    {
+      "view": 55,
+      "removed_anchor_observations": 1,
+      "train_anchors": 808,
+      "supported_coarse_queries": 12666
+    },
+    {
+      "view": 56,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1532,
+      "supported_coarse_queries": 13596
+    },
+    {
+      "view": 57,
+      "removed_anchor_observations": 0,
+      "train_anchors": 877,
+      "supported_coarse_queries": 13130
+    },
+    {
+      "view": 58,
+      "removed_anchor_observations": 0,
+      "train_anchors": 953,
+      "supported_coarse_queries": 15877
+    },
+    {
+      "view": 59,
+      "removed_anchor_observations": 0,
+      "train_anchors": 696,
+      "supported_coarse_queries": 15170
+    },
+    {
+      "view": 60,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1116,
+      "supported_coarse_queries": 11190
+    },
+    {
+      "view": 61,
+      "removed_anchor_observations": 0,
+      "train_anchors": 775,
+      "supported_coarse_queries": 10923
+    },
+    {
+      "view": 62,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1214,
+      "supported_coarse_queries": 12114
+    },
+    {
+      "view": 63,
+      "removed_anchor_observations": 0,
+      "train_anchors": 877,
+      "supported_coarse_queries": 12338
+    },
+    {
+      "view": 64,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1070,
+      "supported_coarse_queries": 14854
+    },
+    {
+      "view": 65,
+      "removed_anchor_observations": 0,
+      "train_anchors": 798,
+      "supported_coarse_queries": 14312
+    },
+    {
+      "view": 66,
+      "removed_anchor_observations": 0,
+      "train_anchors": 800,
+      "supported_coarse_queries": 16932
+    },
+    {
+      "view": 67,
+      "removed_anchor_observations": 0,
+      "train_anchors": 675,
+      "supported_coarse_queries": 16124
+    },
+    {
+      "view": 68,
+      "removed_anchor_observations": 0,
+      "train_anchors": 370,
+      "supported_coarse_queries": 11638
+    },
+    {
+      "view": 69,
+      "removed_anchor_observations": 0,
+      "train_anchors": 327,
+      "supported_coarse_queries": 11016
+    },
+    {
+      "view": 70,
+      "removed_anchor_observations": 0,
+      "train_anchors": 465,
+      "supported_coarse_queries": 11869
+    },
+    {
+      "view": 71,
+      "removed_anchor_observations": 0,
+      "train_anchors": 287,
+      "supported_coarse_queries": 10918
+    },
+    {
+      "view": 72,
+      "removed_anchor_observations": 0,
+      "train_anchors": 947,
+      "supported_coarse_queries": 10113
+    },
+    {
+      "view": 73,
+      "removed_anchor_observations": 0,
+      "train_anchors": 504,
+      "supported_coarse_queries": 10054
+    },
+    {
+      "view": 74,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1750,
+      "supported_coarse_queries": 13599
+    },
+    {
+      "view": 75,
+      "removed_anchor_observations": 0,
+      "train_anchors": 885,
+      "supported_coarse_queries": 12895
+    },
+    {
+      "view": 76,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2292,
+      "supported_coarse_queries": 20422
+    },
+    {
+      "view": 77,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1479,
+      "supported_coarse_queries": 19911
+    },
+    {
+      "view": 78,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1606,
+      "supported_coarse_queries": 20674
+    },
+    {
+      "view": 79,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1028,
+      "supported_coarse_queries": 20237
+    },
+    {
+      "view": 80,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2085,
+      "supported_coarse_queries": 16586
+    },
+    {
+      "view": 81,
+      "removed_anchor_observations": 0,
+      "train_anchors": 859,
+      "supported_coarse_queries": 16140
+    },
+    {
+      "view": 82,
+      "removed_anchor_observations": 0,
+      "train_anchors": 2116,
+      "supported_coarse_queries": 17186
+    },
+    {
+      "view": 83,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1267,
+      "supported_coarse_queries": 17383
+    },
+    {
+      "view": 84,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1696,
+      "supported_coarse_queries": 20087
+    },
+    {
+      "view": 85,
+      "removed_anchor_observations": 0,
+      "train_anchors": 1479,
+      "supported_coarse_queries": 19814
+    },
+    {
+      "view": 86,
+      "removed_anchor_observations": 0,
+      "train_anchors": 956,
+      "supported_coarse_queries": 19238
+    },
+    {
+      "view": 87,
+      "removed_anchor_observations": 0,
+      "train_anchors": 441,
+      "supported_coarse_queries": 16699
+    }
+  ]
+}

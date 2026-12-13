@@ -1,0 +1,358 @@
+{
+  "method": "Per-image robust affine inverse-depth calibration to RGB-only SfM anchors. Reconstruct on factory-calibrated input rays and fixed RGB poses. No target LiDAR. 80/20 anchors internal check is not independent geometry truth.",
+  "LiDAR_used": false,
+  "frames": [
+    {
+      "frame": 0,
+      "anchors": 3405,
+      "inverse_depth_scale": 1.0473099141425957,
+      "inverse_depth_shift": -0.0011870647422474042,
+      "heldout_relative_error_before": 0.03735279434483191,
+      "heldout_relative_error_after": 0.010011731487776409
+    },
+    {
+      "frame": 1,
+      "anchors": 4829,
+      "inverse_depth_scale": 1.048806455881746,
+      "inverse_depth_shift": -0.0019504057665379706,
+      "heldout_relative_error_before": 0.0364568394768347,
+      "heldout_relative_error_after": 0.009954217797508491
+    },
+    {
+      "frame": 2,
+      "anchors": 4056,
+      "inverse_depth_scale": 1.0593006416506965,
+      "inverse_depth_shift": -0.0028876086762255233,
+      "heldout_relative_error_before": 0.039806649135522745,
+      "heldout_relative_error_after": 0.013097409685698405
+    },
+    {
+      "frame": 3,
+      "anchors": 1188,
+      "inverse_depth_scale": 1.0484268944254145,
+      "inverse_depth_shift": -0.0038310333357185703,
+      "heldout_relative_error_before": 0.026134777757587567,
+      "heldout_relative_error_after": 0.016754402220550538
+    },
+    {
+      "frame": 4,
+      "anchors": 1124,
+      "inverse_depth_scale": 1.0557189619652394,
+      "inverse_depth_shift": 0.0017816274745806144,
+      "heldout_relative_error_before": 0.07252036817259273,
+      "heldout_relative_error_after": 0.026575391702709887
+    },
+    {
+      "frame": 5,
+      "anchors": 677,
+      "inverse_depth_scale": 1.0840897664691542,
+      "inverse_depth_shift": -0.0036459975942098747,
+      "heldout_relative_error_before": 0.04815509858106788,
+      "heldout_relative_error_after": 0.0437973381476487
+    },
+    {
+      "frame": 6,
+      "anchors": 392,
+      "inverse_depth_scale": 0.9848610989651101,
+      "inverse_depth_shift": 0.0011949818936883149,
+      "heldout_relative_error_before": 0.032819391708743914,
+      "heldout_relative_error_after": 0.031991753366138666
+    },
+    {
+      "frame": 7,
+      "anchors": 330,
+      "inverse_depth_scale": 0.9784308357214468,
+      "inverse_depth_shift": 0.016729667266965047,
+      "heldout_relative_error_before": 0.14790012572613298,
+      "heldout_relative_error_after": 0.05335140874528645
+    },
+    {
+      "frame": 8,
+      "anchors": 521,
+      "inverse_depth_scale": 1.0554628851931007,
+      "inverse_depth_shift": 0.0008426557907287251,
+      "heldout_relative_error_before": 0.057268700315325584,
+      "heldout_relative_error_after": 0.02332771474843662
+    },
+    {
+      "frame": 9,
+      "anchors": 1136,
+      "inverse_depth_scale": 0.9569475839204987,
+      "inverse_depth_shift": 0.004751996041288683,
+      "heldout_relative_error_before": 0.036830229381613525,
+      "heldout_relative_error_after": 0.026181260860192238
+    },
+    {
+      "frame": 10,
+      "anchors": 2381,
+      "inverse_depth_scale": 0.9580566696581874,
+      "inverse_depth_shift": 0.006466176499943173,
+      "heldout_relative_error_before": 0.0351165038673281,
+      "heldout_relative_error_after": 0.03555032939900541
+    },
+    {
+      "frame": 11,
+      "anchors": 3352,
+      "inverse_depth_scale": 0.998929431313787,
+      "inverse_depth_shift": 0.006763154155992046,
+      "heldout_relative_error_before": 0.07347773348256942,
+      "heldout_relative_error_after": 0.03606720084571935
+    },
+    {
+      "frame": 12,
+      "anchors": 3371,
+      "inverse_depth_scale": 0.9375798511439287,
+      "inverse_depth_shift": 0.005883302579710898,
+      "heldout_relative_error_before": 0.05475793578029375,
+      "heldout_relative_error_after": 0.03597914572259644
+    },
+    {
+      "frame": 13,
+      "anchors": 2546,
+      "inverse_depth_scale": 0.9318101933541881,
+      "inverse_depth_shift": 0.005551898362154978,
+      "heldout_relative_error_before": 0.05401339817792928,
+      "heldout_relative_error_after": 0.0311491928030613
+    },
+    {
+      "frame": 14,
+      "anchors": 2243,
+      "inverse_depth_scale": 0.9312906476178746,
+      "inverse_depth_shift": 0.00722471412422666,
+      "heldout_relative_error_before": 0.05925816352656338,
+      "heldout_relative_error_after": 0.03249015169650763
+    },
+    {
+      "frame": 15,
+      "anchors": 1682,
+      "inverse_depth_scale": 1.029986671525146,
+      "inverse_depth_shift": 0.005029961698567642,
+      "heldout_relative_error_before": 0.10928732484833316,
+      "heldout_relative_error_after": 0.041306144574303934
+    },
+    {
+      "frame": 16,
+      "anchors": 1000,
+      "inverse_depth_scale": 0.9935018251567462,
+      "inverse_depth_shift": 0.012255791631753518,
+      "heldout_relative_error_before": 0.09021852334268621,
+      "heldout_relative_error_after": 0.029586785530703864
+    },
+    {
+      "frame": 17,
+      "anchors": 589,
+      "inverse_depth_scale": 1.1204236409582788,
+      "inverse_depth_shift": -0.001608519784753485,
+      "heldout_relative_error_before": 0.10609811570495833,
+      "heldout_relative_error_after": 0.01264499711470223
+    },
+    {
+      "frame": 20,
+      "anchors": 2034,
+      "inverse_depth_scale": 0.9916034757007175,
+      "inverse_depth_shift": -0.00011384971621003091,
+      "heldout_relative_error_before": 0.017022915113702537,
+      "heldout_relative_error_after": 0.017191364370172598
+    },
+    {
+      "frame": 21,
+      "anchors": 2140,
+      "inverse_depth_scale": 0.9917187865174361,
+      "inverse_depth_shift": -0.00019746767671143664,
+      "heldout_relative_error_before": 0.01921327257367835,
+      "heldout_relative_error_after": 0.01891549372184642
+    },
+    {
+      "frame": 22,
+      "anchors": 1744,
+      "inverse_depth_scale": 1.018498528954718,
+      "inverse_depth_shift": 0.0001889622724092275,
+      "heldout_relative_error_before": 0.03458315997544856,
+      "heldout_relative_error_after": 0.02520711800615274
+    },
+    {
+      "frame": 23,
+      "anchors": 1511,
+      "inverse_depth_scale": 0.9977349786503178,
+      "inverse_depth_shift": 0.00147165769869791,
+      "heldout_relative_error_before": 0.030620673379277156,
+      "heldout_relative_error_after": 0.018836305674197886
+    },
+    {
+      "frame": 24,
+      "anchors": 2549,
+      "inverse_depth_scale": 1.037389650428642,
+      "inverse_depth_shift": 4.032502067166463e-05,
+      "heldout_relative_error_before": 0.045417595705551726,
+      "heldout_relative_error_after": 0.028461243234123784
+    },
+    {
+      "frame": 25,
+      "anchors": 2536,
+      "inverse_depth_scale": 1.0666795576998394,
+      "inverse_depth_shift": -0.0023728902313252523,
+      "heldout_relative_error_before": 0.046191421974282124,
+      "heldout_relative_error_after": 0.02455900080262456
+    },
+    {
+      "frame": 26,
+      "anchors": 2502,
+      "inverse_depth_scale": 1.0479243837108363,
+      "inverse_depth_shift": 0.0005259478845581307,
+      "heldout_relative_error_before": 0.05527847110211234,
+      "heldout_relative_error_after": 0.021177840207903934
+    },
+    {
+      "frame": 27,
+      "anchors": 1547,
+      "inverse_depth_scale": 1.0299240160485987,
+      "inverse_depth_shift": 0.0017440532343655306,
+      "heldout_relative_error_before": 0.047820358558923255,
+      "heldout_relative_error_after": 0.03709331801286419
+    },
+    {
+      "frame": 28,
+      "anchors": 1941,
+      "inverse_depth_scale": 1.0397592775339495,
+      "inverse_depth_shift": -0.001105033109446115,
+      "heldout_relative_error_before": 0.03331541603900057,
+      "heldout_relative_error_after": 0.031309936967183524
+    },
+    {
+      "frame": 29,
+      "anchors": 1918,
+      "inverse_depth_scale": 1.0284539409886004,
+      "inverse_depth_shift": -0.0006478478034787186,
+      "heldout_relative_error_before": 0.03334086741055026,
+      "heldout_relative_error_after": 0.032958626442878204
+    },
+    {
+      "frame": 30,
+      "anchors": 2085,
+      "inverse_depth_scale": 1.0448961423838103,
+      "inverse_depth_shift": 0.00011502585673329098,
+      "heldout_relative_error_before": 0.04321148319139808,
+      "heldout_relative_error_after": 0.038146047178623056
+    },
+    {
+      "frame": 31,
+      "anchors": 1280,
+      "inverse_depth_scale": 1.0745274347330993,
+      "inverse_depth_shift": 0.0014377579093616335,
+      "heldout_relative_error_before": 0.08767669312668892,
+      "heldout_relative_error_after": 0.05091941072274713
+    },
+    {
+      "frame": 32,
+      "anchors": 1329,
+      "inverse_depth_scale": 1.090881981631917,
+      "inverse_depth_shift": -0.0007110539473758526,
+      "heldout_relative_error_before": 0.07420574912904096,
+      "heldout_relative_error_after": 0.04927734695755327
+    },
+    {
+      "frame": 33,
+      "anchors": 1477,
+      "inverse_depth_scale": 1.1851768310530575,
+      "inverse_depth_shift": -0.004284733129239096,
+      "heldout_relative_error_before": 0.08085821882982115,
+      "heldout_relative_error_after": 0.04680166124928059
+    },
+    {
+      "frame": 34,
+      "anchors": 1376,
+      "inverse_depth_scale": 1.0532769823775245,
+      "inverse_depth_shift": 0.00024306549259372988,
+      "heldout_relative_error_before": 0.05648374756274358,
+      "heldout_relative_error_after": 0.02389409600351026
+    },
+    {
+      "frame": 35,
+      "anchors": 1029,
+      "inverse_depth_scale": 1.0480679301826994,
+      "inverse_depth_shift": 0.0009604247775666137,
+      "heldout_relative_error_before": 0.062249896256626816,
+      "heldout_relative_error_after": 0.02702015527996523
+    },
+    {
+      "frame": 36,
+      "anchors": 500,
+      "inverse_depth_scale": 1.0131741708012107,
+      "inverse_depth_shift": 0.000387812627868167,
+      "heldout_relative_error_before": 0.05015088133605017,
+      "heldout_relative_error_after": 0.04386983962888423
+    },
+    {
+      "frame": 37,
+      "anchors": 520,
+      "inverse_depth_scale": 0.981938857212658,
+      "inverse_depth_shift": 0.0025040382875286104,
+      "heldout_relative_error_before": 0.04748106244843919,
+      "heldout_relative_error_after": 0.041561245743535286
+    },
+    {
+      "frame": 38,
+      "anchors": 1343,
+      "inverse_depth_scale": 0.9142175067990336,
+      "inverse_depth_shift": 0.005924249205155639,
+      "heldout_relative_error_before": 0.03559190107380127,
+      "heldout_relative_error_after": 0.06377429733795824
+    },
+    {
+      "frame": 39,
+      "anchors": 2547,
+      "inverse_depth_scale": 0.9957491052514943,
+      "inverse_depth_shift": 0.0006923662980239333,
+      "heldout_relative_error_before": 0.021598667432129702,
+      "heldout_relative_error_after": 0.02073061233918375
+    },
+    {
+      "frame": 40,
+      "anchors": 3223,
+      "inverse_depth_scale": 1.0246999625487074,
+      "inverse_depth_shift": -0.00015554786379219345,
+      "heldout_relative_error_before": 0.021769294670931996,
+      "heldout_relative_error_after": 0.01466273599525962
+    },
+    {
+      "frame": 41,
+      "anchors": 1961,
+      "inverse_depth_scale": 1.0273175687923985,
+      "inverse_depth_shift": 9.26139456148437e-05,
+      "heldout_relative_error_before": 0.02341862061413997,
+      "heldout_relative_error_after": 0.019257741395143285
+    },
+    {
+      "frame": 42,
+      "anchors": 2630,
+      "inverse_depth_scale": 1.0708541420219813,
+      "inverse_depth_shift": 0.004490440243798682,
+      "heldout_relative_error_before": 0.21770050110479994,
+      "heldout_relative_error_after": 0.02027654311054984
+    },
+    {
+      "frame": 43,
+      "anchors": 2713,
+      "inverse_depth_scale": 0.9232091679455612,
+      "inverse_depth_shift": 0.010629446057798397,
+      "heldout_relative_error_before": 0.2143472937739151,
+      "heldout_relative_error_after": 0.02227321329711794
+    },
+    {
+      "frame": 44,
+      "anchors": 2261,
+      "inverse_depth_scale": 0.9966577609652065,
+      "inverse_depth_shift": 0.010761720285646115,
+      "heldout_relative_error_before": 0.21854761971523934,
+      "heldout_relative_error_after": 0.02718368060782116
+    },
+    {
+      "frame": 45,
+      "anchors": 1383,
+      "inverse_depth_scale": 1.0905033759690916,
+      "inverse_depth_shift": 0.009538672197248101,
+      "heldout_relative_error_before": 0.23945870978502976,
+      "heldout_relative_error_after": 0.03255030362374087
+    }
+  ]
+}

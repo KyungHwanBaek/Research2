@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T09:37:13Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/factory960/surface.ply",
+  "sha256": "0b0ca46f1b67f881311ade65fb6c50a6a7dadc53f73b656920a4374885b6609d",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/factory/cameras.npz",
+  "camera_sha256": "8c7d2f4451146068e09be4b525883a2b12e589f39ee6ea72d667f824356e93af",
+  "method": "factory960"
+}

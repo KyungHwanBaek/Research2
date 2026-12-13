@@ -1,0 +1,447 @@
+{
+  "method": "RGB observations retained; predicted depth requires2 other left capture timestamps among nearest8",
+  "RGB_views": 88,
+  "LiDAR_used": false,
+  "rows": [
+    {
+      "view": 0,
+      "retained": 38848,
+      "known": 26611
+    },
+    {
+      "view": 1,
+      "retained": 39573,
+      "known": 26605
+    },
+    {
+      "view": 2,
+      "retained": 63069,
+      "known": 44650
+    },
+    {
+      "view": 3,
+      "retained": 62113,
+      "known": 44681
+    },
+    {
+      "view": 4,
+      "retained": 86242,
+      "known": 56624
+    },
+    {
+      "view": 5,
+      "retained": 79620,
+      "known": 56549
+    },
+    {
+      "view": 6,
+      "retained": 83206,
+      "known": 39559
+    },
+    {
+      "view": 7,
+      "retained": 70930,
+      "known": 39493
+    },
+    {
+      "view": 8,
+      "retained": 87417,
+      "known": 24628
+    },
+    {
+      "view": 9,
+      "retained": 74674,
+      "known": 24713
+    },
+    {
+      "view": 10,
+      "retained": 65741,
+      "known": 29360
+    },
+    {
+      "view": 11,
+      "retained": 61290,
+      "known": 29189
+    },
+    {
+      "view": 12,
+      "retained": 34547,
+      "known": 16587
+    },
+    {
+      "view": 13,
+      "retained": 34817,
+      "known": 16582
+    },
+    {
+      "view": 14,
+      "retained": 76946,
+      "known": 28981
+    },
+    {
+      "view": 15,
+      "retained": 69375,
+      "known": 28985
+    },
+    {
+      "view": 16,
+      "retained": 26178,
+      "known": 7161
+    },
+    {
+      "view": 17,
+      "retained": 22273,
+      "known": 7028
+    },
+    {
+      "view": 18,
+      "retained": 34582,
+      "known": 20356
+    },
+    {
+      "view": 19,
+      "retained": 34202,
+      "known": 20722
+    },
+    {
+      "view": 20,
+      "retained": 91916,
+      "known": 59358
+    },
+    {
+      "view": 21,
+      "retained": 90046,
+      "known": 59096
+    },
+    {
+      "view": 22,
+      "retained": 117199,
+      "known": 71051
+    },
+    {
+      "view": 23,
+      "retained": 111736,
+      "known": 70715
+    },
+    {
+      "view": 24,
+      "retained": 117945,
+      "known": 69686
+    },
+    {
+      "view": 25,
+      "retained": 107918,
+      "known": 69195
+    },
+    {
+      "view": 26,
+      "retained": 127892,
+      "known": 77590
+    },
+    {
+      "view": 27,
+      "retained": 124015,
+      "known": 77348
+    },
+    {
+      "view": 28,
+      "retained": 140600,
+      "known": 75967
+    },
+    {
+      "view": 29,
+      "retained": 117974,
+      "known": 75868
+    },
+    {
+      "view": 30,
+      "retained": 146050,
+      "known": 72947
+    },
+    {
+      "view": 31,
+      "retained": 131109,
+      "known": 72921
+    },
+    {
+      "view": 32,
+      "retained": 98079,
+      "known": 37249
+    },
+    {
+      "view": 33,
+      "retained": 91248,
+      "known": 37466
+    },
+    {
+      "view": 34,
+      "retained": 8443,
+      "known": 1459
+    },
+    {
+      "view": 35,
+      "retained": 6987,
+      "known": 1495
+    },
+    {
+      "view": 36,
+      "retained": 22532,
+      "known": 5989
+    },
+    {
+      "view": 37,
+      "retained": 18352,
+      "known": 5989
+    },
+    {
+      "view": 38,
+      "retained": 33925,
+      "known": 17564
+    },
+    {
+      "view": 39,
+      "retained": 31668,
+      "known": 17566
+    },
+    {
+      "view": 40,
+      "retained": 92308,
+      "known": 58043
+    },
+    {
+      "view": 41,
+      "retained": 86613,
+      "known": 57937
+    },
+    {
+      "view": 42,
+      "retained": 72207,
+      "known": 24498
+    },
+    {
+      "view": 43,
+      "retained": 74668,
+      "known": 24468
+    },
+    {
+      "view": 44,
+      "retained": 128723,
+      "known": 65597
+    },
+    {
+      "view": 45,
+      "retained": 120563,
+      "known": 65479
+    },
+    {
+      "view": 46,
+      "retained": 114627,
+      "known": 69376
+    },
+    {
+      "view": 47,
+      "retained": 113339,
+      "known": 69357
+    },
+    {
+      "view": 48,
+      "retained": 108774,
+      "known": 65100
+    },
+    {
+      "view": 49,
+      "retained": 112488,
+      "known": 64875
+    },
+    {
+      "view": 50,
+      "retained": 108294,
+      "known": 54523
+    },
+    {
+      "view": 51,
+      "retained": 102721,
+      "known": 54216
+    },
+    {
+      "view": 52,
+      "retained": 80870,
+      "known": 50201
+    },
+    {
+      "view": 53,
+      "retained": 77218,
+      "known": 49903
+    },
+    {
+      "view": 54,
+      "retained": 71083,
+      "known": 40974
+    },
+    {
+      "view": 55,
+      "retained": 66577,
+      "known": 40818
+    },
+    {
+      "view": 56,
+      "retained": 81963,
+      "known": 48698
+    },
+    {
+      "view": 57,
+      "retained": 73486,
+      "known": 47053
+    },
+    {
+      "view": 58,
+      "retained": 104240,
+      "known": 51595
+    },
+    {
+      "view": 59,
+      "retained": 98367,
+      "known": 51548
+    },
+    {
+      "view": 60,
+      "retained": 71422,
+      "known": 44881
+    },
+    {
+      "view": 61,
+      "retained": 62337,
+      "known": 45240
+    },
+    {
+      "view": 62,
+      "retained": 73681,
+      "known": 45205
+    },
+    {
+      "view": 63,
+      "retained": 72113,
+      "known": 45243
+    },
+    {
+      "view": 64,
+      "retained": 95412,
+      "known": 59028
+    },
+    {
+      "view": 65,
+      "retained": 86516,
+      "known": 59296
+    },
+    {
+      "view": 66,
+      "retained": 114544,
+      "known": 60623
+    },
+    {
+      "view": 67,
+      "retained": 106692,
+      "known": 60682
+    },
+    {
+      "view": 68,
+      "retained": 61374,
+      "known": 35405
+    },
+    {
+      "view": 69,
+      "retained": 59255,
+      "known": 35189
+    },
+    {
+      "view": 70,
+      "retained": 55051,
+      "known": 32370
+    },
+    {
+      "view": 71,
+      "retained": 54253,
+      "known": 32371
+    },
+    {
+      "view": 72,
+      "retained": 46991,
+      "known": 29995
+    },
+    {
+      "view": 73,
+      "retained": 45191,
+      "known": 29976
+    },
+    {
+      "view": 74,
+      "retained": 72490,
+      "known": 51567
+    },
+    {
+      "view": 75,
+      "retained": 68915,
+      "known": 51185
+    },
+    {
+      "view": 76,
+      "retained": 117260,
+      "known": 81194
+    },
+    {
+      "view": 77,
+      "retained": 119794,
+      "known": 81129
+    },
+    {
+      "view": 78,
+      "retained": 142748,
+      "known": 85344
+    },
+    {
+      "view": 79,
+      "retained": 136905,
+      "known": 85647
+    },
+    {
+      "view": 80,
+      "retained": 97024,
+      "known": 62904
+    },
+    {
+      "view": 81,
+      "retained": 87827,
+      "known": 63025
+    },
+    {
+      "view": 82,
+      "retained": 114028,
+      "known": 79307
+    },
+    {
+      "view": 83,
+      "retained": 114568,
+      "known": 79479
+    },
+    {
+      "view": 84,
+      "retained": 157251,
+      "known": 100484
+    },
+    {
+      "view": 85,
+      "retained": 156353,
+      "known": 100710
+    },
+    {
+      "view": 86,
+      "retained": 140104,
+      "known": 49430
+    },
+    {
+      "view": 87,
+      "retained": 106769,
+      "known": 49324
+    }
+  ]
+}

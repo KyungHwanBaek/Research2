@@ -1,0 +1,12 @@
+{
+  "previous_RGB_mesh": "기존 RGB 복원",
+  "raft_factory": "RAFT 원래 calibration",
+  "raft_rgb_calibrated": "RAFT RGB로 조정한 calibration",
+  "map_intrinsics": "MapAnything 내부 보정값 입력",
+  "map_intrinsics_pose": "MapAnything 촬영 위치도 입력",
+  "map_intrinsics_stereo_scale": "MapAnything 간격으로 크기 보정",
+  "map_intrinsics_pose_stereo_scale": "MapAnything 위치 입력 후 크기 보정",
+  "map_rgb_anchors": "MapAnything RGB 점으로 깊이 보정",
+  "raft_factory_factory_control": "RAFT 제공 calibration 일치 대조",
+  "map_intrinsics_pose_factory_control": "MapAnything 제공 calibration 일치 대조"
+}

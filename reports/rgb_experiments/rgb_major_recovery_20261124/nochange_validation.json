@@ -1,0 +1,12 @@
+[
+  {
+    "case": "plane_strict",
+    "same_vertices": true,
+    "same_triangles": true
+  },
+  {
+    "case": "plane_relaxed",
+    "same_vertices": true,
+    "same_triangles": true
+  }
+]

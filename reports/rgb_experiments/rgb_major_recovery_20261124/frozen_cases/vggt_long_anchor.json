@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-24T07:35:38Z",
+  "mesh": "project:/experiments/rgb_major_recovery_20261124/models/vggt_long_anchor/surface.ply",
+  "sha256": "7b94971554964063cc1e10d3c3ff7c6616a63812fe9eb6aeef76072764b063c9",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "camera_sha256": "f6a995c3428c3072f5f117816f75c7666f490a531ffea0ec5509f43fe203657f",
+  "method": "vggt_long_anchor"
+}

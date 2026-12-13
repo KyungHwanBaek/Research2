@@ -1,0 +1,38 @@
+{
+  "cameras": {
+    "stereo_baseline_percentiles_m": [
+      0.11107548463757815,
+      0.12265389701773094,
+      0.1321332142413101,
+      0.1406952049608776,
+      0.1545906954413822
+    ],
+    "median_stereo_rotation_deviation_deg": 0.13323224670652534,
+    "RGB_left_trajectory_length_m": 162.4952348675981,
+    "max_camera_displacement_m": 149.3316750892823
+  },
+  "cameras_learned": {
+    "stereo_baseline_percentiles_m": [
+      0.01082175986154612,
+      0.0506698319550782,
+      0.13213321424130742,
+      0.2657273832343914,
+      0.3131336120371338
+    ],
+    "median_stereo_rotation_deviation_deg": 3.6118053487255155,
+    "RGB_left_trajectory_length_m": 1.8172447126393172,
+    "max_camera_displacement_m": 0.5193497223679984
+  },
+  "cameras_learned_rig": {
+    "stereo_baseline_percentiles_m": [
+      0.13213321424129115,
+      0.13213321424130228,
+      0.13213321424130636,
+      0.1321332142413092,
+      0.13213321424131644
+    ],
+    "median_stereo_rotation_deviation_deg": 2.1061965475170765e-15,
+    "RGB_left_trajectory_length_m": 299.4627599739321,
+    "max_camera_displacement_m": 231.57684860174217
+  }
+}

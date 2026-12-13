@@ -1,0 +1,128 @@
+{
+  "frame": 42,
+  "returns": 3219,
+  "depth": {
+    "raft_factory": {
+      "returns": 3219,
+      "clipped_MAE_cm": 67.89386702646573,
+      "hit_coverage_percent": 88.69214041627835,
+      "within_10cm_percent": 1.8949984467225849,
+      "within_20cm_percent": 16.123019571295433,
+      "hit_only_median_cm": 70.89882329301452
+    },
+    "raft_rgb_calibrated": {
+      "returns": 3219,
+      "clipped_MAE_cm": 71.4925651417643,
+      "hit_coverage_percent": 61.136999068033546,
+      "within_10cm_percent": 6.244175209692451,
+      "within_20cm_percent": 14.041627834731282,
+      "hit_only_median_cm": 53.63549215416208
+    },
+    "map_intrinsics": {
+      "returns": 3219,
+      "clipped_MAE_cm": 99.38854886697048,
+      "hit_coverage_percent": 77.13575644610128,
+      "within_10cm_percent": 0.21745883814849334,
+      "within_20cm_percent": 0.31065548306927615,
+      "hit_only_median_cm": 363.7822111888779
+    },
+    "map_intrinsics_pose": {
+      "returns": 3219,
+      "clipped_MAE_cm": 86.6327925401621,
+      "hit_coverage_percent": 77.69493631562597,
+      "within_10cm_percent": 0.6213109661385523,
+      "within_20cm_percent": 1.6154085119602362,
+      "hit_only_median_cm": 136.30592832513582
+    },
+    "map_intrinsics_stereo_scale": {
+      "returns": 3219,
+      "clipped_MAE_cm": 97.46275027260786,
+      "hit_coverage_percent": 77.13575644610128,
+      "within_10cm_percent": 0.062131096613855234,
+      "within_20cm_percent": 0.12426219322771047,
+      "hit_only_median_cm": 193.4927694872602
+    },
+    "map_intrinsics_pose_stereo_scale": {
+      "returns": 3219,
+      "clipped_MAE_cm": 99.19659507462447,
+      "hit_coverage_percent": 77.69493631562597,
+      "within_10cm_percent": 0.09319664492078285,
+      "within_20cm_percent": 0.09319664492078285,
+      "hit_only_median_cm": 241.7098869436301
+    },
+    "map_rgb_anchors": {
+      "returns": 3219,
+      "clipped_MAE_cm": 58.168157491188765,
+      "hit_coverage_percent": 77.69493631562597,
+      "within_10cm_percent": 14.07269338303821,
+      "within_20cm_percent": 30.568499534016773,
+      "hit_only_median_cm": 29.014241142588304
+    }
+  },
+  "mesh": {
+    "raft_factory": {
+      "returns": 3219,
+      "clipped_MAE_cm": 98.7153244199294,
+      "hit_coverage_percent": 60.79527803665735,
+      "within_10cm_percent": 0.21745883814849334,
+      "within_20cm_percent": 0.3417210313762038,
+      "hit_only_median_cm": 434.7061343470873
+    },
+    "raft_rgb_calibrated": {
+      "returns": 3219,
+      "clipped_MAE_cm": 99.18650967594343,
+      "hit_coverage_percent": 56.352904628766694,
+      "within_10cm_percent": 0.062131096613855234,
+      "within_20cm_percent": 0.1863932898415657,
+      "hit_only_median_cm": 958.6394270746814
+    },
+    "map_intrinsics": {
+      "returns": 3219,
+      "clipped_MAE_cm": 99.53461939148718,
+      "hit_coverage_percent": 76.23485554520038,
+      "within_10cm_percent": 0.062131096613855234,
+      "within_20cm_percent": 0.27958993476234856,
+      "hit_only_median_cm": 734.9588048403238
+    },
+    "map_intrinsics_pose": {
+      "returns": 3219,
+      "clipped_MAE_cm": 90.82667401315328,
+      "hit_coverage_percent": 73.96707051879466,
+      "within_10cm_percent": 0.031065548306927617,
+      "within_20cm_percent": 0.24852438645542094,
+      "hit_only_median_cm": 176.929681592544
+    },
+    "map_intrinsics_stereo_scale": {
+      "returns": 3219,
+      "clipped_MAE_cm": 97.58252524293405,
+      "hit_coverage_percent": 65.33084808946877,
+      "within_10cm_percent": 0.1863932898415657,
+      "within_20cm_percent": 0.9319664492078285,
+      "hit_only_median_cm": 707.6218743389593
+    },
+    "map_intrinsics_pose_stereo_scale": {
+      "returns": 3219,
+      "clipped_MAE_cm": 98.60459725512911,
+      "hit_coverage_percent": 76.48337993165579,
+      "within_10cm_percent": 0.15532774153463808,
+      "within_20cm_percent": 0.21745883814849334,
+      "hit_only_median_cm": 652.8182967789346
+    },
+    "map_rgb_anchors": {
+      "returns": 3219,
+      "clipped_MAE_cm": 74.21642128244872,
+      "hit_coverage_percent": 70.27027027027027,
+      "within_10cm_percent": 7.238272755514134,
+      "within_20cm_percent": 16.27834731283007,
+      "hit_only_median_cm": 80.53925085341524
+    },
+    "previous_RGB_mesh": {
+      "returns": 3219,
+      "clipped_MAE_cm": 49.84031393501739,
+      "hit_coverage_percent": 97.6390183286735,
+      "within_10cm_percent": 21.435228331780056,
+      "within_20cm_percent": 33.11587449518484,
+      "hit_only_median_cm": 47.952004983244834
+    }
+  }
+}

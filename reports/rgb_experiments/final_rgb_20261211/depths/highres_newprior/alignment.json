@@ -1,0 +1,366 @@
+{
+  "method": "high-resolution RGB measurements retained exactly; new sparse-conditioned GP prior only where measured mask is false",
+  "measured_source": "experiments/rgb_surface_recovery_20261204/depths/precise384",
+  "prior_source": "project:/experiments/rgb_conditioned_completion_20261207/depths/map_sparse_gp",
+  "voxel_m": 0.06,
+  "truncation_m": 1.0,
+  "views": 88,
+  "edge_preservation_strength": 0.5,
+  "selection": "Configuration fixed before this supplementary batch evaluation. Earlier same-scene development scores are known.",
+  "LiDAR_fitting": false,
+  "PatchMatch_used": false,
+  "rows": [
+    {
+      "view": "000",
+      "measured_pixels": 26611
+    },
+    {
+      "view": "001",
+      "measured_pixels": 26605
+    },
+    {
+      "view": "002",
+      "measured_pixels": 44650
+    },
+    {
+      "view": "003",
+      "measured_pixels": 44681
+    },
+    {
+      "view": "004",
+      "measured_pixels": 56624
+    },
+    {
+      "view": "005",
+      "measured_pixels": 56549
+    },
+    {
+      "view": "006",
+      "measured_pixels": 39559
+    },
+    {
+      "view": "007",
+      "measured_pixels": 39493
+    },
+    {
+      "view": "008",
+      "measured_pixels": 24628
+    },
+    {
+      "view": "009",
+      "measured_pixels": 24713
+    },
+    {
+      "view": "010",
+      "measured_pixels": 29360
+    },
+    {
+      "view": "011",
+      "measured_pixels": 29189
+    },
+    {
+      "view": "012",
+      "measured_pixels": 16587
+    },
+    {
+      "view": "013",
+      "measured_pixels": 16582
+    },
+    {
+      "view": "014",
+      "measured_pixels": 28981
+    },
+    {
+      "view": "015",
+      "measured_pixels": 28985
+    },
+    {
+      "view": "016",
+      "measured_pixels": 7161
+    },
+    {
+      "view": "017",
+      "measured_pixels": 7028
+    },
+    {
+      "view": "018",
+      "measured_pixels": 20356
+    },
+    {
+      "view": "019",
+      "measured_pixels": 20722
+    },
+    {
+      "view": "020",
+      "measured_pixels": 59358
+    },
+    {
+      "view": "021",
+      "measured_pixels": 59096
+    },
+    {
+      "view": "022",
+      "measured_pixels": 71051
+    },
+    {
+      "view": "023",
+      "measured_pixels": 70715
+    },
+    {
+      "view": "024",
+      "measured_pixels": 69686
+    },
+    {
+      "view": "025",
+      "measured_pixels": 69195
+    },
+    {
+      "view": "026",
+      "measured_pixels": 77590
+    },
+    {
+      "view": "027",
+      "measured_pixels": 77348
+    },
+    {
+      "view": "028",
+      "measured_pixels": 75967
+    },
+    {
+      "view": "029",
+      "measured_pixels": 75868
+    },
+    {
+      "view": "030",
+      "measured_pixels": 72947
+    },
+    {
+      "view": "031",
+      "measured_pixels": 72921
+    },
+    {
+      "view": "032",
+      "measured_pixels": 37249
+    },
+    {
+      "view": "033",
+      "measured_pixels": 37466
+    },
+    {
+      "view": "034",
+      "measured_pixels": 1459
+    },
+    {
+      "view": "035",
+      "measured_pixels": 1495
+    },
+    {
+      "view": "036",
+      "measured_pixels": 6047
+    },
+    {
+      "view": "037",
+      "measured_pixels": 6047
+    },
+    {
+      "view": "038",
+      "measured_pixels": 16620
+    },
+    {
+      "view": "039",
+      "measured_pixels": 16614
+    },
+    {
+      "view": "040",
+      "measured_pixels": 64809
+    },
+    {
+      "view": "041",
+      "measured_pixels": 64705
+    },
+    {
+      "view": "042",
+      "measured_pixels": 23124
+    },
+    {
+      "view": "043",
+      "measured_pixels": 23100
+    },
+    {
+      "view": "044",
+      "measured_pixels": 67408
+    },
+    {
+      "view": "045",
+      "measured_pixels": 67236
+    },
+    {
+      "view": "046",
+      "measured_pixels": 75825
+    },
+    {
+      "view": "047",
+      "measured_pixels": 76101
+    },
+    {
+      "view": "048",
+      "measured_pixels": 78547
+    },
+    {
+      "view": "049",
+      "measured_pixels": 78389
+    },
+    {
+      "view": "050",
+      "measured_pixels": 63591
+    },
+    {
+      "view": "051",
+      "measured_pixels": 63110
+    },
+    {
+      "view": "052",
+      "measured_pixels": 50618
+    },
+    {
+      "view": "053",
+      "measured_pixels": 50139
+    },
+    {
+      "view": "054",
+      "measured_pixels": 43390
+    },
+    {
+      "view": "055",
+      "measured_pixels": 42353
+    },
+    {
+      "view": "056",
+      "measured_pixels": 48422
+    },
+    {
+      "view": "057",
+      "measured_pixels": 45786
+    },
+    {
+      "view": "058",
+      "measured_pixels": 60925
+    },
+    {
+      "view": "059",
+      "measured_pixels": 61168
+    },
+    {
+      "view": "060",
+      "measured_pixels": 46510
+    },
+    {
+      "view": "061",
+      "measured_pixels": 46824
+    },
+    {
+      "view": "062",
+      "measured_pixels": 43721
+    },
+    {
+      "view": "063",
+      "measured_pixels": 43817
+    },
+    {
+      "view": "064",
+      "measured_pixels": 59173
+    },
+    {
+      "view": "065",
+      "measured_pixels": 59547
+    },
+    {
+      "view": "066",
+      "measured_pixels": 62733
+    },
+    {
+      "view": "067",
+      "measured_pixels": 62940
+    },
+    {
+      "view": "068",
+      "measured_pixels": 40470
+    },
+    {
+      "view": "069",
+      "measured_pixels": 39749
+    },
+    {
+      "view": "070",
+      "measured_pixels": 33977
+    },
+    {
+      "view": "071",
+      "measured_pixels": 33641
+    },
+    {
+      "view": "072",
+      "measured_pixels": 29952
+    },
+    {
+      "view": "073",
+      "measured_pixels": 30062
+    },
+    {
+      "view": "074",
+      "measured_pixels": 50587
+    },
+    {
+      "view": "075",
+      "measured_pixels": 50681
+    },
+    {
+      "view": "076",
+      "measured_pixels": 82382
+    },
+    {
+      "view": "077",
+      "measured_pixels": 82153
+    },
+    {
+      "view": "078",
+      "measured_pixels": 87193
+    },
+    {
+      "view": "079",
+      "measured_pixels": 87560
+    },
+    {
+      "view": "080",
+      "measured_pixels": 60851
+    },
+    {
+      "view": "081",
+      "measured_pixels": 60955
+    },
+    {
+      "view": "082",
+      "measured_pixels": 67446
+    },
+    {
+      "view": "083",
+      "measured_pixels": 67564
+    },
+    {
+      "view": "084",
+      "measured_pixels": 87691
+    },
+    {
+      "view": "085",
+      "measured_pixels": 88046
+    },
+    {
+      "view": "086",
+      "measured_pixels": 56879
+    },
+    {
+      "view": "087",
+      "measured_pixels": 56833
+    }
+  ]
+}

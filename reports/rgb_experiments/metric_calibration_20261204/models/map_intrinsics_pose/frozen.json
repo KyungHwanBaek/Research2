@@ -1,0 +1,6 @@
+{
+  "method": "map_intrinsics_pose",
+  "sha256": "0aa59ae8fda27c4e908de791fa7aec35916d6762c62d1f1aa001b398fa55466a",
+  "triangles": 5254989,
+  "LiDAR_used": false
+}

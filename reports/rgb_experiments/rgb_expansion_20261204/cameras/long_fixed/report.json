@@ -1,0 +1,41 @@
+{
+  "mode": "long_fixed",
+  "RGB_only": true,
+  "PatchMatch_used": false,
+  "selected_training_points": 14550,
+  "remaining_training_points": 14550,
+  "heldout_tracks": 11,
+  "minimum_training_observations_per_view": 42,
+  "parallax_deg_median": 5.54501127588963,
+  "first_camera_fixed": "left/000000.png",
+  "baseline_median_m": 0.13213321424130745,
+  "focal_left": 1730.074788615099,
+  "focal_right": 1727.9458906494656,
+  "camera_center_change_median_m": 3.563802425797048,
+  "camera_center_change_max_m": 6.782865212473615,
+  "RGB_heldout_before": {
+    "tracks": 9,
+    "median_px": 3.3537239442973936,
+    "p90_px": 6.212679408569671,
+    "mean_clipped20_px": 4.015804186697864,
+    "fraction_below2px": 0.1111111111111111
+  },
+  "RGB_heldout_after": {
+    "tracks": 9,
+    "median_px": 3.9299134293175735,
+    "p90_px": 5.333177452456883,
+    "mean_clipped20_px": 3.8358911347375533,
+    "fraction_below2px": 0.1111111111111111
+  },
+  "iterations": [
+    {
+      "loss": "LossFunctionType.HUBER",
+      "removed": 0
+    },
+    {
+      "loss": "LossFunctionType.CAUCHY",
+      "removed": 0
+    }
+  ],
+  "seconds": 6.211381196975708
+}

@@ -1,0 +1,10 @@
+{
+  "method": "selector_hybrid",
+  "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "removed_baseline_triangles": 109945,
+  "added_new_triangles": 50698,
+  "triangles": 13193423,
+  "selection": "Only RGB-SfM-validated replacement regions, >=3 camera timestamps; raw selected pixels alone are not proof of ground-truth correctness."
+}

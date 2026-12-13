@@ -1,0 +1,147 @@
+[
+  [
+    "C01",
+    "dense960",
+    "Dense BA와 원본 RGB 960"
+  ],
+  [
+    "C02",
+    "dense_native",
+    "Dense BA와 고해상도 RGB 1440"
+  ],
+  [
+    "C03",
+    "original_native",
+    "기존 SfM과 고해상도 RGB 1440"
+  ],
+  [
+    "C04",
+    "recovered90",
+    "미등록 사진 복구와 RGB 90장"
+  ],
+  [
+    "C05",
+    "track_fixed",
+    "4장 이상 track과 고정 stereo BA"
+  ],
+  [
+    "C06",
+    "track_shared",
+    "4장 이상 track과 shared stereo BA"
+  ],
+  [
+    "C07",
+    "plane_strict",
+    "고정 평면과 엄격한 사진 검사"
+  ],
+  [
+    "C08",
+    "plane_relaxed",
+    "고정 평면과 완화한 사진 검사"
+  ],
+  [
+    "C09",
+    "sweep_strict",
+    "평면 높이 검색과 엄격한 사진 검사"
+  ],
+  [
+    "C10",
+    "sweep_relaxed",
+    "평면 높이 검색과 완화한 사진 검사"
+  ],
+  [
+    "C11",
+    "dense960_joint",
+    "960 MVS와 learned RGB 점 통합"
+  ],
+  [
+    "C12",
+    "dense960_graft",
+    "960 MVS의 근거가 있는 면 추가"
+  ],
+  [
+    "C13",
+    "dense_native_joint",
+    "1440 MVS와 learned RGB 점 통합"
+  ],
+  [
+    "C14",
+    "dense_native_graft",
+    "1440 MVS의 근거가 있는 면 추가"
+  ],
+  [
+    "C15",
+    "vggt_scaled",
+    "VGGT 336과 RGB camera scale"
+  ],
+  [
+    "C16",
+    "vggt_anchor",
+    "VGGT 336과 RGB SfM anchor"
+  ],
+  [
+    "C17",
+    "vggt_high_scaled",
+    "VGGT 518과 RGB camera scale"
+  ],
+  [
+    "C18",
+    "vggt_high_anchor",
+    "VGGT 518과 RGB SfM anchor"
+  ],
+  [
+    "C19",
+    "vggt_long_scaled",
+    "VGGT 16장 window와 RGB scale"
+  ],
+  [
+    "C20",
+    "vggt_long_anchor",
+    "VGGT 16장 window와 RGB anchor"
+  ],
+  [
+    "C21",
+    "vggt_high_anchor_graft",
+    "VGGT 518의 근거 있는 면 추가"
+  ],
+  [
+    "C22",
+    "vggt_long_anchor_graft",
+    "VGGT 긴 window의 근거 있는 면 추가"
+  ],
+  [
+    "C23",
+    "factory960",
+    "Factory RGB calibration과 MVS"
+  ],
+  [
+    "C24",
+    "factory_rgb_graphcut",
+    "Factory RGB calibration과 multi ray"
+  ],
+  [
+    "C25",
+    "vggt_predcamera",
+    "VGGT 자체 camera와 깊이 유지"
+  ],
+  [
+    "C26",
+    "isotropic_rgb_graphcut",
+    "동일한 fx fy 제약과 multi ray"
+  ],
+  [
+    "C27",
+    "wide_sgm_s1",
+    "긴 baseline SGM과 support1"
+  ],
+  [
+    "C28",
+    "wide_sgm_s2",
+    "긴 baseline SGM과 support2"
+  ],
+  [
+    "C29",
+    "wide_sgm_s1_graft",
+    "긴 baseline SGM의 면 보완"
+  ]
+]

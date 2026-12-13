@@ -1,0 +1,27 @@
+{
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "inference_environment": ".venv-gs-refine (PyTorch 2.14.1, MPS)",
+  "geometry_environment": ".venv-mesh312",
+  "weights": [
+    {
+      "file": "project:/third_party/raft_stereo/raftstereo-middlebury.pth",
+      "bytes": 44617876,
+      "sha256": "d22e84c0e431bf31d7cc66902c40601859eb40b35ef7f4399ea81276c2915819"
+    },
+    {
+      "file": "project:/experiments/student_hall_rgb_20261124/map_research_weights/model.safetensors",
+      "bytes": 4914062480,
+      "sha256": "981f060c64664dff3272b5f5a823d350abe71a2f144444db4cfc325f3ed5a3a0"
+    },
+    {
+      "file": "project:/experiments/student_hall_rgb_20261124/map_research_weights/config.json",
+      "bytes": 5776,
+      "sha256": "65701d09d99ed37a21d295f0d138978b3d584ab3bccdbcb4a2853da212b676c5"
+    },
+    {
+      "file": "project:/experiments/student_hall_rgb_20261124/rgb_stereo_calibration.npz",
+      "bytes": 586,
+      "sha256": "48f9eaca5621cbe3504ab25f649e2f74b9cf51121ff4179810861a25080960f8"
+    }
+  ]
+}

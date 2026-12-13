@@ -1,0 +1,53 @@
+{
+  "date_KST": "2026-12-13",
+  "purpose": "Portability/runtime check, not new-scene quality evaluation",
+  "passed": {
+    "numerical_checks": [
+      "Known Sim3 recovery",
+      "Reject zero-translation scale fit",
+      "Nearest-depth z-buffer",
+      "Optical-axis z convention",
+      "Pixel-center resize K",
+      "Synthetic held-out-anchor bias correction"
+    ],
+    "RGB_COLMAP_import": {
+      "images": 88,
+      "sparse_points": 63426,
+      "pycolmap": "4.2.1"
+    },
+    "RGB_correction": {
+      "views": 88,
+      "source": "Previously saved RGB-only MapAnything predictions; no fresh network inference in this check"
+    },
+    "weighted_TSDF": {
+      "views": 88,
+      "open3d": "0.19.0",
+      "voxel_scene_units": 0.18,
+      "truncation_scene_units": 0.8,
+      "triangles": 857057,
+      "geometry_quality_measured": false
+    },
+    "2DGS_export": {
+      "images": 88,
+      "sparse_points": 63426,
+      "mesh_seed_points": 20000,
+      "max_pose_roundtrip_difference": 2.1316282072803006e-14
+    },
+    "optional_RGB_edge_preservation": {
+      "supported_vertices_changed": 82461,
+      "quality_measured": false
+    }
+  },
+  "not_run": [
+    "New-scene reconstruction (no new scene provided)",
+    "Fresh inference through the new MapAnything adapter (local environment lacks torchvision/hydra/uniception; install upstream dependencies first)",
+    "Raw-photo SfM through the new wrapper",
+    "2DGS training on teammate GPU"
+  ],
+  "compatibility": {
+    "verified_TSDF": "Open3D 0.19.0",
+    "observed_issue": "The local Open3D 0.20.0/Python3.13 build returned no mesh for the same valid data; using the verified 0.19.0 build produced a mesh. run.py requires 0.19.x."
+  },
+  "LiDAR_read_in_this_validation": false,
+  "student_hall_score_does_not_transfer_to_new_scenes": true
+}

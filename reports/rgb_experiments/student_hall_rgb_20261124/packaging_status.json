@@ -1,0 +1,82 @@
+[
+  {
+    "stage": "complement_detail",
+    "exit_code": 0,
+    "seconds": 126.77606201171875
+  },
+  {
+    "stage": "preview_da3",
+    "exit_code": 0,
+    "seconds": 13.55151081085205
+  },
+  {
+    "stage": "preview_da3_detail",
+    "exit_code": 0,
+    "seconds": 29.25248694419861
+  },
+  {
+    "stage": "preview_da3_photo_refine",
+    "exit_code": 0,
+    "seconds": 4.473609924316406
+  },
+  {
+    "stage": "preview_da3_rig",
+    "exit_code": 0,
+    "seconds": 15.73468804359436
+  },
+  {
+    "stage": "preview_map",
+    "exit_code": 0,
+    "seconds": 16.399980068206787
+  },
+  {
+    "stage": "preview_map_knownK",
+    "exit_code": 0,
+    "seconds": 10.535283088684082
+  },
+  {
+    "stage": "preview_map_research",
+    "exit_code": 0,
+    "seconds": 12.218713760375977
+  },
+  {
+    "stage": "preview_map_research_knownK",
+    "exit_code": 0,
+    "seconds": 15.34986686706543
+  },
+  {
+    "stage": "preview_mvs_tsdf",
+    "exit_code": 0,
+    "seconds": 21.962498903274536
+  },
+  {
+    "stage": "preview_raft",
+    "exit_code": 0,
+    "seconds": 3.6889119148254395
+  },
+  {
+    "stage": "preview_raft_calibrated",
+    "exit_code": 0,
+    "seconds": 2.3543620109558105
+  },
+  {
+    "stage": "preview_rgb_complement",
+    "exit_code": 0,
+    "seconds": 13.10381007194519
+  },
+  {
+    "stage": "preview_rgb_complement_detail",
+    "exit_code": 0,
+    "seconds": 26.290271997451782
+  },
+  {
+    "stage": "preview_mvs_contrast",
+    "exit_code": 0,
+    "seconds": 15.211498975753784
+  },
+  {
+    "stage": "freeze",
+    "exit_code": 1,
+    "seconds": 0.028397083282470703
+  }
+]

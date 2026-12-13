@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-24T07:45:30Z",
+  "hypothesis": "Learned correspondences at512px may limit depth precision. Temporal SGBM at960px provides subpixel disparity and longer baselines, potentially restoring texture-poor floors differently from PatchMatch.",
+  "candidates": 170,
+  "images_considered": 88,
+  "relative_poses": "RGB denseBA;knownRGB stereo baseline only. Temporal same-eye neighbors1and2;both eyes considered.",
+  "gates": "Baseline0.3..15m,relative rotation<30deg;valid rectification map,LR disparity1.5px,positive1..60m depth inboth cameras,>=1deg triangulation angle.",
+  "SGM": "CLAHE gray,block5,256or512disparities,uniqueness8,speckle80;originalK zero distortion after known undistortion.",
+  "fusion": "Per-view384 depth zbuffer and median acrosspairs;support1and2 graphcut6cm,RGB refinement.",
+  "LiDAR_used": false
+}

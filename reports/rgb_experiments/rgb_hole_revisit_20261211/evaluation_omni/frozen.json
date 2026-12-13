@@ -1,0 +1,34 @@
+{
+  "baseline": "project:/experiments/rgb_surface_recovery_20261204/models/precise_full_edge_50/surface.ply",
+  "baseline_sha256": "89e44b1712189c003d7e430542911278b84b26086f0effe2451b67f67eeb0e19",
+  "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31",
+  "records": [
+    {
+      "case": "harmonic",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/harmonic/patch.ply",
+      "sha256": "578ab84a0c611e860804ba5ac8637eb70fcfc6d5afec2dd0a3cdeefbaa5a16f9"
+    },
+    {
+      "case": "biharmonic",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/biharmonic/patch.ply",
+      "sha256": "66461f4eb5847508bf1c2066ead3b07f8cad29f6a1cfdf95565d86023f22f0bc"
+    },
+    {
+      "case": "screened",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/screened/patch.ply",
+      "sha256": "ce50390d75d8d000b47caddae185f9928b63202046be714f70c01bac3b677921"
+    },
+    {
+      "case": "rgb_guarded",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/rgb_guarded/patch.ply",
+      "sha256": "27ce2cf3a2f423db9d113a0722cc5f9a936e38fa89ce1fef551cb98cc50347eb"
+    },
+    {
+      "case": "rgb_preserved",
+      "patch": "project:/experiments/rgb_hole_revisit_20261211/models/rgb_preserved/patch.ply",
+      "sha256": "f146ec57546c654ddd3e6e0a653d3b49abf5721b4fa83d77b7bf64afdd7accc4"
+    }
+  ],
+  "reference_sha256": "e81195e9c962507e0d1c8660ffa91c3f1bb924255b3cea0d1b43307d281f8d0f",
+  "note": "Additional diagnostic after the first FoV development scores were known. Shapes unchanged; no sensor-based surface tuning. ROI is still the original RGB-derived void mask."
+}

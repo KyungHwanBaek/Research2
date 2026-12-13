@@ -1,0 +1,6 @@
+{
+  "method": "baseline",
+  "camera": "project:/experiments/rgb_research_20261124/dense_bundle/cameras.npz",
+  "reused_RGB_only_model": "project:/experiments/rgb_followup_20261124/models/support1/surface.ply",
+  "LiDAR_used": false
+}

@@ -1,0 +1,114 @@
+{
+  "model": "facebook/map-anything-apache",
+  "input_views": 88,
+  "batches": [
+    {
+      "batch": 0,
+      "seconds": 13.288366079330444,
+      "raw_camera_gauge_offset_m": 70.99654938215696
+    },
+    {
+      "batch": 1,
+      "seconds": 10.874706029891968,
+      "raw_camera_gauge_offset_m": 69.01849959301566
+    },
+    {
+      "batch": 2,
+      "seconds": 11.034955978393555,
+      "raw_camera_gauge_offset_m": 60.868573832406895
+    },
+    {
+      "batch": 3,
+      "seconds": 11.04393219947815,
+      "raw_camera_gauge_offset_m": 55.969896367435354
+    },
+    {
+      "batch": 4,
+      "seconds": 11.142481327056885,
+      "raw_camera_gauge_offset_m": 48.21210358843099
+    },
+    {
+      "batch": 5,
+      "seconds": 11.207561016082764,
+      "raw_camera_gauge_offset_m": 40.8336743487244
+    },
+    {
+      "batch": 6,
+      "seconds": 11.319601058959961,
+      "raw_camera_gauge_offset_m": 37.16386704225364
+    },
+    {
+      "batch": 7,
+      "seconds": 11.247468948364258,
+      "raw_camera_gauge_offset_m": 31.28764153733164
+    },
+    {
+      "batch": 8,
+      "seconds": 11.345818042755127,
+      "raw_camera_gauge_offset_m": 24.32491419423292
+    },
+    {
+      "batch": 9,
+      "seconds": 11.39333200454712,
+      "raw_camera_gauge_offset_m": 12.289398329880399
+    },
+    {
+      "batch": 10,
+      "seconds": 11.336861848831177,
+      "raw_camera_gauge_offset_m": 5.564816655285242
+    },
+    {
+      "batch": 11,
+      "seconds": 11.319194078445435,
+      "raw_camera_gauge_offset_m": 5.549704139348202
+    },
+    {
+      "batch": 12,
+      "seconds": 11.042009115219116,
+      "raw_camera_gauge_offset_m": 12.46424154270191
+    },
+    {
+      "batch": 13,
+      "seconds": 11.12099814414978,
+      "raw_camera_gauge_offset_m": 19.384637818453562
+    },
+    {
+      "batch": 14,
+      "seconds": 11.173686027526855,
+      "raw_camera_gauge_offset_m": 23.98923615452556
+    },
+    {
+      "batch": 15,
+      "seconds": 11.140979051589966,
+      "raw_camera_gauge_offset_m": 29.4214425685216
+    },
+    {
+      "batch": 16,
+      "seconds": 11.20651125907898,
+      "raw_camera_gauge_offset_m": 35.25155464959508
+    },
+    {
+      "batch": 17,
+      "seconds": 11.423444986343384,
+      "raw_camera_gauge_offset_m": 42.39420212719404
+    },
+    {
+      "batch": 18,
+      "seconds": 11.51813817024231,
+      "raw_camera_gauge_offset_m": 52.84217537480288
+    },
+    {
+      "batch": 19,
+      "seconds": 11.410774946212769,
+      "raw_camera_gauge_offset_m": 57.89325684444809
+    },
+    {
+      "batch": 20,
+      "seconds": 11.668906927108765,
+      "raw_camera_gauge_offset_m": 69.56426270586928
+    }
+  ],
+  "resolution": 504,
+  "conditioning": "Only RGB-derived poses and camera intrinsics",
+  "pose_offset_interpretation": "Raw camera-center offsets are between different world gauges, not accuracy errors. RGB-only gauge alignment audit is recorded separately."
+}

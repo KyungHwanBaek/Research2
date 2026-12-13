@@ -1,0 +1,18 @@
+{
+  "pair": "036_037",
+  "AB": {
+    "tested": 27753,
+    "accepted": 7630,
+    "updated_pixels512": 3626,
+    "median_move_native_px": 0.42307552695274353,
+    "mean_ncc_gain": 0.044899702072143555
+  },
+  "BA": {
+    "tested": 28081,
+    "accepted": 7681,
+    "updated_pixels512": 3036,
+    "median_move_native_px": 0.4155253767967224,
+    "mean_ncc_gain": 0.04596160352230072
+  },
+  "seconds": 0.4546928405761719
+}

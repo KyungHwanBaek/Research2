@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "method": "foundation_raw_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/foundation_raw_weighted_t80/surface.ply",
+      "mesh_sha256": "596160c66786f27dfc2c217a0115709d5ab9750262c924e3e36debd2dc6b1f6b",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "foundation_guided_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/foundation_guided_weighted_t80/surface.ply",
+      "mesh_sha256": "c93d1334adfd5619a8cb4cf6e25ac7bb6322a0f88043bb83d11ff9f57be4a40b",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    },
+    {
+      "method": "foundation_map_near12_weighted_t80",
+      "mesh": "project:/experiments/rgb_expansion_20261204/models/foundation_map_near12_weighted_t80/surface.ply",
+      "mesh_sha256": "7430890338300da9fdac7c2ffe18743f52af2a934431b97739a7ef38297b800f",
+      "camera": "project:/experiments/rgb_major_recovery_20261124/multitrack/isotropic/cameras.npz",
+      "camera_sha256": "94a166db7ed8cd848cb25bfc3bfc8c8250e1c166a612aaea62d66483100dba31"
+    }
+  ],
+  "frozen_utc": "2026-12-04T06:02:47Z",
+  "LiDAR_fitting": false,
+  "development_scene": true
+}

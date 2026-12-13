@@ -1,0 +1,20 @@
+{
+  "method": "Official RoMa v2 precise800 coarse,1280 refinement, bidirectional. Absolute correspondence vector field downsampled to512 for geometry grid, storedfloat32 instead of oldfloat16.",
+  "LiDAR_used": false,
+  "PatchMatch_used": false,
+  "stereo_matches": "Original44 same-time pairs retained as controls",
+  "rows": [
+    {
+      "pair": "048_052",
+      "seconds": 8.218247890472412,
+      "old_fixed_camera_epipolar_median_px": 0.2807473581236582,
+      "precise_fixed_camera_epipolar_median_px": 0.2675579206645498
+    },
+    {
+      "pair": "064_068",
+      "seconds": 7.216687917709351,
+      "old_fixed_camera_epipolar_median_px": 0.7970295436329126,
+      "precise_fixed_camera_epipolar_median_px": 0.7641438266140713
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "Geometric projection eligibility only, not proof of visibility, texture or stereo matches. All cameras tried; no occlusion test here. These are raw-return observations, not deduplicated physical points.",
+  "regions": {
+    "347": {
+      "raw_return_observations": 15769,
+      "same_time_RGB_FoV": 3,
+      "within_any_RGB_camera_frustum": 15769,
+      "within_at_least_2_frusta": 15769,
+      "median_frustum_count": 10.0
+    },
+    "301": {
+      "raw_return_observations": 24510,
+      "same_time_RGB_FoV": 0,
+      "within_any_RGB_camera_frustum": 24510,
+      "within_at_least_2_frusta": 19676,
+      "median_frustum_count": 2.0
+    },
+    "609": {
+      "raw_return_observations": 15542,
+      "same_time_RGB_FoV": 57,
+      "within_any_RGB_camera_frustum": 15542,
+      "within_at_least_2_frusta": 15542,
+      "median_frustum_count": 10.0
+    },
+    "1081": {
+      "raw_return_observations": 34988,
+      "same_time_RGB_FoV": 775,
+      "within_any_RGB_camera_frustum": 34988,
+      "within_at_least_2_frusta": 34988,
+      "median_frustum_count": 8.0
+    }
+  }
+}

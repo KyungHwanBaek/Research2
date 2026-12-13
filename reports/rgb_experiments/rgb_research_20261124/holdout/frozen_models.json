@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-24T01:07:02Z",
+  "models": [
+    {
+      "method": "mvs_baseline",
+      "mesh": "project:/experiments/rgb_research_20261124/holdout/models/mvs_baseline/surface.ply",
+      "sha256": "e49012c196ec938e299897abe20d79d33db0bc18433195e7cab7defc6f503a1a",
+      "camera": "project:/experiments/rgb_research_20261124/holdout/cameras.npz",
+      "camera_sha256": "0904fafe43a842e93041c530c29d98d8e6fc6b3291d7d62c85996c7d8460b326"
+    },
+    {
+      "method": "roma_multi",
+      "mesh": "project:/experiments/rgb_research_20261124/holdout/models/roma_multi/surface.ply",
+      "sha256": "75355771c0d6511d796cc4e2f440b4ff08d6f8d422dd966a9376c9905bc83516",
+      "camera": "project:/experiments/rgb_research_20261124/holdout/cameras.npz",
+      "camera_sha256": "0904fafe43a842e93041c530c29d98d8e6fc6b3291d7d62c85996c7d8460b326"
+    },
+    {
+      "method": "roma_stereo",
+      "mesh": "project:/experiments/rgb_research_20261124/holdout/models/roma_stereo/surface.ply",
+      "sha256": "20589be514f4cb803ddc7698058ffb0cabfcb79ae83fff72548c27e5270940fb",
+      "camera": "project:/experiments/rgb_research_20261124/holdout/cameras.npz",
+      "camera_sha256": "0904fafe43a842e93041c530c29d98d8e6fc6b3291d7d62c85996c7d8460b326"
+    },
+    {
+      "method": "roma_wide",
+      "mesh": "project:/experiments/rgb_research_20261124/holdout/models/roma_wide/surface.ply",
+      "sha256": "e30570a49dad0a1051071c419636df0d206f851f8468eccf917f6f8d3def45ee",
+      "camera": "project:/experiments/rgb_research_20261124/holdout/cameras.npz",
+      "camera_sha256": "0904fafe43a842e93041c530c29d98d8e6fc6b3291d7d62c85996c7d8460b326"
+    }
+  ],
+  "protocol_sha256": "3e6a14f3002526219dd6b87d905f033929d3dfa443352fa14ecadc13bce7e752"
+}

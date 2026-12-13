@@ -1,0 +1,23 @@
+{
+  "method": "mvs_bilateral",
+  "source": "RGB-only baseline OpenMVS mesh",
+  "parameters": {
+    "iterations": 3,
+    "existing_mesh_edges_only": true,
+    "normal_angle_limit_deg": 30,
+    "spatial_scale_m": 0.08,
+    "neighbor_distance_max_m": 0.2,
+    "max_normal_displacement_per_iteration_m": 0.015,
+    "boundary_vertices_frozen": true
+  },
+  "triangles": 2679009,
+  "vertex_displacement_m_percentiles": [
+    0.0032301770958578814,
+    0.014379310425476568,
+    0.034321353573065684,
+    0.04499998688640396
+  ],
+  "seconds": 5.516535758972168,
+  "hole_faces_added": 0,
+  "LiDAR_used": false
+}

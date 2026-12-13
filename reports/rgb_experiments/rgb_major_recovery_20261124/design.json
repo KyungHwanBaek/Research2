@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-24T06:28:50Z",
+  "objective": "Recalculate depth and surfaces at native RGB resolution to recover large missing regions, beyond adding sparse triangles.",
+  "cases": {
+    "dense960": {
+      "dense": true,
+      "clahe": false,
+      "res": 960,
+      "views": 8,
+      "iters": 4,
+      "geom": 2
+    },
+    "dense_native": {
+      "dense": true,
+      "clahe": true,
+      "res": 1440,
+      "views": 12,
+      "iters": 6,
+      "geom": 3
+    },
+    "original_native": {
+      "dense": false,
+      "clahe": true,
+      "res": 1440,
+      "views": 12,
+      "iters": 6,
+      "geom": 3
+    }
+  },
+  "inputs": "88 RGB photos, known RGB stereo calibration, original RGB SfM and RGB dense BA. No LiDAR point/pose/scale fitting.",
+  "comparison": "Same development scene, previous sensor results already known. Each batch frozen before evaluating; no claim of blind test.",
+  "image_enhancement": "CLAHE only on LAB luminance, clip1.5 tiles8x8. Original RGB retained for later appearance and held-out RGB checks.",
+  "risk": "More depth and larger triangles can fill unsupported surfaces. Ray precision, visibility and evidence proximity must be reported alongside missing coverage."
+}

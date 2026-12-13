@@ -1,0 +1,442 @@
+[
+  {
+    "view": 40,
+    "name": "left/000022.png",
+    "valid": 1377381
+  },
+  {
+    "view": 42,
+    "name": "left/000023.png",
+    "valid": 1378875
+  },
+  {
+    "view": 38,
+    "name": "left/000021.png",
+    "valid": 1427123
+  },
+  {
+    "view": 36,
+    "name": "left/000020.png",
+    "valid": 1407310
+  },
+  {
+    "view": 44,
+    "name": "left/000024.png",
+    "valid": 1335421
+  },
+  {
+    "view": 46,
+    "name": "left/000025.png",
+    "valid": 1345391
+  },
+  {
+    "view": 48,
+    "name": "left/000026.png",
+    "valid": 1356321
+  },
+  {
+    "view": 50,
+    "name": "left/000027.png",
+    "valid": 1318765
+  },
+  {
+    "view": 52,
+    "name": "left/000028.png",
+    "valid": 1259806
+  },
+  {
+    "view": 54,
+    "name": "left/000029.png",
+    "valid": 1247787
+  },
+  {
+    "view": 56,
+    "name": "left/000030.png",
+    "valid": 1198383
+  },
+  {
+    "view": 58,
+    "name": "left/000031.png",
+    "valid": 1257255
+  },
+  {
+    "view": 62,
+    "name": "left/000033.png",
+    "valid": 1168862
+  },
+  {
+    "view": 60,
+    "name": "left/000032.png",
+    "valid": 1183591
+  },
+  {
+    "view": 64,
+    "name": "left/000034.png",
+    "valid": 1234092
+  },
+  {
+    "view": 66,
+    "name": "left/000035.png",
+    "valid": 1268029
+  },
+  {
+    "view": 68,
+    "name": "left/000036.png",
+    "valid": 1124879
+  },
+  {
+    "view": 70,
+    "name": "left/000037.png",
+    "valid": 1168228
+  },
+  {
+    "view": 72,
+    "name": "left/000038.png",
+    "valid": 1167906
+  },
+  {
+    "view": 74,
+    "name": "left/000039.png",
+    "valid": 1147094
+  },
+  {
+    "view": 80,
+    "name": "left/000042.png",
+    "valid": 1121150
+  },
+  {
+    "view": 76,
+    "name": "left/000040.png",
+    "valid": 1243926
+  },
+  {
+    "view": 78,
+    "name": "left/000041.png",
+    "valid": 1193912
+  },
+  {
+    "view": 82,
+    "name": "left/000043.png",
+    "valid": 1106246
+  },
+  {
+    "view": 84,
+    "name": "left/000044.png",
+    "valid": 1021986
+  },
+  {
+    "view": 86,
+    "name": "left/000045.png",
+    "valid": 1040155
+  },
+  {
+    "view": 37,
+    "name": "right/000020.png",
+    "valid": 1378620
+  },
+  {
+    "view": 39,
+    "name": "right/000021.png",
+    "valid": 1400720
+  },
+  {
+    "view": 41,
+    "name": "right/000022.png",
+    "valid": 1352182
+  },
+  {
+    "view": 43,
+    "name": "right/000023.png",
+    "valid": 1348540
+  },
+  {
+    "view": 47,
+    "name": "right/000025.png",
+    "valid": 1311384
+  },
+  {
+    "view": 45,
+    "name": "right/000024.png",
+    "valid": 1311704
+  },
+  {
+    "view": 49,
+    "name": "right/000026.png",
+    "valid": 1318977
+  },
+  {
+    "view": 51,
+    "name": "right/000027.png",
+    "valid": 1281742
+  },
+  {
+    "view": 53,
+    "name": "right/000028.png",
+    "valid": 1219090
+  },
+  {
+    "view": 55,
+    "name": "right/000029.png",
+    "valid": 1204593
+  },
+  {
+    "view": 57,
+    "name": "right/000030.png",
+    "valid": 1162567
+  },
+  {
+    "view": 59,
+    "name": "right/000031.png",
+    "valid": 1213843
+  },
+  {
+    "view": 63,
+    "name": "right/000033.png",
+    "valid": 1124912
+  },
+  {
+    "view": 61,
+    "name": "right/000032.png",
+    "valid": 1135912
+  },
+  {
+    "view": 65,
+    "name": "right/000034.png",
+    "valid": 1198914
+  },
+  {
+    "view": 67,
+    "name": "right/000035.png",
+    "valid": 1243273
+  },
+  {
+    "view": 69,
+    "name": "right/000036.png",
+    "valid": 1091974
+  },
+  {
+    "view": 71,
+    "name": "right/000037.png",
+    "valid": 1116317
+  },
+  {
+    "view": 73,
+    "name": "right/000038.png",
+    "valid": 1140521
+  },
+  {
+    "view": 75,
+    "name": "right/000039.png",
+    "valid": 1104035
+  },
+  {
+    "view": 77,
+    "name": "right/000040.png",
+    "valid": 1224330
+  },
+  {
+    "view": 79,
+    "name": "right/000041.png",
+    "valid": 1172119
+  },
+  {
+    "view": 81,
+    "name": "right/000042.png",
+    "valid": 1083409
+  },
+  {
+    "view": 83,
+    "name": "right/000043.png",
+    "valid": 1065960
+  },
+  {
+    "view": 87,
+    "name": "right/000045.png",
+    "valid": 991125
+  },
+  {
+    "view": 85,
+    "name": "right/000044.png",
+    "valid": 973265
+  },
+  {
+    "view": 0,
+    "name": "left/000000.png",
+    "valid": 1304247
+  },
+  {
+    "view": 2,
+    "name": "left/000001.png",
+    "valid": 1315537
+  },
+  {
+    "view": 4,
+    "name": "left/000002.png",
+    "valid": 1362241
+  },
+  {
+    "view": 6,
+    "name": "left/000003.png",
+    "valid": 1355887
+  },
+  {
+    "view": 14,
+    "name": "left/000007.png",
+    "valid": 1083322
+  },
+  {
+    "view": 12,
+    "name": "left/000006.png",
+    "valid": 1259402
+  },
+  {
+    "view": 8,
+    "name": "left/000004.png",
+    "valid": 1380252
+  },
+  {
+    "view": 10,
+    "name": "left/000005.png",
+    "valid": 1365756
+  },
+  {
+    "view": 16,
+    "name": "left/000008.png",
+    "valid": 1292421
+  },
+  {
+    "view": 20,
+    "name": "left/000010.png",
+    "valid": 1374174
+  },
+  {
+    "view": 18,
+    "name": "left/000009.png",
+    "valid": 1366961
+  },
+  {
+    "view": 22,
+    "name": "left/000011.png",
+    "valid": 1370064
+  },
+  {
+    "view": 24,
+    "name": "left/000012.png",
+    "valid": 1382441
+  },
+  {
+    "view": 30,
+    "name": "left/000015.png",
+    "valid": 1287096
+  },
+  {
+    "view": 28,
+    "name": "left/000014.png",
+    "valid": 1317845
+  },
+  {
+    "view": 26,
+    "name": "left/000013.png",
+    "valid": 1381015
+  },
+  {
+    "view": 32,
+    "name": "left/000016.png",
+    "valid": 1330224
+  },
+  {
+    "view": 34,
+    "name": "left/000017.png",
+    "valid": 1401854
+  },
+  {
+    "view": 1,
+    "name": "right/000000.png",
+    "valid": 1262438
+  },
+  {
+    "view": 3,
+    "name": "right/000001.png",
+    "valid": 1267651
+  },
+  {
+    "view": 5,
+    "name": "right/000002.png",
+    "valid": 1315494
+  },
+  {
+    "view": 7,
+    "name": "right/000003.png",
+    "valid": 1319759
+  },
+  {
+    "view": 9,
+    "name": "right/000004.png",
+    "valid": 1338282
+  },
+  {
+    "view": 11,
+    "name": "right/000005.png",
+    "valid": 1349809
+  },
+  {
+    "view": 15,
+    "name": "right/000007.png",
+    "valid": 1070980
+  },
+  {
+    "view": 13,
+    "name": "right/000006.png",
+    "valid": 1245152
+  },
+  {
+    "view": 17,
+    "name": "right/000008.png",
+    "valid": 1257669
+  },
+  {
+    "view": 19,
+    "name": "right/000009.png",
+    "valid": 1345577
+  },
+  {
+    "view": 21,
+    "name": "right/000010.png",
+    "valid": 1345941
+  },
+  {
+    "view": 23,
+    "name": "right/000011.png",
+    "valid": 1345338
+  },
+  {
+    "view": 25,
+    "name": "right/000012.png",
+    "valid": 1363645
+  },
+  {
+    "view": 27,
+    "name": "right/000013.png",
+    "valid": 1368185
+  },
+  {
+    "view": 31,
+    "name": "right/000015.png",
+    "valid": 1268191
+  },
+  {
+    "view": 29,
+    "name": "right/000014.png",
+    "valid": 1300854
+  },
+  {
+    "view": 33,
+    "name": "right/000016.png",
+    "valid": 1306201
+  },
+  {
+    "view": 35,
+    "name": "right/000017.png",
+    "valid": 1390123
+  }
+]

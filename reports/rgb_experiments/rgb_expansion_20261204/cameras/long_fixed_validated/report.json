@@ -1,0 +1,43 @@
+{
+  "mode": "long_fixed",
+  "RGB_only": true,
+  "PatchMatch_used": false,
+  "selected_training_points": 11681,
+  "remaining_training_points": 11681,
+  "heldout_tracks": 2861,
+  "holdout_rule": "SHA256(pointID) mod5; prior ID-modulus splits were sparse because old BA had already removed those IDs. Initial poses historically estimated on scene, so internal validation only.",
+  "RGB_position_prior_sigma_m": null,
+  "minimum_training_observations_per_view": 38,
+  "parallax_deg_median": 5.500550943060308,
+  "first_camera_fixed": "left/000000.png",
+  "baseline_median_m": 0.1321332142413078,
+  "focal_left": 1730.074788615099,
+  "focal_right": 1727.9458906494656,
+  "camera_center_change_median_m": 3.556507530690991,
+  "camera_center_change_max_m": 6.80553872032103,
+  "RGB_heldout_before": {
+    "tracks": 2854,
+    "median_px": 1.7523639348565379,
+    "p90_px": 4.305391767901226,
+    "mean_clipped20_px": 2.413452978298668,
+    "fraction_below2px": 0.575332866152768
+  },
+  "RGB_heldout_after": {
+    "tracks": 2855,
+    "median_px": 1.7061818813934724,
+    "p90_px": 4.703900313989877,
+    "mean_clipped20_px": 2.4381866979067612,
+    "fraction_below2px": 0.5824868651488616
+  },
+  "iterations": [
+    {
+      "loss": "LossFunctionType.HUBER",
+      "removed": 0
+    },
+    {
+      "loss": "LossFunctionType.CAUCHY",
+      "removed": 0
+    }
+  ],
+  "seconds": 4.8098461627960205
+}
