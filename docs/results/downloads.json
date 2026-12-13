@@ -1,0 +1,35 @@
+{
+  "release_url": "https://github.com/KyungHwanBaek/Research2/releases/tag/rgb-handoff-20261213",
+  "artifact_bundle_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/student_hall_rgb_artifacts_20261213.zip",
+  "results_page": "https://github.com/KyungHwanBaek/Research2/blob/main/docs/results/README.md",
+  "assets": [
+    {
+      "name": "student_hall_final_RGB.glb",
+      "bytes": 279866168,
+      "sha256": "7557b04a96b1ab6f3ae8a0eb521d02a6f18c1e5b3094036314afebd34966cb19",
+      "server_digest": "sha256:7557b04a96b1ab6f3ae8a0eb521d02a6f18c1e5b3094036314afebd34966cb19",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/student_hall_final_RGB.glb",
+      "source_project_path": "experiments/rgb_surface_recovery_20261204/deliverables/RGB_reconstruction_balanced.glb"
+    },
+    {
+      "name": "RGB_reconstruction_result_images.zip",
+      "bytes": 35929721,
+      "sha256": "af4c25aa2c565bd2c70113623c6838e16511b10e6fcbf2ad45573fc4f9d223f6",
+      "server_digest": "sha256:af4c25aa2c565bd2c70113623c6838e16511b10e6fcbf2ad45573fc4f9d223f6",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/RGB_reconstruction_result_images.zip",
+      "source_project_path": "reports/mentor_summary_20261212/사수피드백이후_전체결과사진.zip"
+    },
+    {
+      "name": "RGB_reconstruction_report_20261213.docx",
+      "bytes": 19681988,
+      "sha256": "0ffe052efce6401f52f05a6afc772aad5d95580f250865c61b8c936dda9b91c5",
+      "server_digest": "sha256:0ffe052efce6401f52f05a6afc772aad5d95580f250865c61b8c936dda9b91c5",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/rgb-handoff-20261213/RGB_reconstruction_report_20261213.docx",
+      "source_project_path": "reports/mentor_report_revised_20261213/RGB_3D복원_실험흐름과결과_용어정리_수정본.docx"
+    }
+  ],
+  "images_count": 62,
+  "report_pages": 9,
+  "model_triangles": 13252670,
+  "model_geometry_modified_during_upload": false
+}
