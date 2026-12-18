@@ -1,5 +1,7 @@
 # 학생회관 RGB 복원 결과물
 
+**최종 공동 제출본 및 추가 실험 기록:** [2026-12-18 완료 아카이브](../FINAL_ARCHIVE_20261218.md) · [Release](https://github.com/KyungHwanBaek/Research2/releases/tag/research-complete-20261218)
+
 최종 모델, 작업용 원본, 결과 사진과 실험 보고서를 아래에서 받을 수 있음.
 큰 파일은 GitHub Release에 있고 비교 그림은 이 저장소에서 바로 확인할 수 있음.
 

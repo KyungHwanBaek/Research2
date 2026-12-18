@@ -1,5 +1,7 @@
 # 학생회관 사진 기반 3D 복원 실험
 
+**연구 완료 · 2026-12-18: [최종 제출 보고서·모델·실험 기록 아카이브](docs/FINAL_ARCHIVE_20261218.md)**
+
 **[결과물 모아보기: 최종 3D 파일·결과 사진·실험 보고서](docs/results/README.md)**
 
 여러 시점의 RGB 사진에서 학생회관 계단·입구·벽의 **실제 3D 표면**을 만드는 프로젝트입니다. COLMAP, LiDAR, OpenMVS와 Mac용 Gaussian Splatting을 적용·비교한 코드와 실험 기록을 정리했습니다.

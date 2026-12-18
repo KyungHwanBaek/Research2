@@ -1,0 +1,48 @@
+{
+  "tag": "research-complete-20261218",
+  "assets": [
+    {
+      "name": "Research2_Final_Report_20261218.docx",
+      "bytes": 8740271,
+      "sha256": "d4c8cdd929c1e713de5485a1c596e96fc359277d0b99c9f81477dee984cd7ccc",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/Research2_Final_Report_20261218.docx"
+    },
+    {
+      "name": "Research2_Final_Report_20261218.pdf",
+      "bytes": 1171751,
+      "sha256": "59551bb9d06a69718309771c5d3668a2d0b576dca643814080ee73938c4f726b",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/Research2_Final_Report_20261218.pdf"
+    },
+    {
+      "name": "Research2_experiment_records_20261218.zip",
+      "bytes": 721741187,
+      "sha256": "f5bfb6e436f756f779cc029143ac39ca61cabf61a0ce9ce0fd53c204c44456e8",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/Research2_experiment_records_20261218.zip"
+    },
+    {
+      "name": "Research2_historical_models_20261218.zip",
+      "bytes": 17552175,
+      "sha256": "a6ff4d252cd13654516c7b8729b0f0ac09caf1a54c009511cc8901c3cdd5d92c",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/Research2_historical_models_20261218.zip"
+    },
+    {
+      "name": "Research2_report_materials_20261218.zip",
+      "bytes": 112329081,
+      "sha256": "eea02b19149a61d40df3f98e98946067fe56c564364f0aca5fc01fd1f31754be",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/Research2_report_materials_20261218.zip"
+    },
+    {
+      "name": "student_hall_models_comparison.zip",
+      "bytes": 179390962,
+      "sha256": "15cfb1086d99c2891674058214129828c2f50d828ccdbc62e8f611cec5198ff2",
+      "download_url": "https://github.com/KyungHwanBaek/Research2/releases/download/research-complete-20261218/student_hall_models_comparison.zip"
+    }
+  ],
+  "experiment_records": 6236,
+  "report_materials": 88,
+  "source_scripts_compile": "passed",
+  "literal_secret_scan": "passed",
+  "zip_crc_checks": "passed",
+  "raw_dataset_included": false,
+  "pretrained_weights_included": false
+}

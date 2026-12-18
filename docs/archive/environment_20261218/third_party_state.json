@@ -1,0 +1,114 @@
+[
+  {
+    "name": "depth_anything_3",
+    "origin": "https://github.com/ByteDance-Seed/Depth-Anything-3.git",
+    "commit": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "depth_pro_2",
+    "origin": "https://github.com/apple-aiml-research/ml-depth-pro-2.git",
+    "commit": "aa389cbb0b74341664ed663a0966c859905cd6c0",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "foundation_stereo",
+    "origin": "https://github.com/NVlabs/FoundationStereo.git",
+    "commit": "6e8806816b533e4d13ddbb95ffa907b797060a62",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "lightglue",
+    "origin": "https://github.com/cvg/LightGlue.git",
+    "commit": "5a650c444718caffc2669dc0094cde908f42dd73",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "map_anything",
+    "origin": "https://github.com/facebookresearch/map-anything.git",
+    "commit": "3d10cf7a3016fc0f9bb13a071ee66c47b10be0d9",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "metalsplat",
+    "origin": "https://github.com/tchauffi/metalsplat.git",
+    "commit": "84e8c3a433f71c107e9387d3f72a765436c11f6e",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "msplat",
+    "origin": "https://github.com/rayanht/msplat.git",
+    "commit": "6b819711fa7c90f054567cb4fb4937743367afdd",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "openmvs_source",
+    "origin": "https://github.com/cdcseacave/openMVS.git",
+    "commit": "58117204c86bbb11a0b25b26a8987676cf11274d",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "pixel_aligned_rgb_nir",
+    "origin": "https://github.com/divisonofficer/Pixel_aligned_RGB_NIR_Stereo.git",
+    "commit": "8215f4d31d588c3c06e75ec6959b75474002bb7e",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "raft_stereo",
+    "origin": "https://github.com/princeton-vl/RAFT-Stereo.git",
+    "commit": "6e93ed2169bd858dbb43033988563f3b0bb49506",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "roma_omega",
+    "origin": "https://github.com/davnords/RoMa-Omega.git",
+    "commit": "24c693a47004ab7dda19005e8e3d0040fecda58d",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "roma_v2",
+    "origin": "https://github.com/Parskatt/RoMaV2.git",
+    "commit": "95c9968145c8906b7b59383258e9f73b02853d89",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "vggt",
+    "origin": "https://github.com/facebookresearch/vggt.git",
+    "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  },
+  {
+    "name": "vggt_omega",
+    "origin": "https://github.com/facebookresearch/vggt-omega.git",
+    "commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "tracked_status": "",
+    "local_sources": [],
+    "patch_file": null
+  }
+]
