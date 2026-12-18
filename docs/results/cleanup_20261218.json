@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-12-18T07:06:48.096976+00:00",
+  "repository_url": "https://github.com/KyungHwanBaek/Research2",
+  "archive_url": "https://github.com/KyungHwanBaek/Research2/releases/tag/research-complete-20261218",
+  "github_integrity_verified_before_delete": true,
+  "project_folder_deleted": true,
+  "linked_checkout_deleted": true,
+  "deleted_files": 140719,
+  "deleted_logical_bytes": 189138569377,
+  "disk_free_after": 36393766912,
+  "raw_dataset_and_weights_uploaded": false,
+  "all_target_paths_absent": true,
+  "code_archive_commit": "9862c2f72938cbf7e6e7bcd1891a442630317249",
+  "preserved_local_final_submissions": true,
+  "note": "User-authorized deletion after GitHub server SHA-256/size verification. Core code, selected models, reports, experiment records and environment metadata are archived; original datasets, external pretrained weights and disposable large intermediate artifacts are not uploaded."
+}

@@ -39,5 +39,7 @@ Metal 구현 변경은 ZIP의 `project/experiments/student_hall_research_2026102
 따라서 이것은 전체 작업 디스크의 백업이 아니라 코드·핵심 결과·실험 근거의 아카이브입니다.
 입력 데이터와 weights를 다시 준비하는 방법은 [재현 안내](REPRODUCIBILITY.md) 및 [RGB 실행 안내](../reusable/rgb_reconstruction/START_HERE.md)를 참고하세요.
 
-연구 종료 후 업로드 파일의 서버 SHA-256과 크기를 확인한 다음, 사용자 요청에 따라 로컬 `3d_reconstruction` 전체와 연결된 게시용 checkout·공유용 복사본을 삭제합니다.
+2026-12-18 업로드 파일의 서버 SHA-256과 크기를 확인한 다음, 사용자 요청에 따라 로컬 `3d_reconstruction` 전체와 연결된 게시용 checkout·공유용 복사본을 삭제했습니다.
 GitHub 저장소와 Releases, 이미 배포된 웹 뷰어는 유지합니다.
+
+[로컬 정리 완료 기록](results/cleanup_20261218.json): 원본 데이터셋·실행 환경·외부 weights·중간 산출물과 중복 복사본을 제거했고, 수업 폴더의 최종 제출본은 유지했습니다.
